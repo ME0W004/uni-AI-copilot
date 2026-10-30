@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://university-rag.internal/schemas/document-record.schema.json",
+  "title": "DocumentRecord",
+  "description": "Schema for normalized document content prepared for chunking and indexing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document_id",
+    "source_id",
+    "title",
+    "category",
+    "normalized_content",
+    "char_count",
+    "word_count",
+    "language",
+    "processed_at",
+    "content_hash"
+  ],
+  "properties": {
+    "document_id": {
+      "type": "string",
+      "description": "Canonical document identifier (e.g. DOC-EDU-2026-001)"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Reference identifier to the origin SourceRecord"
+    },
+    "title": {
+      "type": "string",
+      "description": "Clean, normalized document title"
+    },
+    "category": {
+      "type": "string",
+      "description": "University taxonomy category",
+      "enum": [
+        "university",
+        "education",
+        "research",
+        "student_affairs",
+        "regulations",
+        "faculties",
+        "forms",
+        "announcements"
+      ]
+    },
+    "normalized_content": {
+      "type": "string",
+      "description": "Clean text with normalized Persian typography (ZWNJ, standardized characters)"
+    },
+    "summary": {
+      "type": ["string", "null"],
+      "description": "Institutional summary or abstract of the document"
+    },
+    "sections": {
+      "type": "array",
+      "description": "Extracted structural sections with page ranges",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["heading", "content"],
+        "properties": {
+          "heading": { "type": "string" },
+          "content": { "type": "string" },
+          "page_start": { "type": ["integer", "null"] },
+          "page_end": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "char_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total character count in normalized content"
+    },
+    "word_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total word count in normalized content"
+    },
+    "language": {
+      "type": "string",
+      "default": "fa",
+      "description": "Primary content language"
+    },
+    "processed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when normalization occurred"
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$",
+      "description": "SHA-256 hash of normalized_content for change detection"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional domain-specific key-value metadata"
+    }
+  }
+}

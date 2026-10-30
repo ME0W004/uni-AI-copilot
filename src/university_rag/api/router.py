@@ -1,0 +1,8 @@
+"""Centralized routing aggregator for API versions."""
+
+from fastapi import APIRouter
+
+from university_rag.api.v1 import health
+
+api_router = APIRouter()
+api_router.include_router(health.router, prefix="", tags=["Health"])

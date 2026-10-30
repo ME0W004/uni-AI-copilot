@@ -1,0 +1,31 @@
+{
+  "document_id": "DOC-FIXTURE-EDU-001",
+  "source_id": "SRC-FIXTURE-EDU-001",
+  "title": "سند آزمایشی: دستورالعمل ثبت نام دانشجویان جدیدالورود (نمونه فیک)",
+  "category": "education",
+  "normalized_content": "ماده ۱: مدارک لازم برای ثبت‌نام شامل شناسنامه، کارت ملی و مدارک قبولی کنکور سراسری می‌باشد. ماده ۲: ثبت‌نام به صورت غیرحضوری در سامانه انجام می‌پذیرد.",
+  "summary": "خلاصه آزمایشی مراحل ثبت‌نام برای آزمون واحد.",
+  "sections": [
+    {
+      "heading": "ماده ۱: مدارک لازم",
+      "content": "مدارک لازم برای ثبت‌نام شامل شناسنامه، کارت ملی و مدارک قبولی کنکور سراسری می‌باشد.",
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "heading": "ماده ۲: نحوه ثبت‌نام",
+      "content": "ثبت‌نام به صورت غیرحضوری در سامانه انجام می‌پذیرد.",
+      "page_start": 1,
+      "page_end": 2
+    }
+  ],
+  "char_count": 147,
+  "word_count": 27,
+  "language": "fa",
+  "processed_at": "2026-10-30T12:05:00Z",
+  "content_hash": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+  "metadata": {
+    "fixture_type": "unit_test_mock",
+    "fictional": true
+  }
+}

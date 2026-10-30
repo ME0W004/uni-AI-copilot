@@ -1,0 +1,19 @@
+{
+  "source_id": "SRC-FIXTURE-EDU-001",
+  "document_id": "DOC-FIXTURE-EDU-001",
+  "title": "سند آزمایشی: دستورالعمل ثبت نام دانشجویان جدیدالورود (نمونه فیک)",
+  "category": "education",
+  "source_type": "pdf",
+  "source_url": "https://example.ac.ir/test-files/registration-guide.pdf",
+  "local_path": "knowledge_base/raw/education/registration-guide-fixture.pdf",
+  "language": "fa",
+  "mime_type": "application/pdf",
+  "retrieved_at": "2026-10-30T12:00:00Z",
+  "published_at": "2026-09-01T08:00:00Z",
+  "effective_date": "1403-1404",
+  "version": "1.0",
+  "access_level": "public",
+  "acquisition_status": "acquired",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "notes": "Synthetic labeled fixture for testing schema validation only."
+}

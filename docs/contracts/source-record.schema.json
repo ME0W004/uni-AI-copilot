@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://university-rag.internal/schemas/source-record.schema.json",
+  "title": "SourceRecord",
+  "description": "Schema for raw document sources acquired from university digital assets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "document_id",
+    "title",
+    "category",
+    "source_type",
+    "source_url",
+    "local_path",
+    "language",
+    "mime_type",
+    "retrieved_at",
+    "access_level",
+    "acquisition_status",
+    "sha256"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "description": "Unique stable source identifier (e.g. SRC-EDU-2026-001)"
+    },
+    "document_id": {
+      "type": "string",
+      "description": "Identifier of the target normalized DocumentRecord"
+    },
+    "title": {
+      "type": "string",
+      "description": "Official title or headline of the source asset",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "description": "University taxonomy category",
+      "enum": [
+        "university",
+        "education",
+        "research",
+        "student_affairs",
+        "regulations",
+        "faculties",
+        "forms",
+        "announcements"
+      ]
+    },
+    "source_type": {
+      "type": "string",
+      "description": "Format of the original source asset",
+      "enum": ["pdf", "docx", "doc", "html", "txt", "image"]
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Authoritative origin URL on the university domain"
+    },
+    "local_path": {
+      "type": "string",
+      "description": "Relative file path within knowledge_base/raw/"
+    },
+    "language": {
+      "type": "string",
+      "description": "ISO 639-1 language code (typically 'fa' or 'en')",
+      "default": "fa"
+    },
+    "mime_type": {
+      "type": "string",
+      "description": "Standard MIME content type",
+      "pattern": "^[a-zA-Z0-9!#$&^_.+-]+/[a-zA-Z0-9!#$&^_.+-]+$"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 UTC timestamp of document retrieval"
+    },
+    "published_at": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "Official publication timestamp if known"
+    },
+    "effective_date": {
+      "type": ["string", "null"],
+      "description": "Institutional effective semester, academic year, or date"
+    },
+    "version": {
+      "type": ["string", "null"],
+      "description": "Document circular number or version identifier"
+    },
+    "access_level": {
+      "type": "string",
+      "description": "Institutional access classification",
+      "enum": ["public", "internal", "restricted"],
+      "default": "public"
+    },
+    "acquisition_status": {
+      "type": "string",
+      "description": "State of physical acquisition",
+      "enum": [
+        "acquired",
+        "pending",
+        "inaccessible",
+        "login_required",
+        "extraction_failed"
+      ],
+      "default": "acquired"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$",
+      "description": "Cryptographic SHA-256 hash of the raw downloaded file"
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Curator notes, anomalies, or acquisition context"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "report_id": "ANOM-EDU-001",
+    "category": "education",
+    "title": "چارت تحصیلی تفصیلی و سرفصل مصوب دروس رشته‌های کارشناسی و تحصیلات تکمیلی",
+    "classification": "NOT_FOUND",
+    "discovered_url": "https://amozeshi.azaruniv.ac.ir/",
+    "referring_page": "https://amozeshi.azaruniv.ac.ir/?PageID=78",
+    "observed_issue": "چارت‌های درسی تفصیلی به تفکیک رشته و گرایش در صفحات عمومی قرار ندارد و تنها در کارتابل سما دانشجو قابل مشاهده است.",
+    "impact_severity": "HIGH",
+    "suggested_action": "توسعه‌دهنده یا مسئول آموزش دانشگاه فایل‌های پی‌دی‌اف یا اکسل چارت دروس مصوب را از سامانه سما استخراج و در knowledge_base/raw/education/ قرار دهد.",
+    "resolved": false,
+    "resolution_notes": null
+  },
+  {
+    "report_id": "ANOM-EDU-002",
+    "category": "education",
+    "title": "جدول شهریه مصوب نوبت دوم (شبانه) و پردیس خودگردان سال تحصیلی جاری (۱۴۰۳-۱۴۰۴)",
+    "classification": "INACCESSIBLE",
+    "discovered_url": "https://www.azaruniv.ac.ir/Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/Copy of جدول شهریه 96-95   کارشناسی ارشد  و دکتری برای شهریه رشت.pdf",
+    "referring_page": "https://www.azaruniv.ac.ir/",
+    "observed_issue": "لینک جدول شهریه روی صفحه اصلی دانشگاه به فایل قدیمی سال ۱۳۹۵ اشاره دارد که خطای 404 Not Found برمی‌گرداند. جدول جدید مصوب هیات امنا برای ۱۴۰۳ عمومی نیست.",
+    "impact_severity": "HIGH",
+    "suggested_action": "اخذ جدول شهریه ثابت و متغیر جدید از مدیریت امور مالی یا معاونت آموزشی دانشگاه و ذخیره در knowledge_base/raw/education/.",
+    "resolved": false,
+    "resolution_notes": null
+  },
+  {
+    "report_id": "ANOM-SA-001",
+    "category": "student_affairs",
+    "title": "شیوه‌نامه اسکان و ضوابط واگذاری خوابگاه‌های دانشجویی برادران و خواهران",
+    "classification": "LOGIN_REQUIRED",
+    "discovered_url": "http://dormitory.azaruniv.ac.ir",
+    "referring_page": "https://daneshjoe.azaruniv.ac.ir/",
+    "observed_issue": "پورتال امور خوابگاه‌ها پشت احراز هویت دانشجویی قرار دارد و متن کامل قوانین اسکان در صفحه عمومی قرار داده نشده است.",
+    "impact_severity": "HIGH",
+    "suggested_action": "دریافت فایل پی‌دی‌اف قوانین اسکان و مبالغ اجاره‌بها از اداره امور خوابگاه‌ها و قرار دادن در knowledge_base/raw/student_affairs/.",
+    "resolved": false,
+    "resolution_notes": null
+  },
+  {
+    "report_id": "ANOM-SA-002",
+    "category": "student_affairs",
+    "title": "راهنمای اتوماسیون تغذیه، نرخ مصوب ژتون و ضوابط رزرو غذا",
+    "classification": "LOGIN_REQUIRED",
+    "discovered_url": "http://dinning.azaruniv.ac.ir",
+    "referring_page": "https://www.azaruniv.ac.ir/",
+    "observed_issue": "سامانه اتوماسیون تغذیه نیازمند نام کاربری و کلمه عبور است؛ اطلاعات مربوط به بازه‌های مجاز رزرو و جریمه غذای فراموش‌شده در دسترس عموم نیست.",
+    "impact_severity": "MEDIUM",
+    "suggested_action": "تهیه راهنمای استفاده از سامانه تغذیه و جدول زمان‌بندی توزیع وعده‌های غذایی.",
+    "resolved": false,
+    "resolution_notes": null
+  },
+  {
+    "report_id": "ANOM-RES-001",
+    "category": "research",
+    "title": "پرتال کتابخانه مرکزی و سامانه پایان‌نامه‌ها (پلیب)",
+    "classification": "INACCESSIBLE",
+    "discovered_url": "http://plib.azaruniv.ac.ir/",
+    "referring_page": "https://www.azaruniv.ac.ir/",
+    "observed_issue": "سرور کتابخانه مرکزی دانشگاه با خطای HTTP 502 Bad Gateway پاسخ می‌دهد و گواهی SSL پرتال lib.azaruniv.ac.ir قطع ارتباط می‌دهد.",
+    "impact_severity": "MEDIUM",
+    "suggested_action": "تماس با مرکز فناوری اطلاعات دانشگاه یا دریافت شیوه‌نامه نگارش و همانندجویی پایان‌نامه‌ها به صورت مستقیم.",
+    "resolved": false,
+    "resolution_notes": null
+  },
+  {
+    "report_id": "ANOM-PORTAL-001",
+    "category": "education",
+    "title": "سامانه جامع آموزشی سما (پرتال دانشجویی)",
+    "classification": "LOGIN_REQUIRED",
+    "discovered_url": "https://sama.azaruniv.ac.ir/",
+    "referring_page": "https://www.azaruniv.ac.ir/",
+    "observed_issue": "سامانه سما نیازمند احراز هویت دانشجویی با شماره دانشجویی و کد ملی است. فرآیندهای انتخاب واحد، حذف و اضافه و کارنامه داخل این سامانه است.",
+    "impact_severity": "HIGH",
+    "suggested_action": "تهیه راهنمای کاربری تصویری یا فایل PDF راهنمای دانشجویان در سامانه سما.",
+    "resolved": false,
+    "resolution_notes": null
+  },
+  {
+    "report_id": "ANOM-REG-001",
+    "category": "regulations",
+    "title": "متن کامل آیین‌نامه یکپارچه مقررات آموزشی دوره‌های تحصیلی وزارت عتف (مصوب ۱۴۰۲)",
+    "classification": "NOT_FOUND",
+    "discovered_url": "https://amozeshi.azaruniv.ac.ir/",
+    "referring_page": "https://amozeshi.azaruniv.ac.ir/",
+    "observed_issue": "دانشگاه اطلاعیه‌های آموزشی را به صورت گزیده منتشر کرده است اما فایل کامل آیین‌نامه یکپارچه وزارت عتف روی دامنه دانشگاه بارگذاری نشده است.",
+    "impact_severity": "HIGH",
+    "suggested_action": "افزودن فایل رسمی آیین‌نامه یکپارچه آموزشی وزارت علوم در knowledge_base/raw/regulations/.",
+    "resolved": false,
+    "resolution_notes": null
+  }
+]

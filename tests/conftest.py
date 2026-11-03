@@ -1,14 +1,14 @@
 """Shared pytest fixtures for unit and integration testing."""
 
-from collections.abc import AsyncGenerator, Generator
 import json
+from collections.abc import AsyncGenerator, Generator
 from pathlib import Path
 from typing import Any, cast
 
-from fastapi import FastAPI
-from fastapi.testclient import TestClient
 import httpx
 import pytest
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
 
 from university_rag.core.config import Settings, get_settings
 from university_rag.main import create_application

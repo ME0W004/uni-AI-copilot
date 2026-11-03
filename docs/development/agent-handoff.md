@@ -7,9 +7,12 @@
 ## 1. Project State Summary
 
 - **Active Phase**: Phase 01 — Engineering Foundation & Agent Configuration
-- **Milestone Status**: Milestone A (Engineering Foundation) — **Complete**
+- **Milestone Status**:
+  - Milestone A (Engineering Foundation) — **Complete**
+  - Milestone B (Knowledge Source Research & Acquisition) — **Complete**
 - **Repository Branch**: `main` (Git initialized locally)
 - **Primary Language Focus**: Persian (Farsi) institutional RAG system
+- **Target University**: دانشگاه شهید مدنی آذربایجان (Azarbaijan Shahid Madani University) — `https://www.azaruniv.ac.ir/`
 - **Target Application**: University Knowledge Assistant (`university-rag`)
 
 ---
@@ -19,7 +22,7 @@
 1. **Repository & Packaging Baseline**:
    - `pyproject.toml` and `uv.lock` configured for Python 3.12+ (tested on Python 3.13.3).
    - Clean Architecture directory structure (`api/`, `core/`, `domain/`, `ingestion/`, `indexing/`, `retrieval/`, `generation/`, `storage/`, `evaluation/`).
-   - `.gitignore` safeguarding secrets, runtime artifacts, and unapproved raw data.
+   - `.gitignore` safeguarding secrets, runtime artifacts, and raw uncommitted document binaries while tracking structured manifests and catalogs.
    - Diagnostic tool `scripts/doctor.py` verifying toolchains and virtual environment.
 
 2. **Core Foundation & API**:
@@ -35,24 +38,24 @@
      - `docs/contracts/document-record.schema.json`
    - Detailed specification in `docs/contracts/citation-contract.md`.
 
-4. **Agent Governance & Custom Skills**:
-   - Root contract `AGENTS.md`.
-   - Scoped rules in `.agents/rules/`: `architecture.md`, `python-standards.md`, `security.md`, `data-provenance.md`, `testing.md`.
-   - Custom skills in `.agents/skills/`:
-     - `source-research/SKILL.md`
-     - `dataset-audit/SKILL.md`
-     - `rag-evaluation/SKILL.md`
-     - `architecture-review/SKILL.md`
-     - `task-verification/SKILL.md`
+4. **Milestone B Research & Acquisition Assets**:
+   - **Canonical Manifest**: `knowledge_base/manifests/source_manifest.json` containing 43 verified institutional `SourceRecord`s.
+   - **Raw Physical Documents**: 43 distinct source files in `knowledge_base/raw/` across all 8 taxonomy categories (`university`, `education`, `regulations`, `student_affairs`, `research`, `faculties`, `forms`, `announcements`), with extracted `.md` text mirrors for HTML pages.
+   - **Cryptographic Digest Verification**: 100% of on-disk assets match their recorded SHA-256 digests.
+   - **Research Catalogs**: Independent Markdown catalogs under `knowledge_base/manifests/catalogs/` for each category.
+   - **Gap & Anomaly Analysis**: `knowledge_base/manifests/missing_sources_report.json` and human action checklist `missing_sources_report.md` tracking 7 identified institutional anomalies (portal login requirements, inaccessible servers, unhosted charts).
+   - **Persistence State**: `knowledge_base/manifests/research_progress.json` and chronological journal `knowledge_base/manifests/research_journal.md`.
+   - **Quality Audit & Knowledge Inventory**: `knowledge_base/manifests/dataset_quality_report.md` and `knowledge_base/manifests/knowledge_inventory.md`.
+   - **Automation & Audit Scripts**:
+     - `scripts/acquire_sources.py`: Polite batch fetcher with SHA-256 calculation and schema validation.
+     - `scripts/generate_reports.py`: Generator for catalogs, inventory, and gap reports.
+     - `scripts/audit_dataset.py`: Cryptographic hash, physical existence, and schema validator.
 
-5. **Upstream Skills Assessment**:
-   - **skill-creator**: Apache 2.0 license, but engineered specifically for Anthropic Claude CLI (`claude -p`) and subagent tools; not natively applicable to Antigravity without translation.
-   - **pdf**: Governed by Anthropic proprietary commercial license strictly forbidding extraction, duplication, or redistribution outside Anthropic services; cannot legally or safely be copied into third-party workspaces.
-   - Native Antigravity project skills have been created to cleanly fulfill all workflow requirements.
-
-6. **Automated Testing & CI**:
-   - Complete unit and integration test suite in `tests/`.
-   - GitHub Actions workflow `.github/workflows/ci.yml`.
+5. **System Architecture Specification & Proposal**:
+   - Comprehensive technical proposal in `docs/architecture/system-architecture-proposal.md`.
+   - Detailed tool selection and evaluation for Qdrant, BM25, Cross-Encoder rerankers, Gemini / local LLMs, and Persian text processors.
+   - Complete 9-stage end-to-end query lifecycle with Mermaid sequence and component architecture diagrams.
+   - Explicit domain considerations: Persian ZWNJ, prompt injection defenses, access-level filtering, and RAG evaluation benchmarks.
 
 ---
 
@@ -63,35 +66,38 @@ The following commands have been verified and succeed with exit code 0:
 # 1. Environment diagnostic
 uv run python scripts/doctor.py
 
-# 2. Automated test suite
+# 2. Automated test suite (14 passed)
 uv run pytest -v
 
-# 3. Linter
+# 3. Linter (Ruff)
 uv run ruff check .
 
-# 4. Formatter check
+# 4. Formatter check (Ruff)
 uv run ruff format --check .
 
-# 5. Static type checking
+# 5. Static type checking (Mypy strict mode across 19 source files)
 uv run mypy src tests scripts
+
+# 6. Physical dataset audit & cryptographic integrity check
+uv run python scripts/audit_dataset.py
 ```
 
 ---
 
 ## 4. Active Constraints & Boundaries
 
-- **NO Live Web Scraping in Phase 01**: Web research on university pages is strictly deferred to Milestone B.
-- **NO Fabricated Institutional Policies**: Knowledge base directories remain clean (`.gitkeep` only). Test fixtures use clearly labeled synthetic samples.
-- **NO Vendor Lock-in**: All future LLM and vector database integrations must use abstract domain interfaces.
+- **NO Speculative or Fabricated Policies**: All 43 acquired documents originate directly from authoritative university servers (`*.azaruniv.ac.ir`).
+- **Untrusted Content Isolation**: All downloaded PDFs, Word files, and HTML snapshots are quarantined in `knowledge_base/raw/` and treated as untrusted data.
+- **Respect for Access Controls**: Password-protected portals (such as the Sama student portal and dormitory allocation systems) were not bypassed; they are cataloged as `LOGIN_REQUIRED` for human intervention.
+- **NO Premature Downstream Implementation**: Chunking, vector embeddings, vector databases, and LLM chatbot pipelines were strictly excluded from this milestone.
 
 ---
 
-## 5. Next Development Task: Milestone B
+## 5. Next Development Task: Milestone C (Normalization & Ingestion Preparation)
 
-When the user provides the target university website URL:
-1. Review `.agents/skills/source-research/SKILL.md`.
-2. Inspect `robots.txt` and domain boundaries.
-3. Conduct section-by-section exploration following `docs/research/university-taxonomy.md`.
-4. Store original files in `knowledge_base/raw/<category>/`.
-5. Populate `knowledge_base/manifests/source_manifest.json` with verified SHA-256 digests.
-6. Record missing or protected assets in `knowledge_base/manifests/missing_sources_report.json`.
+The repository is now fully prepared for Milestone C:
+1. Review `knowledge_base/manifests/missing_sources_report.md` and acquire requested priority materials (Sama user guide, detailed curriculum charts, dorm housing charter).
+2. Develop clean, deterministic text extraction and normalization pipelines for raw PDFs, DOCX, and HTML snapshots.
+3. Construct validated `DocumentRecord` instances adhering to `docs/contracts/document-record.schema.json`.
+4. Implement Persian text sanitization (ZWNJ preservation, character normalization) without altering semantic content.
+5. Populate `knowledge_base/curated/` and generate `knowledge_base/manifests/document_manifest.json`.

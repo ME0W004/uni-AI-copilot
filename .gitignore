@@ -79,7 +79,10 @@ knowledge_base/curated/*
 !knowledge_base/curated/**/.gitkeep
 knowledge_base/evaluations/*
 !knowledge_base/evaluations/**/.gitkeep
-# Manifests: allow schema/samples, ignore large production manifests
+# Manifests: allow research manifests and category catalogs
 knowledge_base/manifests/*
 !knowledge_base/manifests/**/.gitkeep
-!knowledge_base/manifests/*.example.json
+!knowledge_base/manifests/*.json
+!knowledge_base/manifests/*.md
+!knowledge_base/manifests/catalogs/
+!knowledge_base/manifests/catalogs/*.md

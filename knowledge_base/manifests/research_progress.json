@@ -1,0 +1,49 @@
+{
+  "university_name": "دانشگاه شهید مدنی آذربایجان (Azarbaijan Shahid Madani University)",
+  "root_url": "https://www.azaruniv.ac.ir/",
+  "allowed_domains": [
+    "azaruniv.ac.ir",
+    "www.azaruniv.ac.ir",
+    "amozeshi.azaruniv.ac.ir",
+    "daneshjoe.azaruniv.ac.ir",
+    "research.azaruniv.ac.ir",
+    "emuniv.azaruniv.ac.ir",
+    "riasat.azaruniv.ac.ir",
+    "eng.azaruniv.ac.ir",
+    "science.azaruniv.ac.ir",
+    "it.azaruniv.ac.ir",
+    "agri.azaruniv.ac.ir",
+    "lit.azaruniv.ac.ir",
+    "ed.azaruniv.ac.ir",
+    "theo.azaruniv.ac.ir",
+    "lib.azaruniv.ac.ir"
+  ],
+  "categories_status": {
+    "university": "complete",
+    "education": "complete",
+    "regulations": "complete",
+    "student_affairs": "complete",
+    "research": "complete",
+    "faculties": "complete",
+    "forms": "complete",
+    "announcements": "complete"
+  },
+  "completed_categories": [
+    "university",
+    "education",
+    "regulations",
+    "student_affairs",
+    "research",
+    "faculties",
+    "forms",
+    "announcements"
+  ],
+  "active_category": null,
+  "pending_categories": [],
+  "discovered_pages_count": 393,
+  "successfully_acquired_sources": 43,
+  "anomalies_recorded_count": 7,
+  "last_checkpoint": "2026-10-30T11:16:41Z",
+  "milestone": "Milestone B — Knowledge Source Research and Acquisition",
+  "status": "completed"
+}

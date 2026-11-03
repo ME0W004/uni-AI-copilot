@@ -1,0 +1,2376 @@
+{
+  "hosts": [
+    "acc.azaruniv.ac.ir",
+    "agri.azaruniv.ac.ir",
+    "amozeshi.azaruniv.ac.ir",
+    "azaruniv.ac.ir",
+    "basij.azaruniv.ac.ir",
+    "book.azaruniv.ac.ir",
+    "clab.azaruniv.ac.ir",
+    "daneshjoe.azaruniv.ac.ir",
+    "dinning.azaruniv.ac.ir",
+    "dormitory.azaruniv.ac.ir",
+    "ecard.azaruniv.ac.ir",
+    "ed.azaruniv.ac.ir",
+    "emuniv.azaruniv.ac.ir",
+    "eng.azaruniv.ac.ir",
+    "farhangi.azaruniv.ac.ir",
+    "fogbar.azaruniv.ac.ir",
+    "intl.azaruniv.ac.ir",
+    "ipsh.azaruniv.ac.ir",
+    "it.azaruniv.ac.ir",
+    "jam.azaruniv.ac.ir",
+    "jam4.azaruniv.ac.ir",
+    "jam5.azaruniv.ac.ir",
+    "jamadmin.azaruniv.ac.ir",
+    "journal.azaruniv.ac.ir",
+    "lib.azaruniv.ac.ir",
+    "lit.azaruniv.ac.ir",
+    "madarek.azaruniv.ac.ir",
+    "mail.azaruniv.ac.ir",
+    "moshavereh.azaruniv.ac.ir",
+    "msl.azaruniv.ac.ir",
+    "oa.azaruniv.ac.ir",
+    "pajouhesh.azaruniv.ac.ir",
+    "pardis.azaruniv.ac.ir",
+    "plib.azaruniv.ac.ir",
+    "research.azaruniv.ac.ir",
+    "riapss.azaruniv.ac.ir",
+    "riasat.azaruniv.ac.ir",
+    "roshd.azaruniv.ac.ir",
+    "rsg.azaruniv.ac.ir",
+    "sajed.azaruniv.ac.ir",
+    "sama.azaruniv.ac.ir",
+    "science.azaruniv.ac.ir",
+    "tabestan.azaruniv.ac.ir",
+    "tadris.azaruniv.ac.ir",
+    "theo.azaruniv.ac.ir",
+    "training.azaruniv.ac.ir",
+    "vtour.azaruniv.ac.ir",
+    "www.azaruniv.ac.ir"
+  ],
+  "links": [
+    {
+      "text": "En",
+      "raw_href": "https://intl.azaruniv.ac.ir/",
+      "url": "https://intl.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه پست الکترونیکی",
+      "raw_href": "https://mail.azaruniv.ac.ir/",
+      "url": "https://mail.azaruniv.ac.ir/"
+    },
+    {
+      "text": "کتابخانه مرکزی",
+      "raw_href": "https://lib.azaruniv.ac.ir/",
+      "url": "https://lib.azaruniv.ac.ir/"
+    },
+    {
+      "text": "پایگاه مگاپیپر (تأمین منابع علمی)",
+      "raw_href": "https://megapaper.ir/",
+      "url": "https://megapaper.ir/"
+    },
+    {
+      "text": "تقویم آموزشی",
+      "raw_href": "/uploads/user/396/files/1400-1399.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/396/files/1400-1399.pdf"
+    },
+    {
+      "text": "اتوماسیون تغذیه",
+      "raw_href": "http://dinning.azaruniv.ac.ir",
+      "url": "http://dinning.azaruniv.ac.ir"
+    },
+    {
+      "text": "پردیس تبریز",
+      "raw_href": "http://pardis.azaruniv.ac.ir",
+      "url": "http://pardis.azaruniv.ac.ir"
+    },
+    {
+      "text": "صفحه اصلی",
+      "raw_href": "/?PageID=0",
+      "url": "https://www.azaruniv.ac.ir/?PageID=0"
+    },
+    {
+      "text": "درباره شهید آیت الله سید اسدالله مدنی",
+      "raw_href": "/?MID=27&id=157",
+      "url": "https://www.azaruniv.ac.ir/?MID=27&id=157"
+    },
+    {
+      "text": "کلیپ معرفی دانشگاه ( بزبان فارسی )",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/معرفی  دانشگاه/nahaeeeeeee401-9-26.compressed.mp4",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/معرفی  دانشگاه/nahaeeeeeee401-9-26.compressed.mp4"
+    },
+    {
+      "text": "کلیپ معرفی دانشگاه ( بزبان انگلیسی )",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/معرفی دانشگاه فیلم/1400  en 2/en2.mp4",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/معرفی دانشگاه فیلم/1400  en 2/en2.mp4"
+    },
+    {
+      "text": "درباره دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?MID=27&id=161",
+      "url": "http://www.azaruniv.ac.ir/?MID=27&id=161"
+    },
+    {
+      "text": "نقشه راهنمای دانشگاه (به 3 زبان)",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/ASMU Guide Map.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/ASMU Guide Map.pdf"
+    },
+    {
+      "text": "ارتباط با دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=6",
+      "url": "http://www.azaruniv.ac.ir/?PageID=6"
+    },
+    {
+      "text": "منشور حقوق دانشجو",
+      "raw_href": "/uploads//User/2/1401/ معاونت دانشجویی/pdf/منشور حقوق دانشجو.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/ معاونت دانشجویی/pdf/منشور حقوق دانشجو.pdf"
+    },
+    {
+      "text": "راهنمای ساختمانها",
+      "raw_href": "http://www.azaruniv.ac.ir/?pageid=15",
+      "url": "http://www.azaruniv.ac.ir/?pageid=15"
+    },
+    {
+      "text": "تور مجازی دانشگاه",
+      "raw_href": "http://vtour.azaruniv.ac.ir/",
+      "url": "http://vtour.azaruniv.ac.ir/"
+    },
+    {
+      "text": "معرفی مدیران",
+      "raw_href": "/uploads//User/2/1402/حوزه ریاست دانشگاه/ویرایش 14شناسه مدیران1402.12.27.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1402/حوزه ریاست دانشگاه/ویرایش 14شناسه مدیران1402.12.27.pdf"
+    },
+    {
+      "text": "نظامنامه اخلاق آموزش",
+      "raw_href": "/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/اخلاق آموزش.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/اخلاق آموزش.pdf"
+    },
+    {
+      "text": "وبسایت دانشگاه ( بزبان انگلیسی )",
+      "raw_href": "https://intl.azaruniv.ac.ir/",
+      "url": "https://intl.azaruniv.ac.ir/"
+    },
+    {
+      "text": "مدیریت سبز",
+      "raw_href": "http://www.azaruniv.ac.ir/?MID=27&id=141",
+      "url": "http://www.azaruniv.ac.ir/?MID=27&id=141"
+    },
+    {
+      "text": "امور بازنشستگان",
+      "raw_href": "http://emuniv.azaruniv.ac.ir/?pageid=60",
+      "url": "http://emuniv.azaruniv.ac.ir/?pageid=60"
+    },
+    {
+      "text": "معرفی",
+      "raw_href": "http://www.azaruniv.ac.ir/default.aspx?PageID=3",
+      "url": "http://www.azaruniv.ac.ir/default.aspx?PageID=3"
+    },
+    {
+      "text": "ارتباط با رئیس دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=4",
+      "url": "http://www.azaruniv.ac.ir/?PageID=4"
+    },
+    {
+      "text": "برنامه ملاقات با رئیس دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?MID=27&id=117",
+      "url": "http://www.azaruniv.ac.ir/?MID=27&id=117"
+    },
+    {
+      "text": "روسای پیشین دانشگاه",
+      "raw_href": "/uploads//User/2/1405/حوزه ریاست و روابط عمومی/تاسیس.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1405/حوزه ریاست و روابط عمومی/تاسیس.pdf"
+    },
+    {
+      "text": "معرفی اعضای هیات امنا",
+      "raw_href": "/?MID=27&id=147",
+      "url": "https://www.azaruniv.ac.ir/?MID=27&id=147"
+    },
+    {
+      "text": "آیین نامه استخدامی اعضای هیات علمی",
+      "raw_href": "/uploads//User/2/1403/معاونت اداری و مالی/آئین نامه ها/هیات علمی(آیین نامه جدید).pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1403/معاونت اداری و مالی/آئین نامه ها/هیات علمی(آیین نامه جدید).pdf"
+    },
+    {
+      "text": "آیین نامه استخدامی اعضای غیر هیات علمی",
+      "raw_href": "/uploads//User/2/1405/حوزه ریاست و روابط عمومی/امور حقوقی/63e220_26آیین-نامه-استخدامی-اعضای-غیرهیات-علمی-1404-compressed.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1405/حوزه ریاست و روابط عمومی/امور حقوقی/63e220_26آیین-نامه-استخدامی-اعضای-غیرهیات-علمی-1404-compressed.pdf"
+    },
+    {
+      "text": "آیین نامه سازماندهی و تشکیلات",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه سازماندهی و تشکیلات.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه سازماندهی و تشکیلات.pdf"
+    },
+    {
+      "text": "آیین نامه مالی و معاملاتی",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه مالی و معاملاتی دانشگاه.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه مالی و معاملاتی دانشگاه.pdf"
+    },
+    {
+      "text": "چهارمین نشست عادی از دوره پنجم  ۲۸ -۴ -۱۴۰۱",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/هیات امنا/صورتجلسه هیات امنا مرداد سال 1401.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/هیات امنا/صورتجلسه هیات امنا مرداد سال 1401.pdf"
+    },
+    {
+      "text": "دومین نشست از دور پنجم هیات امنا - 99/05/12",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/صورتجلسه هیات امنا 99 - Copy.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/صورتجلسه هیات امنا 99 - Copy.pdf"
+    },
+    {
+      "text": "اولین نشست عادی از دور پنجم هیات امنا - 98/05/27",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/98527.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/98527.pdf"
+    },
+    {
+      "text": "هفتمین نشست عادی از دوره چهارم هیئت امنا  97/6/20",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/3/97620هفتمین نشست عادی از دوره چهارم هیئت امنا.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/3/97620هفتمین نشست عادی از دوره چهارم هیئت امنا.pdf"
+    },
+    {
+      "text": "پنجمین نشست عادی از دوره چهارم هیئت امنا96/2/2",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/4/پنجمین نشست عادی از دوره چهارم هیئت امنا960202.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/4/پنجمین نشست عادی از دوره چهارم هیئت امنا960202.pdf"
+    },
+    {
+      "text": "چهارمین نشست عادی از دوره چهارم هیات امنا 95/06/16",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/5/چهارمین نشست عادی از دوره چهارم هیات امنا950616.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/5/چهارمین نشست عادی از دوره چهارم هیات امنا950616.pdf"
+    },
+    {
+      "text": "سومین نشست عادی از دوره چهارم هیات امنا  94/11/5",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/6/سومین نشست عادی از دوره چهارم هیات امنا 5-11-94.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/6/سومین نشست عادی از دوره چهارم هیات امنا 5-11-94.pdf"
+    },
+    {
+      "text": "دومین نشست عادی از دوره چهارم هیأت امنا  94/4/21",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/7/دومین نشست عادی از دوره چهارم هیأت امنای مورخ 94 -4-21.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/7/دومین نشست عادی از دوره چهارم هیأت امنای مورخ 94 -4-21.pdf"
+    },
+    {
+      "text": "اولین نشست عادی از دوره چهارم هیات امنا  93/10/1",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/8/1-10-93اولین نشست عادی از دوره چهارم هیات امنا.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/8/1-10-93اولین نشست عادی از دوره چهارم هیات امنا.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -   96.08.23",
+      "raw_href": "/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/1/صورتجلسه کمی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/1/صورتجلسه کمی.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -  95.11.06",
+      "raw_href": "/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/2/صورتجلسه کمیسیون دائمی مورخ 95.11.06.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/2/صورتجلسه کمیسیون دائمی مورخ 95.11.06.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -  95.05.30",
+      "raw_href": "/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/3/صورتجلسه کمیسیون دائمی مورخ 30-05-95.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/3/صورتجلسه کمیسیون دائمی مورخ 30-05-95.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -  94.10.17",
+      "raw_href": "/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/4/صورتجلسه کمیسیون دائمی مورخ 94-.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/4/صورتجلسه کمیسیون دائمی مورخ 94-.pdf"
+    },
+    {
+      "text": "هیات رئیسه",
+      "raw_href": "/?MID=27&id=139",
+      "url": "https://www.azaruniv.ac.ir/?MID=27&id=139"
+    },
+    {
+      "text": "شورای دانشگاه",
+      "raw_href": "/?MID=27&id=اعضای شورای دانشگاه",
+      "url": "https://www.azaruniv.ac.ir/?MID=27&id=اعضای شورای دانشگاه"
+    },
+    {
+      "text": "شورای فرهنگی دانشگاه",
+      "raw_href": "/?MID=27&id=142",
+      "url": "https://www.azaruniv.ac.ir/?MID=27&id=142"
+    },
+    {
+      "text": "برنامه راهبردی دانشگاه",
+      "raw_href": "/uploads//User/2//uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf"
+    },
+    {
+      "text": "برنامه راهبردی 5 ساله 1402",
+      "raw_href": "/uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf"
+    },
+    {
+      "text": "هیات ممیزه دانشگاه",
+      "raw_href": "http://amozeshi.azaruniv.ac.ir/?PageID=73",
+      "url": "http://amozeshi.azaruniv.ac.ir/?PageID=73"
+    },
+    {
+      "text": "هیات اجرایی جذب اساتید",
+      "raw_href": "http://riasat.azaruniv.ac.ir/?PageID=31",
+      "url": "http://riasat.azaruniv.ac.ir/?PageID=31"
+    },
+    {
+      "text": "برنامه و اولویتهای توسعه ای",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=68",
+      "url": "http://www.azaruniv.ac.ir/?PageID=68"
+    },
+    {
+      "text": "دفتر رياست",
+      "raw_href": "http://riasat.azaruniv.ac.ir/?PageID=47",
+      "url": "http://riasat.azaruniv.ac.ir/?PageID=47"
+    },
+    {
+      "text": "مدیریت روابط عمومی",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=105",
+      "url": "http://www.azaruniv.ac.ir/?PageID=105"
+    },
+    {
+      "text": "مدیریت حراست",
+      "raw_href": "http://riasat.azaruniv.ac.ir/?PageID=0",
+      "url": "http://riasat.azaruniv.ac.ir/?PageID=0"
+    },
+    {
+      "text": "هسته گزینش کارکنان",
+      "raw_href": "https://riasat.azaruniv.ac.ir/?PageID=56",
+      "url": "https://riasat.azaruniv.ac.ir/?PageID=56"
+    },
+    {
+      "text": "مديريت برنامه، بودجه و تشكيلات",
+      "raw_href": "https://riasat.azaruniv.ac.ir/?PageID=48",
+      "url": "https://riasat.azaruniv.ac.ir/?PageID=48"
+    },
+    {
+      "text": "مدیریت امور حقوقی",
+      "raw_href": "https://riasat.azaruniv.ac.ir/?PageID=53",
+      "url": "https://riasat.azaruniv.ac.ir/?PageID=53"
+    },
+    {
+      "text": "گروه نظارت و ارزيابي",
+      "raw_href": "http://riasat.azaruniv.ac.ir/?PageID=38",
+      "url": "http://riasat.azaruniv.ac.ir/?PageID=38"
+    },
+    {
+      "text": "امور دانشجویان شاهد و ایثارگر",
+      "raw_href": "http://riasat.azaruniv.ac.ir/?PageID=37",
+      "url": "http://riasat.azaruniv.ac.ir/?PageID=37"
+    },
+    {
+      "text": "هیات بدوی رسیدگی به تخلفات کارکنان",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=110",
+      "url": "http://www.azaruniv.ac.ir/?PageID=110"
+    },
+    {
+      "text": "عملکرد 8 ساله دانشگاه ( 1399 - 1393 )",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/عملکرد 8 ساله دانشگاه/عملکرد 8 ساله.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/عملکرد 8 ساله دانشگاه/عملکرد 8 ساله.pdf"
+    },
+    {
+      "text": "نهاد رهبری",
+      "raw_href": "http://azaruniv.nahad.ir/",
+      "url": "http://azaruniv.nahad.ir/"
+    },
+    {
+      "text": "معاونت پژوهش و فناوری",
+      "raw_href": "https://research.azaruniv.ac.ir/",
+      "url": "https://research.azaruniv.ac.ir/"
+    },
+    {
+      "text": "معاونت آموزشی و تحصیلات تکمیلی",
+      "raw_href": "https://amozeshi.azaruniv.ac.ir/",
+      "url": "https://amozeshi.azaruniv.ac.ir/"
+    },
+    {
+      "text": "معاونت اداری و مالی",
+      "raw_href": "https://emuniv.azaruniv.ac.ir/",
+      "url": "https://emuniv.azaruniv.ac.ir/"
+    },
+    {
+      "text": "معاونت دانشجویی",
+      "raw_href": "https://daneshjoe.azaruniv.ac.ir/",
+      "url": "https://daneshjoe.azaruniv.ac.ir/"
+    },
+    {
+      "text": "معاونت فرهنگی و اجتماعی",
+      "raw_href": "https://farhangi.azaruniv.ac.ir/",
+      "url": "https://farhangi.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده علوم پایه",
+      "raw_href": "https://science.azaruniv.ac.ir/",
+      "url": "https://science.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده فنی و مهندسی",
+      "raw_href": "https://eng.azaruniv.ac.ir/",
+      "url": "https://eng.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده فناوری اطلاعات و مهندسی کامپیوتر",
+      "raw_href": "https://it.azaruniv.ac.ir/",
+      "url": "https://it.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده کشاورزی",
+      "raw_href": "https://agri.azaruniv.ac.ir/",
+      "url": "https://agri.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده ادبیات و علوم انسانی",
+      "raw_href": "https://lit.azaruniv.ac.ir/",
+      "url": "https://lit.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده علوم تربیتی و روانشناسی",
+      "raw_href": "https://ed.azaruniv.ac.ir/",
+      "url": "https://ed.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشکده الهیات",
+      "raw_href": "https://theo.azaruniv.ac.ir/",
+      "url": "https://theo.azaruniv.ac.ir/"
+    },
+    {
+      "text": "آزمایشگاه شبیه سازی مولکولی",
+      "raw_href": "https://msl.azaruniv.ac.ir/",
+      "url": "https://msl.azaruniv.ac.ir/"
+    },
+    {
+      "text": "پژوهشکده مطالعات کاربردی سیستم های قدرت",
+      "raw_href": "https://riapss.azaruniv.ac.ir/?PageID=0",
+      "url": "https://riapss.azaruniv.ac.ir/?PageID=0"
+    },
+    {
+      "text": "پژوهشکده سلامت روانی- اجتماعی",
+      "raw_href": "https://ipsh.azaruniv.ac.ir/",
+      "url": "https://ipsh.azaruniv.ac.ir/"
+    },
+    {
+      "text": "آزمایشگاه تحقیقاتی شبکه های هوشمند تاب آور",
+      "raw_href": "http://rsg.azaruniv.ac.ir/",
+      "url": "http://rsg.azaruniv.ac.ir/"
+    },
+    {
+      "text": "تور مجازی دانشگاه",
+      "raw_href": "http://vtour.azaruniv.ac.ir",
+      "url": "http://vtour.azaruniv.ac.ir"
+    },
+    {
+      "text": "نشریه خبری شماره 1",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 1 .pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 1 .pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 2",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 2.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 2.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 3",
+      "raw_href": "/uploads//User/2/1398/prmagazine/نشریه 3.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/نشریه 3.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 4",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 4.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 4.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 5",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 5.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 5.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 6",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 6.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 6.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 7",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 7.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 7.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 8",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 8.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 8.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 9",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrie  9.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrie  9.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 10",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 10.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 10.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 11",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 11.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 11.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 12",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 12.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 12.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 13",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 13.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 13.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 14",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 14.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 14.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 15",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 15.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 15.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 16",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه 16-3.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه 16-3.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 19",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه شماره 19.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه شماره 19.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 20",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/noroz99 -20.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/noroz99 -20.pdf"
+    },
+    {
+      "text": "نشریه شماره 22",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه 22.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه 22.pdf"
+    },
+    {
+      "text": "نشریه شماره 23",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/بیست و سومین نشریه حبری روابط عمومی دانشگاه.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/بیست و سومین نشریه حبری روابط عمومی دانشگاه.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 24",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/24.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/24.pdf"
+    },
+    {
+      "text": "نشریه شماره 25 اسفند 99",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/25.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/25.pdf"
+    },
+    {
+      "text": "نشریه شماره 26  /  خرداد  1400",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/Nashrie 26-2 (1).pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/Nashrie 26-2 (1).pdf"
+    },
+    {
+      "text": "نشریه شماره 27",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه های دانشگاه پی دی اف/27/27.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه های دانشگاه پی دی اف/27/27.pdf"
+    },
+    {
+      "text": "نشریه شماره 30",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/nashriee 30 (1) (1).pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/nashriee 30 (1) (1).pdf"
+    },
+    {
+      "text": "نشریه 31 ویژه نامه کارمندان استخدامی جدید",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/31.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/31.pdf"
+    },
+    {
+      "text": "نشریه شماره 32",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/32.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/32.pdf"
+    },
+    {
+      "text": "نشریه شماره 33 دیماه 1401",
+      "raw_href": "/uploads//User/2//uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/33 nashree.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/33 nashree.pdf"
+    },
+    {
+      "text": "نشریه 34",
+      "raw_href": "/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/34/سی و چهارمین نشریه خبری دانشگاه.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/34/سی و چهارمین نشریه خبری دانشگاه.pdf"
+    },
+    {
+      "text": "نشریه شماره 35",
+      "raw_href": "/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/35/نشریه 35-1.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/35/نشریه 35-1.pdf"
+    },
+    {
+      "text": "نشریه 36",
+      "raw_href": "/?MID=21&Type=News&TypeID=1&id=3771",
+      "url": "https://www.azaruniv.ac.ir/?MID=21&Type=News&TypeID=1&id=3771"
+    },
+    {
+      "text": "نشریه 37",
+      "raw_href": "/?MID=21&Type=News&TypeID=1&id=3822",
+      "url": "https://www.azaruniv.ac.ir/?MID=21&Type=News&TypeID=1&id=3822"
+    },
+    {
+      "text": "نشریه 38",
+      "raw_href": "/?MID=21&Type=News&TypeID=1&id=3832",
+      "url": "https://www.azaruniv.ac.ir/?MID=21&Type=News&TypeID=1&id=3832"
+    },
+    {
+      "text": "نشریه 39",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4017/",
+      "url": "https://www.azaruniv.ac.ir/News/4017/"
+    },
+    {
+      "text": "نشریه 40",
+      "raw_href": "/?MID=21&Type=News&TypeID=1&id=4076",
+      "url": "https://www.azaruniv.ac.ir/?MID=21&Type=News&TypeID=1&id=4076"
+    },
+    {
+      "text": "نشریه 41",
+      "raw_href": "/?MID=21&Type=News&TypeID=1&id=4143",
+      "url": "https://www.azaruniv.ac.ir/?MID=21&Type=News&TypeID=1&id=4143"
+    },
+    {
+      "text": "نشریه 43",
+      "raw_href": "/uploads//User/2/1404/روابط عمومی/نشریه 43/نشریه شماره 43 .pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/روابط عمومی/نشریه 43/نشریه شماره 43 .pdf"
+    },
+    {
+      "text": "نشریه 44",
+      "raw_href": "/uploads//User/2/1404/روابط عمومی/نشریه 44/44 نشریه شماره.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/روابط عمومی/نشریه 44/44 نشریه شماره.pdf"
+    },
+    {
+      "text": "نشریه 45",
+      "raw_href": "/uploads//User/2/1404/روابط عمومی/نشریه 45/NASHREYE 45.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/روابط عمومی/نشریه 45/NASHREYE 45.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 46",
+      "raw_href": "/uploads//User/2/1405/حوزه ریاست و روابط عمومی/نشریه/نشریه الکترونیکی شماره  46.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1405/حوزه ریاست و روابط عمومی/نشریه/نشریه الکترونیکی شماره  46.pdf"
+    },
+    {
+      "text": "آرشیو ماهنامه عتف (علوم،تحقیقات و فناوری)",
+      "raw_href": "yun.ir/lznoc9",
+      "url": "https://www.azaruniv.ac.ir/yun.ir/lznoc9"
+    },
+    {
+      "text": "خبرنامه آموزش عالی",
+      "raw_href": "https://www.msrt.ir/fa/news/category/353/%D8%AE%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B9%D8%A7%D9%84%DB%8C",
+      "url": "https://www.msrt.ir/fa/news/category/353/%D8%AE%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B9%D8%A7%D9%84%DB%8C"
+    },
+    {
+      "text": "راهنمای تلفنها",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=39",
+      "url": "http://www.azaruniv.ac.ir/?PageID=39"
+    },
+    {
+      "text": "سامانه جام - اساتید",
+      "raw_href": "https://jamadmin.azaruniv.ac.ir/",
+      "url": "https://jamadmin.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه جام - دانشجویان",
+      "raw_href": "https://jam.azaruniv.ac.ir/",
+      "url": "https://jam.azaruniv.ac.ir/"
+    },
+    {
+      "text": "آموزش های آزاد و الکترونیکی",
+      "raw_href": "https://elmazaruniv.ir/",
+      "url": "https://elmazaruniv.ir/"
+    },
+    {
+      "text": "دانشگاهها",
+      "raw_href": "https://www.msrt.ir/fa/grid/146/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2",
+      "url": "https://www.msrt.ir/fa/grid/146/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2"
+    },
+    {
+      "text": "فراخوان عمومی دانشگاه شهید مدنی آذربایجان برای انتخاب مجریان طرح‌ها و پروژه‌های سرمایه‌گذاری",
+      "raw_href": "/News/4715/فراخوان-عمومی-دانشگاه-شهید-مدنی-آذربایجان-برای-انتخاب-مجریان-طرح‌ها-و-پروژه‌های-سرمایه‌گذاری.html",
+      "url": "https://www.azaruniv.ac.ir/News/4715/فراخوان-عمومی-دانشگاه-شهید-مدنی-آذربایجان-برای-انتخاب-مجریان-طرح‌ها-و-پروژه‌های-سرمایه‌گذاری.html"
+    },
+    {
+      "text": "تقویم آموزشی سال تحصیلی ۱۴۰۶-۱۴۰۵ دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "/News/4640/تقویم-آموزشی-سال-تحصیلی-۱۴۰۶-۱۴۰۵-دانشگاه-شهید-مدنی-آذربایجان-.html",
+      "url": "https://www.azaruniv.ac.ir/News/4640/تقویم-آموزشی-سال-تحصیلی-۱۴۰۶-۱۴۰۵-دانشگاه-شهید-مدنی-آذربایجان-.html"
+    },
+    {
+      "text": "راه‌اندازی خط ارتباطی مستقیم برای رسیدگی به سؤالات و مشکلات آموزشی دانشجویان دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "/News/4351/راه‌اندازی-خط-ارتباطی-مستقیم-برای-رسیدگی-به-سؤالات-و-مشکلات-آموزشی-دانشجویان-دانشگاه-شهید-مدنی-آذربایجان.html",
+      "url": "https://www.azaruniv.ac.ir/News/4351/راه‌اندازی-خط-ارتباطی-مستقیم-برای-رسیدگی-به-سؤالات-و-مشکلات-آموزشی-دانشجویان-دانشگاه-شهید-مدنی-آذربایجان.html"
+    },
+    {
+      "text": "تزود بالمعرفه واقصد رب البریه",
+      "raw_href": "/News/3487/تزود-بالمعرفه-واقصد-رب-البریه.html",
+      "url": "https://www.azaruniv.ac.ir/News/3487/تزود-بالمعرفه-واقصد-رب-البریه.html"
+    },
+    {
+      "text": "به دانش فزای و به یزدان گرای",
+      "raw_href": "/News/3486/به-دانش-فزای-و-به-یزدان-گرای--.html",
+      "url": "https://www.azaruniv.ac.ir/News/3486/به-دانش-فزای-و-به-یزدان-گرای--.html"
+    },
+    {
+      "text": "Azarbaijan Shahid Madani University: Striving for Knowledge and Virtue",
+      "raw_href": "/News/3485/Azarbaijan-Shahid-Madani-University--Striving-for-Knowledge-and-Virtue.html",
+      "url": "https://www.azaruniv.ac.ir/News/3485/Azarbaijan-Shahid-Madani-University--Striving-for-Knowledge-and-Virtue.html"
+    },
+    {
+      "text": "اتوماسیون اداری",
+      "raw_href": "https://192.168.20.80/default.aspx",
+      "url": "https://192.168.20.80/default.aspx"
+    },
+    {
+      "text": "سیستم جامع آموزش کارکنان",
+      "raw_href": "http://training.azaruniv.ac.ir/",
+      "url": "http://training.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه فیش حقوقی",
+      "raw_href": "https://192.168.20.80/login.aspx?ReturnUrl=/",
+      "url": "https://192.168.20.80/login.aspx?ReturnUrl=/"
+    },
+    {
+      "text": "سامانه پست الکترونیکی",
+      "raw_href": "https://mail.azaruniv.ac.ir",
+      "url": "https://mail.azaruniv.ac.ir"
+    },
+    {
+      "text": "اتوماسیون اداری",
+      "raw_href": "http://oa.azaruniv.ac.ir/UserLogin.aspx",
+      "url": "http://oa.azaruniv.ac.ir/UserLogin.aspx"
+    },
+    {
+      "text": "سامانه مدیریت آموزشی",
+      "raw_href": "http://sama.azaruniv.ac.ir/SamaWeb/Login.aspx",
+      "url": "http://sama.azaruniv.ac.ir/SamaWeb/Login.aspx"
+    },
+    {
+      "text": "سامانه آموزش مجازی",
+      "raw_href": "https://jamadmin.azaruniv.ac.ir/",
+      "url": "https://jamadmin.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه پرداخت حق التدریس",
+      "raw_href": "http://tadris.azaruniv.ac.ir/",
+      "url": "http://tadris.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه مدیریت نشریات دانشگاه",
+      "raw_href": "https://journal.azaruniv.ac.ir",
+      "url": "https://journal.azaruniv.ac.ir"
+    },
+    {
+      "text": "سامانه مدیریت اطلاعات پژوهشی",
+      "raw_href": "http://pajouhesh.azaruniv.ac.ir/_Pages/Default.aspx",
+      "url": "http://pajouhesh.azaruniv.ac.ir/_Pages/Default.aspx"
+    },
+    {
+      "text": "سامانه فیش حقوقی",
+      "raw_href": "https://192.168.20.80/default.aspx",
+      "url": "https://192.168.20.80/default.aspx"
+    },
+    {
+      "text": "کتابخانه مرکزی",
+      "raw_href": "http://lib.azaruniv.ac.ir",
+      "url": "http://lib.azaruniv.ac.ir"
+    },
+    {
+      "text": "سامانه آموزش مجازی",
+      "raw_href": "https://jam.azaruniv.ac.ir/",
+      "url": "https://jam.azaruniv.ac.ir/"
+    },
+    {
+      "text": "اتوماسیون تغذیه",
+      "raw_href": "https://dinning.azaruniv.ac.ir//nutLogin.asp",
+      "url": "https://dinning.azaruniv.ac.ir//nutLogin.asp"
+    },
+    {
+      "text": "سامانه مدیریت آموزشی(سما)",
+      "raw_href": "http://sama.azaruniv.ac.ir/SamaWeb/Login.aspx",
+      "url": "http://sama.azaruniv.ac.ir/SamaWeb/Login.aspx"
+    },
+    {
+      "text": "سامانه وامها و کار دانشجویی",
+      "raw_href": "https://refah.swf.ir/Account/Login/?ReturnUrl=%2F",
+      "url": "https://refah.swf.ir/Account/Login/?ReturnUrl=%2F"
+    },
+    {
+      "text": "سامانه جامع اتوماسيون خوابگاه",
+      "raw_href": "https://dormitory.azaruniv.ac.ir/Login.aspx?ReturnUrl=%2f",
+      "url": "https://dormitory.azaruniv.ac.ir/Login.aspx?ReturnUrl=%2f"
+    },
+    {
+      "text": "خدمات مشاوره اینترنتی",
+      "raw_href": "http://moshavereh.azaruniv.ac.ir/LoginPage.aspx",
+      "url": "http://moshavereh.azaruniv.ac.ir/LoginPage.aspx"
+    },
+    {
+      "text": "سامانه فعالیتهای فرهنگی و فوق برنامه",
+      "raw_href": "http://fogbar.azaruniv.ac.ir/Default.aspx",
+      "url": "http://fogbar.azaruniv.ac.ir/Default.aspx"
+    },
+    {
+      "text": "سامانه ترم تابستان",
+      "raw_href": "http://tabestan.azaruniv.ac.ir/",
+      "url": "http://tabestan.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه ارسال مدارک دکتری",
+      "raw_href": "http://madarek.azaruniv.ac.ir/",
+      "url": "http://madarek.azaruniv.ac.ir/"
+    },
+    {
+      "text": "پیاده روی دانشگاهیان دانشگاه شهید مدنی آذربایجان بمناسبت هفته تربیت بدنی و ورزش",
+      "raw_href": "/?pageid=115&GID=271",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=271"
+    },
+    {
+      "text": "تودیع و معارفه مسئولان بخش‌های برادران و خواهران هیئت عاشقان ثارالله دانشگاه",
+      "raw_href": "/?pageid=115&GID=270",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=270"
+    },
+    {
+      "text": "آیین اهتزاز پرچم مقدس جمهوری اسلامی ایران در دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "/?pageid=115&GID=269",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=269"
+    },
+    {
+      "text": "افتتاح دفتر جهاد دانشگاهی",
+      "raw_href": "/?pageid=115&GID=268",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=268"
+    },
+    {
+      "text": "بدرقه کاروان اربعین حسینی دانشگاهیان ، دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "/?pageid=115&GID=267",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=267"
+    },
+    {
+      "text": "بازدید معاون امور آموزش عالی و عمرانی سازمان برنامه و بودجه کشور",
+      "raw_href": "/?pageid=115&GID=266",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=266"
+    },
+    {
+      "text": "مراسم تجلیل از سرآمدان آموزشی دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "/?pageid=115&GID=265",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=265"
+    },
+    {
+      "text": "مراسم درختکاری به مناسبت بزرگداشت شهدای جنگ رمضان و دانش آموزان میناب",
+      "raw_href": "/?pageid=115&GID=264",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=264"
+    },
+    {
+      "text": "درختکاری شهدای رمضان و دانش آموزان میناب",
+      "raw_href": "/?pageid=115&GID=264",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=264"
+    },
+    {
+      "text": "مراسم گرامیداشت نهم دی",
+      "raw_href": "/?pageid=115&GID=262",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=262"
+    },
+    {
+      "text": "آیین معارفه نودانشجویان دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "/?pageid=115&GID=261",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=261"
+    },
+    {
+      "text": "فینال مسابقات والیبالدرون دانشگاهی",
+      "raw_href": "/?pageid=115&GID=260",
+      "url": "https://www.azaruniv.ac.ir/?pageid=115&GID=260"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/1/1/اخبار.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/1/1/اخبار.html"
+    },
+    {
+      "text": "پنجشنبه  هفتم  آبان  1405 در سومین جلسه هیئت ممیزه دانشگاه در سال ۱۴۰۵ تصویب شد ارتقای مرتبه علمی ۶ عضو هیئت علمی دانشگاه شهید مدنی آذربایجان معاون آموزشی و تحصیلات تکمیلی دانشگاه شهید مدنی آذربایجان از موافقت هیئت ممیزه دانشگاه با ارتقای مرتبه علمی سه ...",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4759/%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%db%8c-%d9%85%d8%b1%d8%aa%d8%a8%d9%87-%d8%b9%d9%84%d9%85%db%8c-%db%b6-%d8%b9%d8%b6%d9%88-%d9%87%db%8c%d8%a6%d8%aa-%d8%b9%d9%84%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/4759/%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%db%8c-%d9%85%d8%b1%d8%aa%d8%a8%d9%87-%d8%b9%d9%84%d9%85%db%8c-%db%b6-%d8%b9%d8%b6%d9%88-%d9%87%db%8c%d8%a6%d8%aa-%d8%b9%d9%84%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "سه شنبه  پنجم  آبان  1405 اطلاعیه مهم برای پذیرفته‌شدگان مقطع کارشناسی ارشد دانشگاه شهید مدنی آذربایجان آغاز کلاس‌های درس دانشجویان ورودی جدید از روز شنبه ۹ آبان‌ماه آغاز کلاس‌های درس دانشجویان ورودی جدید از روز شنبه ۹ آبان‌ماه",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4758/%d8%a2%d8%ba%d8%a7%d8%b2-%da%a9%d9%84%d8%a7%d8%b3%e2%80%8c%d9%87%d8%a7%db%8c-%d8%af%d8%b1%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b1%d9%88%d8%af%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/4758/%d8%a2%d8%ba%d8%a7%d8%b2-%da%a9%d9%84%d8%a7%d8%b3%e2%80%8c%d9%87%d8%a7%db%8c-%d8%af%d8%b1%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b1%d9%88%d8%af%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87.html"
+    },
+    {
+      "text": "سه شنبه  پنجم  آبان  1405 با هدف حمایت از ایده‌های نوآورانه و توسعه مهارت‌های کارآفرینانه دانشجویان کانون کارآفرینی دانشگاه شهید مدنی آذربایجان با تأکید بر پیوند خلاقیت، نوآوری و مهارت‌آموزی افتتاح شد به گزارش روابط عمومی دانشگاه شهید مدنی آذربایجان، آیین افتتاح کانون کارآفرینی این دانشگاه با هدف فراهم‌سازی بس ...",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4757/%da%a9%d8%a7%d9%86%d9%88%d9%86-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%a7-%d8%aa%d8%a3%da%a9%db%8c%d8%af-%d8%a8%d8%b1-%d9%be%db%8c%d9%88%d9%86%d8%af-%d8%ae%d9%84%d8%a7%d9%82%db%8c%d8%aa%d8%8c-%d9%86%d9%88%d8%a2%d9%88%d8%b1%db%8c-%d9%88-%d9%85%d9%87%d8%a7%d8%b1%d8%aa%e2%80%8c%d8%a2%d9%85%d9%88%d8%b2%db%8c-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4757/%da%a9%d8%a7%d9%86%d9%88%d9%86-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%a7-%d8%aa%d8%a3%da%a9%db%8c%d8%af-%d8%a8%d8%b1-%d9%be%db%8c%d9%88%d9%86%d8%af-%d8%ae%d9%84%d8%a7%d9%82%db%8c%d8%aa%d8%8c-%d9%86%d9%88%d8%a2%d9%88%d8%b1%db%8c-%d9%88-%d9%85%d9%87%d8%a7%d8%b1%d8%aa%e2%80%8c%d8%a2%d9%85%d9%88%d8%b2%db%8c-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "سه شنبه  پنجم  آبان  1405 اثر مشترک عضو هیئت علمی دانشگاه شهید مدنی آذربایجان و عضو هیئت علمی پژوهشگاه حوزه و دانشگاه، جایگاه خود را در مطالعات دانشگاهی و حوزوی تثبیت کرد کتاب «زن در قرآن» به چاپ دهم رسید کتاب «زن در قرآن»، تألیف مشترک دکتر رضا دهقان‌نژاد، عضو هیئت علمی گروه فقه و حقوق اسلامی دانشگاه شهید مدنی آذر ...",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4756/%da%a9%d8%aa%d8%a7%d8%a8-%c2%ab%d8%b2%d9%86-%d8%af%d8%b1-%d9%82%d8%b1%d8%a2%d9%86%c2%bb-%d8%a8%d9%87-%da%86%d8%a7%d9%be-%d8%af%d9%87%d9%85-%d8%b1%d8%b3%db%8c%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4756/%da%a9%d8%aa%d8%a7%d8%a8-%c2%ab%d8%b2%d9%86-%d8%af%d8%b1-%d9%82%d8%b1%d8%a2%d9%86%c2%bb-%d8%a8%d9%87-%da%86%d8%a7%d9%be-%d8%af%d9%87%d9%85-%d8%b1%d8%b3%db%8c%d8%af.html"
+    },
+    {
+      "text": "سه شنبه  پنجم  آبان  1405 با هدف تبیین ابعاد حکمرانی فرهنگی و بازخوانی مبانی هویت اسلامی ـ ایرانی برگزار می‌شود؛ فراخوان شرکت در همایش بین‌المللی «حکمرانی فرهنگی و هویت اسلامی ـ ایرانی در مکتب مجاهد شهید امام خامنه‌ای» به گزارش روابط عمومی دانشگاه شهید مدنی آذربایجان، همایش بین‌المللی «حکمرانی فرهنگی و هویت اسلامی ـ ایرانی در م ...",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4755/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa-%d8%af%d8%b1-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d8%a8%db%8c%d9%86%e2%80%8c%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%c2%ab%d8%ad%da%a9%d9%85%d8%b1%d8%a7%d9%86%db%8c-%d9%81%d8%b1%d9%87%d9%86%da%af%db%8c-%d9%88-%d9%87%d9%88%db%8c%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d9%80-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c-%d8%af%d8%b1-%d9%85%da%a9%d8%aa%d8%a8-%d9%85%d8%ac%d8%a7%d9%87%d8%af-%d8%b4%d9%87%db%8c%d8%af-%d8%a7%d9%85%d8%a7%d9%85-%d8%ae%d8%a7%d9%85%d9%86%d9%87%e2%80%8c%d8%a7%db%8c%c2%bb.html",
+      "url": "https://www.azaruniv.ac.ir/News/4755/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b4%d8%b1%da%a9%d8%aa-%d8%af%d8%b1-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d8%a8%db%8c%d9%86%e2%80%8c%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%c2%ab%d8%ad%da%a9%d9%85%d8%b1%d8%a7%d9%86%db%8c-%d9%81%d8%b1%d9%87%d9%86%da%af%db%8c-%d9%88-%d9%87%d9%88%db%8c%d8%aa-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d9%80-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c-%d8%af%d8%b1-%d9%85%da%a9%d8%aa%d8%a8-%d9%85%d8%ac%d8%a7%d9%87%d8%af-%d8%b4%d9%87%db%8c%d8%af-%d8%a7%d9%85%d8%a7%d9%85-%d8%ae%d8%a7%d9%85%d9%86%d9%87%e2%80%8c%d8%a7%db%8c%c2%bb.html"
+    },
+    {
+      "text": "05 آبان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4758/%d8%a2%d8%ba%d8%a7%d8%b2-%da%a9%d9%84%d8%a7%d8%b3%e2%80%8c%d9%87%d8%a7%db%8c-%d8%af%d8%b1%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b1%d9%88%d8%af%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/4758/%d8%a2%d8%ba%d8%a7%d8%b2-%da%a9%d9%84%d8%a7%d8%b3%e2%80%8c%d9%87%d8%a7%db%8c-%d8%af%d8%b1%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b1%d9%88%d8%af%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87.html"
+    },
+    {
+      "text": "آغاز کلاس‌های درس دانشجویان ورودی جدید از روز شنبه ۹ آبان‌ماه",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4758/%d8%a2%d8%ba%d8%a7%d8%b2-%da%a9%d9%84%d8%a7%d8%b3%e2%80%8c%d9%87%d8%a7%db%8c-%d8%af%d8%b1%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b1%d9%88%d8%af%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/4758/%d8%a2%d8%ba%d8%a7%d8%b2-%da%a9%d9%84%d8%a7%d8%b3%e2%80%8c%d9%87%d8%a7%db%8c-%d8%af%d8%b1%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b1%d9%88%d8%af%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87.html"
+    },
+    {
+      "text": "04 آبان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4749/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d9%88-%d8%aa%d8%b4%da%a9%db%8c%d9%84-%d9%be%d8%b1%d9%88%d9%86%d8%af%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%86%d8%ae%d8%a8%d9%87-%d8%b4%d8%a7%d9%87%d8%af-%d9%88-%d8%a7%db%8c%d8%ab%d8%a7%d8%b1%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/4749/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d9%88-%d8%aa%d8%b4%da%a9%db%8c%d9%84-%d9%be%d8%b1%d9%88%d9%86%d8%af%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%86%d8%ae%d8%a8%d9%87-%d8%b4%d8%a7%d9%87%d8%af-%d9%88-%d8%a7%db%8c%d8%ab%d8%a7%d8%b1%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "فراخوان شناسایی و تشکیل پرونده دانشجویان نخبه شاهد و ایثارگر دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4749/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d9%88-%d8%aa%d8%b4%da%a9%db%8c%d9%84-%d9%be%d8%b1%d9%88%d9%86%d8%af%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%86%d8%ae%d8%a8%d9%87-%d8%b4%d8%a7%d9%87%d8%af-%d9%88-%d8%a7%db%8c%d8%ab%d8%a7%d8%b1%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/4749/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d9%88-%d8%aa%d8%b4%da%a9%db%8c%d9%84-%d9%be%d8%b1%d9%88%d9%86%d8%af%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%86%d8%ae%d8%a8%d9%87-%d8%b4%d8%a7%d9%87%d8%af-%d9%88-%d8%a7%db%8c%d8%ab%d8%a7%d8%b1%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "04 آبان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4748/%d8%ae%d8%b7-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86-%d8%b4%d8%a8%d8%a7%d9%86%d9%87%e2%80%8c%d8%b1%d9%88%d8%b2%db%8c-%d9%88%db%8c%da%98%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%b9%d9%84%d9%88%d9%85%d8%9b-%d9%81%d8%b1%d8%b5%d8%aa%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d8%b1%db%8c%d8%a7%d9%81%d8%aa-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%af%d8%b1-%d9%84%d8%ad%d8%b8%d8%a7%d8%aa-%d8%af%d8%b4%d9%88%d8%a7%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/4748/%d8%ae%d8%b7-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86-%d8%b4%d8%a8%d8%a7%d9%86%d9%87%e2%80%8c%d8%b1%d9%88%d8%b2%db%8c-%d9%88%db%8c%da%98%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%b9%d9%84%d9%88%d9%85%d8%9b-%d9%81%d8%b1%d8%b5%d8%aa%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d8%b1%db%8c%d8%a7%d9%81%d8%aa-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%af%d8%b1-%d9%84%d8%ad%d8%b8%d8%a7%d8%aa-%d8%af%d8%b4%d9%88%d8%a7%d8%b1.html"
+    },
+    {
+      "text": "خط بحران شبانه‌روزی ویژه دانشجویان وزارت علوم؛ فرصتی برای دریافت حمایت تخصصی در لحظات دشوار",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4748/%d8%ae%d8%b7-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86-%d8%b4%d8%a8%d8%a7%d9%86%d9%87%e2%80%8c%d8%b1%d9%88%d8%b2%db%8c-%d9%88%db%8c%da%98%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%b9%d9%84%d9%88%d9%85%d8%9b-%d9%81%d8%b1%d8%b5%d8%aa%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d8%b1%db%8c%d8%a7%d9%81%d8%aa-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%af%d8%b1-%d9%84%d8%ad%d8%b8%d8%a7%d8%aa-%d8%af%d8%b4%d9%88%d8%a7%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/4748/%d8%ae%d8%b7-%d8%a8%d8%ad%d8%b1%d8%a7%d9%86-%d8%b4%d8%a8%d8%a7%d9%86%d9%87%e2%80%8c%d8%b1%d9%88%d8%b2%db%8c-%d9%88%db%8c%da%98%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%b9%d9%84%d9%88%d9%85%d8%9b-%d9%81%d8%b1%d8%b5%d8%aa%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d8%b1%db%8c%d8%a7%d9%81%d8%aa-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%af%d8%b1-%d9%84%d8%ad%d8%b8%d8%a7%d8%aa-%d8%af%d8%b4%d9%88%d8%a7%d8%b1.html"
+    },
+    {
+      "text": "03 آبان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4747/-%d8%a2%d8%ba%d8%a7%d8%b2-%d8%ab%d8%a8%d8%aa-%d8%af%d8%b1%d8%ae%d9%88%d8%a7%d8%b3%d8%aa-%d8%b5%d8%af%d9%88%d8%b1-%da%a9%d8%a7%d8%b1%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%a7%d8%b2-%db%b3-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4747/-%d8%a2%d8%ba%d8%a7%d8%b2-%d8%ab%d8%a8%d8%aa-%d8%af%d8%b1%d8%ae%d9%88%d8%a7%d8%b3%d8%aa-%d8%b5%d8%af%d9%88%d8%b1-%da%a9%d8%a7%d8%b1%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%a7%d8%b2-%db%b3-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "آغاز ثبت درخواست صدور کارت دانشجویی از ۳ آبان‌ماه ۱۴۰۵",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4747/-%d8%a2%d8%ba%d8%a7%d8%b2-%d8%ab%d8%a8%d8%aa-%d8%af%d8%b1%d8%ae%d9%88%d8%a7%d8%b3%d8%aa-%d8%b5%d8%af%d9%88%d8%b1-%da%a9%d8%a7%d8%b1%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%a7%d8%b2-%db%b3-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4747/-%d8%a2%d8%ba%d8%a7%d8%b2-%d8%ab%d8%a8%d8%aa-%d8%af%d8%b1%d8%ae%d9%88%d8%a7%d8%b3%d8%aa-%d8%b5%d8%af%d9%88%d8%b1-%da%a9%d8%a7%d8%b1%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%a7%d8%b2-%db%b3-%d8%a2%d8%a8%d8%a7%d9%86%e2%80%8c%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "15 مهر",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4720/%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d8%ad%d8%b1%da%a9%d8%aa-%d9%82%d8%b7%d8%a7%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a7%d8%b2-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4720/%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d8%ad%d8%b1%da%a9%d8%aa-%d9%82%d8%b7%d8%a7%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a7%d8%b2-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "اعلام برنامه حرکت قطار دانشگاه از ۱۸ مهرماه ۱۴۰۵",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4720/%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d8%ad%d8%b1%da%a9%d8%aa-%d9%82%d8%b7%d8%a7%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a7%d8%b2-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4720/%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d8%ad%d8%b1%da%a9%d8%aa-%d9%82%d8%b7%d8%a7%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a7%d8%b2-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "13 مهر",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4719/%d8%a7%d8%b2-%d8%b3%d8%b1%da%af%db%8c%d8%b1%db%8c-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa%e2%80%8c%d9%87%d8%a7%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c-%d8%a8%d9%87%e2%80%8c%d8%b5%d9%88%d8%b1%d8%aa-%d8%ad%d8%b6%d9%88%d8%b1%db%8c-%d8%a7%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4719/%d8%a7%d8%b2-%d8%b3%d8%b1%da%af%db%8c%d8%b1%db%8c-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa%e2%80%8c%d9%87%d8%a7%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c-%d8%a8%d9%87%e2%80%8c%d8%b5%d9%88%d8%b1%d8%aa-%d8%ad%d8%b6%d9%88%d8%b1%db%8c-%d8%a7%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "از سرگیری فعالیت‌های آموزشی به‌صورت حضوری از شنبه ۱۸ مهرماه ۱۴۰۵",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4719/%d8%a7%d8%b2-%d8%b3%d8%b1%da%af%db%8c%d8%b1%db%8c-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa%e2%80%8c%d9%87%d8%a7%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c-%d8%a8%d9%87%e2%80%8c%d8%b5%d9%88%d8%b1%d8%aa-%d8%ad%d8%b6%d9%88%d8%b1%db%8c-%d8%a7%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4719/%d8%a7%d8%b2-%d8%b3%d8%b1%da%af%db%8c%d8%b1%db%8c-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa%e2%80%8c%d9%87%d8%a7%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c-%d8%a8%d9%87%e2%80%8c%d8%b5%d9%88%d8%b1%d8%aa-%d8%ad%d8%b6%d9%88%d8%b1%db%8c-%d8%a7%d8%b2-%d8%b4%d9%86%d8%a8%d9%87-%db%b1%db%b8-%d9%85%d9%87%d8%b1%d9%85%d8%a7%d9%87-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "12 مهر",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4715/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d9%85%d8%ac%d8%b1%db%8c%d8%a7%d9%86-%d8%b7%d8%b1%d8%ad%e2%80%8c%d9%87%d8%a7-%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87%e2%80%8c%d9%87%d8%a7%db%8c-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%e2%80%8c%da%af%d8%b0%d8%a7%d8%b1%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/4715/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d9%85%d8%ac%d8%b1%db%8c%d8%a7%d9%86-%d8%b7%d8%b1%d8%ad%e2%80%8c%d9%87%d8%a7-%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87%e2%80%8c%d9%87%d8%a7%db%8c-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%e2%80%8c%da%af%d8%b0%d8%a7%d8%b1%db%8c.html"
+    },
+    {
+      "text": "فراخوان عمومی دانشگاه شهید مدنی آذربایجان برای انتخاب مجریان طرح‌ها و پروژه‌های سرمایه‌گذاری",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4715/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d9%85%d8%ac%d8%b1%db%8c%d8%a7%d9%86-%d8%b7%d8%b1%d8%ad%e2%80%8c%d9%87%d8%a7-%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87%e2%80%8c%d9%87%d8%a7%db%8c-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%e2%80%8c%da%af%d8%b0%d8%a7%d8%b1%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/4715/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d9%85%d8%ac%d8%b1%db%8c%d8%a7%d9%86-%d8%b7%d8%b1%d8%ad%e2%80%8c%d9%87%d8%a7-%d9%88-%d9%be%d8%b1%d9%88%da%98%d9%87%e2%80%8c%d9%87%d8%a7%db%8c-%d8%b3%d8%b1%d9%85%d8%a7%db%8c%d9%87%e2%80%8c%da%af%d8%b0%d8%a7%d8%b1%db%8c.html"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/45/43/اخبار-وسط.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/45/43/اخبار-وسط.html"
+    },
+    {
+      "text": "عکس",
+      "raw_href": "#image",
+      "url": "https://www.azaruniv.ac.ir/#image"
+    },
+    {
+      "text": "صدا",
+      "raw_href": "#audio",
+      "url": "https://www.azaruniv.ac.ir/#audio"
+    },
+    {
+      "text": "فیلم",
+      "raw_href": "#video",
+      "url": "https://www.azaruniv.ac.ir/#video"
+    },
+    {
+      "text": "35",
+      "raw_href": "https://www.azaruniv.ac.ir/?MID=79&GID=1",
+      "url": "https://www.azaruniv.ac.ir/?MID=79&GID=1"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "https://www.azaruniv.ac.ir/?MID=79",
+      "url": "https://www.azaruniv.ac.ir/?MID=79"
+    },
+    {
+      "text": "Davoud amini Director International Academic Cooperation Office",
+      "raw_href": "https://www.azaruniv.ac.ir/?MID=11202&type=0&SID=16",
+      "url": "https://www.azaruniv.ac.ir/?MID=11202&type=0&SID=16"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "https://www.azaruniv.ac.ir/?MID=11201&TypeID=1",
+      "url": "https://www.azaruniv.ac.ir/?MID=11201&TypeID=1"
+    },
+    {
+      "text": "در رثای قائد امت اسلامی/ دکتر طاهر کریم زاده مسئول نهاد نمایندگی مقام معظم رهبری در دانشگاه",
+      "raw_href": "https://www.azaruniv.ac.ir/?MID=11202&type=1&SID=43",
+      "url": "https://www.azaruniv.ac.ir/?MID=11202&type=1&SID=43"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "https://www.azaruniv.ac.ir/?MID=11201&TypeID=2",
+      "url": "https://www.azaruniv.ac.ir/?MID=11201&TypeID=2"
+    },
+    {
+      "text": "سامانه یکپارچه آموزش کارکنان",
+      "raw_href": "http://training.azaruniv.ac.ir/",
+      "url": "http://training.azaruniv.ac.ir/"
+    },
+    {
+      "text": "بیمه درمان تکمیلی کارکنان",
+      "raw_href": "/?pageid=121",
+      "url": "https://www.azaruniv.ac.ir/?pageid=121"
+    },
+    {
+      "text": "راهنمای دانشگاه به سه زبان (فارسی، انگلیسی، عربی)",
+      "raw_href": "/uploads/user/396/files/map.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/396/files/map.pdf"
+    },
+    {
+      "text": "انتخاب واحد و شروع کلاسها",
+      "raw_href": "http://sama.azaruniv.ac.ir/SamaWeb/Login.aspx",
+      "url": "http://sama.azaruniv.ac.ir/SamaWeb/Login.aspx"
+    },
+    {
+      "text": "پایان کلاس ها و امتحانات",
+      "raw_href": "#",
+      "url": "https://www.azaruniv.ac.ir/"
+    },
+    {
+      "text": "حذف و اضافه",
+      "raw_href": "#",
+      "url": "https://www.azaruniv.ac.ir/"
+    },
+    {
+      "text": "تحصیلات تکمیلی",
+      "raw_href": "#",
+      "url": "https://www.azaruniv.ac.ir/"
+    },
+    {
+      "text": "تسویه حساب الکترونیکی",
+      "raw_href": "/Uploads/User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf",
+      "url": "https://www.azaruniv.ac.ir/Uploads/User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf"
+    },
+    {
+      "text": "فرم های اموزشی کارشناسی",
+      "raw_href": "http://amozeshi.azaruniv.ac.ir/?PageID=25",
+      "url": "http://amozeshi.azaruniv.ac.ir/?PageID=25"
+    },
+    {
+      "text": "فرم های آموزشی تحصیلات تکمیلی",
+      "raw_href": "http://amozeshi.azaruniv.ac.ir/?PageID=76",
+      "url": "http://amozeshi.azaruniv.ac.ir/?PageID=76"
+    },
+    {
+      "text": "دانلود تقویم آموزشی",
+      "raw_href": "/uploads/user/2/1405/معاونت ها/آموزش/تقویم جدید 1406/تقویم آموزشی 1406.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/2/1405/معاونت ها/آموزش/تقویم جدید 1406/تقویم آموزشی 1406.pdf"
+    },
+    {
+      "text": "اطلاعیه های آموزشی",
+      "raw_href": "http://amozeshi.azaruniv.ac.ir/",
+      "url": "http://amozeshi.azaruniv.ac.ir/"
+    },
+    {
+      "text": "آیین تکریم و معارفه رئیس دانشگاه شهید مدنی آذربایجان برگزار شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4340/%d8%a2%db%8c%db%8c%d9%86-%d8%aa%da%a9%d8%b1%db%8c%d9%85-%d9%88-%d9%85%d8%b9%d8%a7%d8%b1%d9%81%d9%87-%d8%b1%d8%a6%db%8c%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1%da%af%d8%b2%d8%a7%d8%b1-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4340/%d8%a2%db%8c%db%8c%d9%86-%d8%aa%da%a9%d8%b1%db%8c%d9%85-%d9%88-%d9%85%d8%b9%d8%a7%d8%b1%d9%81%d9%87-%d8%b1%d8%a6%db%8c%d8%b3-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1%da%af%d8%b2%d8%a7%d8%b1-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "با حضور استاندار آذربایجان شرقی نیروگاه ۹۶ مگاواتی خورشیدی در دانشگاه شهید مدنی‌ آذربایجان کلنگ زنی شد.",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4332/%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af%d8%a7%d8%b1-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b4%d8%b1%d9%82%db%8c-%d9%86%db%8c%d8%b1%d9%88%da%af%d8%a7%d9%87-%db%b9%db%b6-%d9%85%da%af%d8%a7%d9%88%d8%a7%d8%aa%db%8c-%d8%ae%d9%88%d8%b1%d8%b4%db%8c%d8%af%db%8c-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c%e2%80%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%da%a9%d9%84%d9%86%da%af-%d8%b2%d9%86%db%8c-%d8%b4%d8%af-.html",
+      "url": "https://www.azaruniv.ac.ir/News/4332/%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af%d8%a7%d8%b1-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%b4%d8%b1%d9%82%db%8c-%d9%86%db%8c%d8%b1%d9%88%da%af%d8%a7%d9%87-%db%b9%db%b6-%d9%85%da%af%d8%a7%d9%88%d8%a7%d8%aa%db%8c-%d8%ae%d9%88%d8%b1%d8%b4%db%8c%d8%af%db%8c-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c%e2%80%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%da%a9%d9%84%d9%86%da%af-%d8%b2%d9%86%db%8c-%d8%b4%d8%af-.html"
+    },
+    {
+      "text": "گیاهان دارویی، گنج پنهان اقتصاد ملی؛ از چالش تجاری‌ سازی تا فرصت‌ های جهانی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4331/%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c%d8%8c-%da%af%d9%86%d8%ac-%d9%be%d9%86%d9%87%d8%a7%d9%86-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%85%d9%84%db%8c%d8%9b-%d8%a7%d8%b2-%da%86%d8%a7%d9%84%d8%b4-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c%e2%80%8c-%d8%b3%d8%a7%d8%b2%db%8c-%d8%aa%d8%a7-%d9%81%d8%b1%d8%b5%d8%aa%e2%80%8c-%d9%87%d8%a7%db%8c-%d8%ac%d9%87%d8%a7%d9%86%db%8c%c2%a0.html",
+      "url": "https://www.azaruniv.ac.ir/News/4331/%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c%d8%8c-%da%af%d9%86%d8%ac-%d9%be%d9%86%d9%87%d8%a7%d9%86-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%85%d9%84%db%8c%d8%9b-%d8%a7%d8%b2-%da%86%d8%a7%d9%84%d8%b4-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c%e2%80%8c-%d8%b3%d8%a7%d8%b2%db%8c-%d8%aa%d8%a7-%d9%81%d8%b1%d8%b5%d8%aa%e2%80%8c-%d9%87%d8%a7%db%8c-%d8%ac%d9%87%d8%a7%d9%86%db%8c%c2%a0.html"
+    },
+    {
+      "text": "رئیس سازمان امور دانشجویان اعلام کرد: ۸۴ درصد ظرفیت های دانشگاهی کشور پس از انقلاب اسلامی ایجاد شده است / معاون وزیر علوم و رئیس سازمان امور دانشجویان کشور در آیین معارفه سرپرست دانشگاه شهید مدنی آذربایجان گفت: ۸۴ درصد ظرفیت های دانشگاهی کشور پس از انقلاب اسلامی ایجاد شده است.",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3432/%d8%b1%d8%a6%db%8c%d8%b3-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d8%a7%d9%85%d9%88%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%da%a9%d8%b1%d8%af--%db%b8%db%b4-%d8%af%d8%b1%d8%b5%d8%af-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87%db%8c-%da%a9%d8%b4%d9%88%d8%b1-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a7%d9%86%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%b4%d8%af%d9%87-%d8%a7%d8%b3%d8%aa---%d9%85%d8%b9%d8%a7%d9%88%d9%86-%d9%88%d8%b2%db%8c%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d9%88-%d8%b1%d8%a6%db%8c%d8%b3-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d8%a7%d9%85%d9%88%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%da%a9%d8%b4%d9%88%d8%b1-%d8%af%d8%b1-%d8%a2%db%8c%db%8c%d9%86-%d9%85%d8%b9%d8%a7%d8%b1%d9%81%d9%87-%d8%b3%d8%b1%d9%be%d8%b1%d8%b3%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%da%af%d9%81%d8%aa--%db%b8%db%b4-%d8%af%d8%b1%d8%b5%d8%af-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87%db%8c-%da%a9%d8%b4%d9%88%d8%b1-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a7%d9%86%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%b4%d8%af%d9%87-%d8%a7%d8%b3%d8%aa--.html",
+      "url": "https://www.azaruniv.ac.ir/News/3432/%d8%b1%d8%a6%db%8c%d8%b3-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d8%a7%d9%85%d9%88%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%da%a9%d8%b1%d8%af--%db%b8%db%b4-%d8%af%d8%b1%d8%b5%d8%af-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87%db%8c-%da%a9%d8%b4%d9%88%d8%b1-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a7%d9%86%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%b4%d8%af%d9%87-%d8%a7%d8%b3%d8%aa---%d9%85%d8%b9%d8%a7%d9%88%d9%86-%d9%88%d8%b2%db%8c%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d9%88-%d8%b1%d8%a6%db%8c%d8%b3-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d8%a7%d9%85%d9%88%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%da%a9%d8%b4%d9%88%d8%b1-%d8%af%d8%b1-%d8%a2%db%8c%db%8c%d9%86-%d9%85%d8%b9%d8%a7%d8%b1%d9%81%d9%87-%d8%b3%d8%b1%d9%be%d8%b1%d8%b3%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%da%af%d9%81%d8%aa--%db%b8%db%b4-%d8%af%d8%b1%d8%b5%d8%af-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87%db%8c-%da%a9%d8%b4%d9%88%d8%b1-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a7%d9%86%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c-%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d8%b4%d8%af%d9%87-%d8%a7%d8%b3%d8%aa--.html"
+    },
+    {
+      "text": "انتخاب مقاله دانشجوی دانشگاه شهید مدنی آذربایجان به عنوان برترین مقاله در بخش پوستر",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3302/%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d9%87-%d8%b9%d9%86%d9%88%d8%a7%d9%86-%d8%a8%d8%b1%d8%aa%d8%b1%db%8c%d9%86-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d8%af%d8%b1-%d8%a8%d8%ae%d8%b4-%d9%be%d9%88%d8%b3%d8%aa%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/3302/%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d9%87-%d8%b9%d9%86%d9%88%d8%a7%d9%86-%d8%a8%d8%b1%d8%aa%d8%b1%db%8c%d9%86-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d8%af%d8%b1-%d8%a8%d8%ae%d8%b4-%d9%be%d9%88%d8%b3%d8%aa%d8%b1.html"
+    },
+    {
+      "text": "دانشگاه شهید مدنی آذربایجان با ۵ دانشگاه از کشور ترکیه تفاهم‌نامه همکاری امضا کرد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3288/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%a7-%db%b5-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a7%d8%b2-%da%a9%d8%b4%d9%88%d8%b1-%d8%aa%d8%b1%da%a9%db%8c%d9%87-%d8%aa%d9%81%d8%a7%d9%87%d9%85%e2%80%8c%d9%86%d8%a7%d9%85%d9%87-%d9%87%d9%85%da%a9%d8%a7%d8%b1%db%8c-%d8%a7%d9%85%d8%b6%d8%a7-%da%a9%d8%b1%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/3288/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%a8%d8%a7-%db%b5-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%a7%d8%b2-%da%a9%d8%b4%d9%88%d8%b1-%d8%aa%d8%b1%da%a9%db%8c%d9%87-%d8%aa%d9%81%d8%a7%d9%87%d9%85%e2%80%8c%d9%86%d8%a7%d9%85%d9%87-%d9%87%d9%85%da%a9%d8%a7%d8%b1%db%8c-%d8%a7%d9%85%d8%b6%d8%a7-%da%a9%d8%b1%d8%af.html"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/44/42/اخبار-دانشگاه-در-رسانه-ها.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/44/42/اخبار-دانشگاه-در-رسانه-ها.html"
+    },
+    {
+      "text": "مزایده اجاره محل با کاربری و ارائه خدمات مهدکودک در دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4678/%d9%85%d8%b2%d8%a7%db%8c%d8%af%d9%87-%d8%a7%d8%ac%d8%a7%d8%b1%d9%87-%d9%85%d8%ad%d9%84-%d8%a8%d8%a7-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%db%8c-%d9%88-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%85%d9%87%d8%af%da%a9%d9%88%d8%af%da%a9-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/4678/%d9%85%d8%b2%d8%a7%db%8c%d8%af%d9%87-%d8%a7%d8%ac%d8%a7%d8%b1%d9%87-%d9%85%d8%ad%d9%84-%d8%a8%d8%a7-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%db%8c-%d9%88-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%85%d9%87%d8%af%da%a9%d9%88%d8%af%da%a9-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "فراخوان تجدید مناقصه عمومی یک‌مرحله‌ای ارائه خدمات تنظیفی، پشتیبانی و عمومی دانشگاه شهید مدنی آذربایجان منتشر شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4662/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%aa%d8%ac%d8%af%db%8c%d8%af-%d9%85%d9%86%d8%a7%d9%82%d8%b5%d9%87-%d8%b9%d9%85%d9%88%d9%85%db%8c-%db%8c%da%a9%e2%80%8c%d9%85%d8%b1%d8%ad%d9%84%d9%87%e2%80%8c%d8%a7%db%8c-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%aa%d9%86%d8%b8%db%8c%d9%81%db%8c%d8%8c-%d9%be%d8%b4%d8%aa%db%8c%d8%a8%d8%a7%d9%86%db%8c-%d9%88-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d9%86%d8%aa%d8%b4%d8%b1-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4662/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%aa%d8%ac%d8%af%db%8c%d8%af-%d9%85%d9%86%d8%a7%d9%82%d8%b5%d9%87-%d8%b9%d9%85%d9%88%d9%85%db%8c-%db%8c%da%a9%e2%80%8c%d9%85%d8%b1%d8%ad%d9%84%d9%87%e2%80%8c%d8%a7%db%8c-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%aa%d9%86%d8%b8%db%8c%d9%81%db%8c%d8%8c-%d9%be%d8%b4%d8%aa%db%8c%d8%a8%d8%a7%d9%86%db%8c-%d9%88-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d9%86%d8%aa%d8%b4%d8%b1-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "تجدید مناقصه عمومی یک‌مرحله‌ای نگهداری فضای سبز دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4661/%d8%aa%d8%ac%d8%af%db%8c%d8%af-%d9%85%d9%86%d8%a7%d9%82%d8%b5%d9%87-%d8%b9%d9%85%d9%88%d9%85%db%8c-%db%8c%da%a9%e2%80%8c%d9%85%d8%b1%d8%ad%d9%84%d9%87%e2%80%8c%d8%a7%db%8c-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-.html",
+      "url": "https://www.azaruniv.ac.ir/News/4661/%d8%aa%d8%ac%d8%af%db%8c%d8%af-%d9%85%d9%86%d8%a7%d9%82%d8%b5%d9%87-%d8%b9%d9%85%d9%88%d9%85%db%8c-%db%8c%da%a9%e2%80%8c%d9%85%d8%b1%d8%ad%d9%84%d9%87%e2%80%8c%d8%a7%db%8c-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-.html"
+    },
+    {
+      "text": "واگذاری ارائه خدمات تنظیفی، پشتیبانی و عمومی و نگهداری فضای سبز دانشگاه در سال ۱۴۰۵",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4646/%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%aa%d9%86%d8%b8%db%8c%d9%81%db%8c%d8%8c-%d9%be%d8%b4%d8%aa%db%8c%d8%a8%d8%a7%d9%86%db%8c-%d9%88-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%af%d8%b1-%d8%b3%d8%a7%d9%84-%db%b1%db%b4%db%b0%db%b5.html",
+      "url": "https://www.azaruniv.ac.ir/News/4646/%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a7%d8%b1%d8%a7%d8%a6%d9%87-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%aa%d9%86%d8%b8%db%8c%d9%81%db%8c%d8%8c-%d9%be%d8%b4%d8%aa%db%8c%d8%a8%d8%a7%d9%86%db%8c-%d9%88-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%af%d8%b1-%d8%b3%d8%a7%d9%84-%db%b1%db%b4%db%b0%db%b5.html"
+    },
+    {
+      "text": "آگهی مناقصه عمومی قرارداد برون‌سپاری مدیریت و نگهداری سراهای دانشجویی دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4641/%d8%a2%da%af%d9%87%db%8c-%d9%85%d9%86%d8%a7%d9%82%d8%b5%d9%87-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d9%82%d8%b1%d8%a7%d8%b1%d8%af%d8%a7%d8%af-%d8%a8%d8%b1%d9%88%d9%86%e2%80%8c%d8%b3%d9%be%d8%a7%d8%b1%db%8c-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d8%b3%d8%b1%d8%a7%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/4641/%d8%a2%da%af%d9%87%db%8c-%d9%85%d9%86%d8%a7%d9%82%d8%b5%d9%87-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d9%82%d8%b1%d8%a7%d8%b1%d8%af%d8%a7%d8%af-%d8%a8%d8%b1%d9%88%d9%86%e2%80%8c%d8%b3%d9%be%d8%a7%d8%b1%db%8c-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d8%b3%d8%b1%d8%a7%d9%87%d8%a7%db%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "فراخوان عمومی واگذاری بوفه–رستوران «میزبان» (طرح تاک) دانشگاه شهید مدنی آذربایجان منتشر شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4635/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a8%d9%88%d9%81%d9%87%e2%80%93%d8%b1%d8%b3%d8%aa%d9%88%d8%b1%d8%a7%d9%86-%c2%ab%d9%85%db%8c%d8%b2%d8%a8%d8%a7%d9%86%c2%bb-(%d8%b7%d8%b1%d8%ad-%d8%aa%d8%a7%da%a9)-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d9%86%d8%aa%d8%b4%d8%b1-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4635/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d9%85%d9%88%d9%85%db%8c-%d9%88%d8%a7%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a8%d9%88%d9%81%d9%87%e2%80%93%d8%b1%d8%b3%d8%aa%d9%88%d8%b1%d8%a7%d9%86-%c2%ab%d9%85%db%8c%d8%b2%d8%a8%d8%a7%d9%86%c2%bb-(%d8%b7%d8%b1%d8%ad-%d8%aa%d8%a7%da%a9)-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d9%86%d8%aa%d8%b4%d8%b1-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "آگهی مزایده اجاره سالن ورزشی پردیس تبریز دانشگاه شهید مدنی آذربایجان منتشر شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4633/%d8%a2%da%af%d9%87%db%8c-%d9%85%d8%b2%d8%a7%db%8c%d8%af%d9%87-%d8%a7%d8%ac%d8%a7%d8%b1%d9%87-%d8%b3%d8%a7%d9%84%d9%86-%d9%88%d8%b1%d8%b2%d8%b4%db%8c-%d9%be%d8%b1%d8%af%db%8c%d8%b3-%d8%aa%d8%a8%d8%b1%db%8c%d8%b2-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d9%86%d8%aa%d8%b4%d8%b1-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4633/%d8%a2%da%af%d9%87%db%8c-%d9%85%d8%b2%d8%a7%db%8c%d8%af%d9%87-%d8%a7%d8%ac%d8%a7%d8%b1%d9%87-%d8%b3%d8%a7%d9%84%d9%86-%d9%88%d8%b1%d8%b2%d8%b4%db%8c-%d9%be%d8%b1%d8%af%db%8c%d8%b3-%d8%aa%d8%a8%d8%b1%db%8c%d8%b2-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d9%86%d8%aa%d8%b4%d8%b1-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "مهلت شرکت در مزایده اجاره بوفه علوم پایه دانشگاه شهید مدنی آذربایجان تمدید شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4632/%d9%85%d9%87%d9%84%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa-%d8%af%d8%b1-%d9%85%d8%b2%d8%a7%db%8c%d8%af%d9%87-%d8%a7%d8%ac%d8%a7%d8%b1%d9%87-%d8%a8%d9%88%d9%81%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%a7%db%8c%d9%87-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%aa%d9%85%d8%af%db%8c%d8%af-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4632/%d9%85%d9%87%d9%84%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa-%d8%af%d8%b1-%d9%85%d8%b2%d8%a7%db%8c%d8%af%d9%87-%d8%a7%d8%ac%d8%a7%d8%b1%d9%87-%d8%a8%d9%88%d9%81%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%a7%db%8c%d9%87-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%aa%d9%85%d8%af%db%8c%d8%af-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/19/0/مناقصه-و-مزایده-ها.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/19/0/مناقصه-و-مزایده-ها.html"
+    },
+    {
+      "text": "انتشار مقاله پژوهشگر دانشگاه شهید مدنی آذربایجان در یکی از چهار مجله برتر جهان در حوزه علوم مواد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4625/%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%db%8c%da%a9%db%8c-%d8%a7%d8%b2-%da%86%d9%87%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d9%87-%d8%a8%d8%b1%d8%aa%d8%b1-%d8%ac%d9%87%d8%a7%d9%86-%d8%af%d8%b1-%d8%ad%d9%88%d8%b2%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%85%d9%88%d8%a7%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4625/%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%db%8c%da%a9%db%8c-%d8%a7%d8%b2-%da%86%d9%87%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d9%87-%d8%a8%d8%b1%d8%aa%d8%b1-%d8%ac%d9%87%d8%a7%d9%86-%d8%af%d8%b1-%d8%ad%d9%88%d8%b2%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%85%d9%88%d8%a7%d8%af.html"
+    },
+    {
+      "text": "بومی‌سازی نخستین ابزار استاندارد سنجش پنهان‌سازی صفات اوتیستیک در ایران توسط پژوهشگر دانشگاه شهید مدنی آذربایجان؛ انتشار پژوهش در نشریه Q1 «AUTISM»",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4624/%d8%a8%d9%88%d9%85%db%8c%e2%80%8c%d8%b3%d8%a7%d8%b2%db%8c-%d9%86%d8%ae%d8%b3%d8%aa%db%8c%d9%86-%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af%d8%a7%d8%b1%d8%af-%d8%b3%d9%86%d8%ac%d8%b4-%d9%be%d9%86%d9%87%d8%a7%d9%86%e2%80%8c%d8%b3%d8%a7%d8%b2%db%8c-%d8%b5%d9%81%d8%a7%d8%aa-%d8%a7%d9%88%d8%aa%db%8c%d8%b3%d8%aa%db%8c%da%a9-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%aa%d9%88%d8%b3%d8%b7-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86%d8%9b-%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1-%d9%be%da%98%d9%88%d9%87%d8%b4-%d8%af%d8%b1-%d9%86%d8%b4%d8%b1%db%8c%d9%87-Q1-%c2%abAUTISM%c2%bb.html",
+      "url": "https://www.azaruniv.ac.ir/News/4624/%d8%a8%d9%88%d9%85%db%8c%e2%80%8c%d8%b3%d8%a7%d8%b2%db%8c-%d9%86%d8%ae%d8%b3%d8%aa%db%8c%d9%86-%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af%d8%a7%d8%b1%d8%af-%d8%b3%d9%86%d8%ac%d8%b4-%d9%be%d9%86%d9%87%d8%a7%d9%86%e2%80%8c%d8%b3%d8%a7%d8%b2%db%8c-%d8%b5%d9%81%d8%a7%d8%aa-%d8%a7%d9%88%d8%aa%db%8c%d8%b3%d8%aa%db%8c%da%a9-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%aa%d9%88%d8%b3%d8%b7-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86%d8%9b-%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1-%d9%be%da%98%d9%88%d9%87%d8%b4-%d8%af%d8%b1-%d9%86%d8%b4%d8%b1%db%8c%d9%87-Q1-%c2%abAUTISM%c2%bb.html"
+    },
+    {
+      "text": "دفاع موفق نخستین دانشجوی دوره مشترک مترجمی زبان انگلیسی دانشگاه شهید مدنی آذربایجان و دانشگاه سالنتو ایتالیا",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4460/%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%88%d9%81%d9%82-%d9%86%d8%ae%d8%b3%d8%aa%db%8c%d9%86-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c-%d8%af%d9%88%d8%b1%d9%87-%d9%85%d8%b4%d8%aa%d8%b1%da%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%db%8c-%d8%b2%d8%a8%d8%a7%d9%86-%d8%a7%d9%86%da%af%d9%84%db%8c%d8%b3%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%88-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b3%d8%a7%d9%84%d9%86%d8%aa%d9%88-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7.html",
+      "url": "https://www.azaruniv.ac.ir/News/4460/%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%88%d9%81%d9%82-%d9%86%d8%ae%d8%b3%d8%aa%db%8c%d9%86-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c-%d8%af%d9%88%d8%b1%d9%87-%d9%85%d8%b4%d8%aa%d8%b1%da%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%db%8c-%d8%b2%d8%a8%d8%a7%d9%86-%d8%a7%d9%86%da%af%d9%84%db%8c%d8%b3%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%88-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b3%d8%a7%d9%84%d9%86%d8%aa%d9%88-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7.html"
+    },
+    {
+      "text": "دو پژوهشگر دانشگاه شهید مدنی آذربایجان در فهرست پژوهشگران پراستناد علوم انسانی سال ۱۴۰۴ قرار گرفتند",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4451/%d8%af%d9%88-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%d9%81%d9%87%d8%b1%d8%b3%d8%aa-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1%d8%a7%d9%86-%d9%be%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d8%a7%d8%af-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d8%b3%d8%a7%d9%84-%db%b1%db%b4%db%b0%db%b4-%d9%82%d8%b1%d8%a7%d8%b1-%da%af%d8%b1%d9%81%d8%aa%d9%86%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4451/%d8%af%d9%88-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%d9%81%d9%87%d8%b1%d8%b3%d8%aa-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1%d8%a7%d9%86-%d9%be%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d8%a7%d8%af-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d8%b3%d8%a7%d9%84-%db%b1%db%b4%db%b0%db%b4-%d9%82%d8%b1%d8%a7%d8%b1-%da%af%d8%b1%d9%81%d8%aa%d9%86%d8%af.html"
+    },
+    {
+      "text": "دو پژوهشگر دانشگاه شهید مدنی آذربایجان در فهرست پژوهشگران پراستناد یک درصد برتر جهان قرار گرفتند",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4450/%d8%af%d9%88-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%d9%81%d9%87%d8%b1%d8%b3%d8%aa-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1%d8%a7%d9%86-%d9%be%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d8%a7%d8%af-%db%8c%da%a9-%d8%af%d8%b1%d8%b5%d8%af-%d8%a8%d8%b1%d8%aa%d8%b1-%d8%ac%d9%87%d8%a7%d9%86-%d9%82%d8%b1%d8%a7%d8%b1-%da%af%d8%b1%d9%81%d8%aa%d9%86%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4450/%d8%af%d9%88-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%d9%81%d9%87%d8%b1%d8%b3%d8%aa-%d9%be%da%98%d9%88%d9%87%d8%b4%da%af%d8%b1%d8%a7%d9%86-%d9%be%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%d8%a7%d8%af-%db%8c%da%a9-%d8%af%d8%b1%d8%b5%d8%af-%d8%a8%d8%b1%d8%aa%d8%b1-%d8%ac%d9%87%d8%a7%d9%86-%d9%82%d8%b1%d8%a7%d8%b1-%da%af%d8%b1%d9%81%d8%aa%d9%86%d8%af.html"
+    },
+    {
+      "text": "نشریه «Communications in Combinatorics and Optimization» گروه ریاضی دانشگاه شهید مدنی آذربایجان، نشریه علمی برگزیده کشور شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4444/%d9%86%d8%b4%d8%b1%db%8c%d9%87-%c2%abCommunications-in-Combinatorics-and-Optimization%c2%bb-%da%af%d8%b1%d9%88%d9%87-%d8%b1%db%8c%d8%a7%d8%b6%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86%d8%8c-%d9%86%d8%b4%d8%b1%db%8c%d9%87-%d8%b9%d9%84%d9%85%db%8c-%d8%a8%d8%b1%da%af%d8%b2%db%8c%d8%af%d9%87-%da%a9%d8%b4%d9%88%d8%b1-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4444/%d9%86%d8%b4%d8%b1%db%8c%d9%87-%c2%abCommunications-in-Combinatorics-and-Optimization%c2%bb-%da%af%d8%b1%d9%88%d9%87-%d8%b1%db%8c%d8%a7%d8%b6%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86%d8%8c-%d9%86%d8%b4%d8%b1%db%8c%d9%87-%d8%b9%d9%84%d9%85%db%8c-%d8%a8%d8%b1%da%af%d8%b2%db%8c%d8%af%d9%87-%da%a9%d8%b4%d9%88%d8%b1-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "کسب رتبه ۹ کنکور سراسری تجربی، الهام بخش برای نسل آینده و الگویی برای تلاش و همت",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4307/%da%a9%d8%b3%d8%a8-%d8%b1%d8%aa%d8%a8%d9%87-%db%b9-%da%a9%d9%86%da%a9%d9%88%d8%b1-%d8%b3%d8%b1%d8%a7%d8%b3%d8%b1%db%8c-%d8%aa%d8%ac%d8%b1%d8%a8%db%8c%d8%8c-%d8%a7%d9%84%d9%87%d8%a7%d9%85-%d8%a8%d8%ae%d8%b4-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%b3%d9%84-%d8%a2%db%8c%d9%86%d8%af%d9%87-%d9%88-%d8%a7%d9%84%da%af%d9%88%db%8c%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d9%84%d8%a7%d8%b4-%d9%88-%d9%87%d9%85%d8%aa-.html",
+      "url": "https://www.azaruniv.ac.ir/News/4307/%da%a9%d8%b3%d8%a8-%d8%b1%d8%aa%d8%a8%d9%87-%db%b9-%da%a9%d9%86%da%a9%d9%88%d8%b1-%d8%b3%d8%b1%d8%a7%d8%b3%d8%b1%db%8c-%d8%aa%d8%ac%d8%b1%d8%a8%db%8c%d8%8c-%d8%a7%d9%84%d9%87%d8%a7%d9%85-%d8%a8%d8%ae%d8%b4-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%b3%d9%84-%d8%a2%db%8c%d9%86%d8%af%d9%87-%d9%88-%d8%a7%d9%84%da%af%d9%88%db%8c%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%aa%d9%84%d8%a7%d8%b4-%d9%88-%d9%87%d9%85%d8%aa-.html"
+    },
+    {
+      "text": "کسب رتبه نخست آزمون دکتری تخصصی رشته آموزش زبان انگلیسی توسط نوید امان‌اله‌اوغلی خیاوی، دانشجوی دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4194/%da%a9%d8%b3%d8%a8-%d8%b1%d8%aa%d8%a8%d9%87-%d9%86%d8%ae%d8%b3%d8%aa-%d8%a2%d8%b2%d9%85%d9%88%d9%86-%d8%af%da%a9%d8%aa%d8%b1%db%8c-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%b1%d8%b4%d8%aa%d9%87-%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d8%b2%d8%a8%d8%a7%d9%86-%d8%a7%d9%86%da%af%d9%84%db%8c%d8%b3%db%8c-%d8%aa%d9%88%d8%b3%d8%b7-%d9%86%d9%88%db%8c%d8%af-%d8%a7%d9%85%d8%a7%d9%86%e2%80%8c%d8%a7%d9%84%d9%87%e2%80%8c%d8%a7%d9%88%d8%ba%d9%84%db%8c-%d8%ae%db%8c%d8%a7%d9%88%db%8c%d8%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/4194/%da%a9%d8%b3%d8%a8-%d8%b1%d8%aa%d8%a8%d9%87-%d9%86%d8%ae%d8%b3%d8%aa-%d8%a2%d8%b2%d9%85%d9%88%d9%86-%d8%af%da%a9%d8%aa%d8%b1%db%8c-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%b1%d8%b4%d8%aa%d9%87-%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d8%b2%d8%a8%d8%a7%d9%86-%d8%a7%d9%86%da%af%d9%84%db%8c%d8%b3%db%8c-%d8%aa%d9%88%d8%b3%d8%b7-%d9%86%d9%88%db%8c%d8%af-%d8%a7%d9%85%d8%a7%d9%86%e2%80%8c%d8%a7%d9%84%d9%87%e2%80%8c%d8%a7%d9%88%d8%ba%d9%84%db%8c-%d8%ae%db%8c%d8%a7%d9%88%db%8c%d8%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "نمایه شدن مجله «زبانشناسی کاربردی و ادبیات کاربردی» دانشگاه شهید مدنی آذربایجان در اسکوپوس",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4144/%d9%86%d9%85%d8%a7%db%8c%d9%87-%d8%b4%d8%af%d9%86-%d9%85%d8%ac%d9%84%d9%87-%c2%ab%d8%b2%d8%a8%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c-%d9%88-%d8%a7%d8%af%d8%a8%db%8c%d8%a7%d8%aa-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c%c2%bb-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%d8%a7%d8%b3%da%a9%d9%88%d9%be%d9%88%d8%b3.html",
+      "url": "https://www.azaruniv.ac.ir/News/4144/%d9%86%d9%85%d8%a7%db%8c%d9%87-%d8%b4%d8%af%d9%86-%d9%85%d8%ac%d9%84%d9%87-%c2%ab%d8%b2%d8%a8%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c-%d9%88-%d8%a7%d8%af%d8%a8%db%8c%d8%a7%d8%aa-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c%c2%bb-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d8%af%d8%b1-%d8%a7%d8%b3%da%a9%d9%88%d9%be%d9%88%d8%b3.html"
+    },
+    {
+      "text": "دانشگاه شهید مدنی آذربایجان، برای دومین سال پیاپی برترین مرکز مهارت‌آموزی کشور شد",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4108/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86%d8%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d9%88%d9%85%db%8c%d9%86-%d8%b3%d8%a7%d9%84-%d9%be%db%8c%d8%a7%d9%be%db%8c-%d8%a8%d8%b1%d8%aa%d8%b1%db%8c%d9%86-%d9%85%d8%b1%da%a9%d8%b2-%d9%85%d9%87%d8%a7%d8%b1%d8%aa%e2%80%8c%d8%a2%d9%85%d9%88%d8%b2%db%8c-%da%a9%d8%b4%d9%88%d8%b1-%d8%b4%d8%af.html",
+      "url": "https://www.azaruniv.ac.ir/News/4108/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86%d8%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d9%88%d9%85%db%8c%d9%86-%d8%b3%d8%a7%d9%84-%d9%be%db%8c%d8%a7%d9%be%db%8c-%d8%a8%d8%b1%d8%aa%d8%b1%db%8c%d9%86-%d9%85%d8%b1%da%a9%d8%b2-%d9%85%d9%87%d8%a7%d8%b1%d8%aa%e2%80%8c%d8%a2%d9%85%d9%88%d8%b2%db%8c-%da%a9%d8%b4%d9%88%d8%b1-%d8%b4%d8%af.html"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/48/46/دستاوردها.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/48/46/دستاوردها.html"
+    },
+    {
+      "text": "سامانه پاسخگویی به شکایات وزارت عتف",
+      "raw_href": "https://erp.msrt.ir/Hermes.html?param=Complain",
+      "url": "https://erp.msrt.ir/Hermes.html?param=Complain"
+    },
+    {
+      "text": "وزارت علوم تحقیقات و فن آوری",
+      "raw_href": "https://www.msrt.ir/fa",
+      "url": "https://www.msrt.ir/fa"
+    },
+    {
+      "text": "صندوق حمایت ازپژوهشگران وفناوران کشور",
+      "raw_href": "www.insf.org",
+      "url": "https://www.azaruniv.ac.ir/www.insf.org"
+    },
+    {
+      "text": "استانداری آذربایجان شرقی",
+      "raw_href": "https://www.ostan-as.ir/",
+      "url": "https://www.ostan-as.ir/"
+    },
+    {
+      "text": "سازمان سنجش آموزش کشور",
+      "raw_href": "http://www.sanjesh.org/",
+      "url": "http://www.sanjesh.org/"
+    },
+    {
+      "text": "سامد",
+      "raw_href": "http://saamad.ir/portal/Home/Default.aspx",
+      "url": "http://saamad.ir/portal/Home/Default.aspx"
+    },
+    {
+      "text": "مرکز منطقه ای اطلاع رسانی علوم و فناوری",
+      "raw_href": "https://isc.ac/fa",
+      "url": "https://isc.ac/fa"
+    },
+    {
+      "text": "شبکه آزمایشگاه های علمی ایران (شاعا)",
+      "raw_href": "https://shaa.msrt.ir/",
+      "url": "https://shaa.msrt.ir/"
+    },
+    {
+      "text": "بیانیه خط مشی کیفی دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/khat.pdf",
+      "url": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/khat.pdf"
+    },
+    {
+      "text": "گواهینامه نامه ایزو 2008-9001",
+      "raw_href": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/2008-9001iso/isso.pdf",
+      "url": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/2008-9001iso/isso.pdf"
+    },
+    {
+      "text": "سامانه مدیریت ارتباطات مستمر (ارتباط با حوزه وزارتی) وزارت علوم",
+      "raw_href": "http://217.219.162.157:1010/",
+      "url": "http://217.219.162.157:1010/"
+    },
+    {
+      "text": "سامانه نظرسنجی ،پیشنهادها و انتقادها",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=107",
+      "url": "http://www.azaruniv.ac.ir/?PageID=107"
+    },
+    {
+      "text": "اتوماسیون تغذیه دانشجویان",
+      "raw_href": "http://dinning.azaruniv.ac.ir/",
+      "url": "http://dinning.azaruniv.ac.ir/"
+    },
+    {
+      "text": "فرم ویژه طرح تکریم ارباب رجوع",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=20",
+      "url": "http://www.azaruniv.ac.ir/?PageID=20"
+    },
+    {
+      "text": "راهنمای ساختمانهای دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?pageid=15",
+      "url": "http://www.azaruniv.ac.ir/?pageid=15"
+    },
+    {
+      "text": "سند نهادینه سازی مشارکت الکترونیکی در وزارت عتف",
+      "raw_href": "/uploads/user/2/1405/معاونت ها/اداری/مشارکت الکنترونیکی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/2/1405/معاونت ها/اداری/مشارکت الکنترونیکی.pdf"
+    },
+    {
+      "text": "مدیریت سـبز",
+      "raw_href": "http://www.azaruniv.ac.ir/?MID=27&id=141",
+      "url": "http://www.azaruniv.ac.ir/?MID=27&id=141"
+    },
+    {
+      "text": "شورای اقامه نماز دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=112",
+      "url": "http://www.azaruniv.ac.ir/?PageID=112"
+    },
+    {
+      "text": "مرور دستاوردهای 40 ساله انقلاب اسلامی",
+      "raw_href": "/uploads/user/2/1400/حوزه ریاست/روابط عمومی/دستاوردهای 40 ساله  انقلاب/صعود چهل ساله.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/2/1400/حوزه ریاست/روابط عمومی/دستاوردهای 40 ساله  انقلاب/صعود چهل ساله.pdf"
+    },
+    {
+      "text": "تلفنهای دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=39",
+      "url": "http://www.azaruniv.ac.ir/?PageID=39"
+    },
+    {
+      "text": "برنامه راهبردی دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/uploads//User/2/1396/pdf/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C%20%20%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87/strategy.pdf",
+      "url": "http://www.azaruniv.ac.ir/uploads//User/2/1396/pdf/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C%20%20%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87/strategy.pdf"
+    },
+    {
+      "text": "صندوق رفاه دانشجویان",
+      "raw_href": "http://www.swf.ir",
+      "url": "http://www.swf.ir"
+    },
+    {
+      "text": "داخل دانشگاه",
+      "raw_href": "#e67fb6fd477d49dabb5e213e5a8dbb07_tabmenu0",
+      "url": "https://www.azaruniv.ac.ir/#e67fb6fd477d49dabb5e213e5a8dbb07_tabmenu0"
+    },
+    {
+      "text": "خارج از دانشگاه",
+      "raw_href": "#e67fb6fd477d49dabb5e213e5a8dbb07_tabmenu1",
+      "url": "https://www.azaruniv.ac.ir/#e67fb6fd477d49dabb5e213e5a8dbb07_tabmenu1"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/39/37/کنفرانسهای-داخل-دانشگاه-.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/39/37/کنفرانسهای-داخل-دانشگاه-.html"
+    },
+    {
+      "text": "چهارشنبه  بیست و ششم  شهريور  1404 در دانشگاه شهید مدنی آذربایجان برگزار شد سومین همایش ملی «گیاهان دارویی، کارآفرینی و تجاری‌سازی»؛ تلاقی علم، صنعت و سیاست‌گذاری برای حضور پررنگ ایران در بازار جهانی سومین همایش ملی «گیاهان دارویی، کارآفرینی و تجاری‌سازی» صبح امروز ۲۶ شهریورماه با حضور استادان، پژوهشگران، صنعتگران و فعالان این حوزه از سراسر کشور در دانشگاه شهید مدنی آذربایجان آغاز به کار کرد؛ رویدادی که به گفته مسئولان و صاحب‌نظران، می‌تواند سرآغاز اصلاح زنجیره تولید، استانداردسازی و تجاری‌سازی  ...",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4318/%d8%b3%d9%88%d9%85%db%8c%d9%86-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d9%84%db%8c-%c2%ab%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c%d8%8c-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%db%8c-%d9%88-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c%e2%80%8c%d8%b3%d8%a7%d8%b2%db%8c%c2%bb%d8%9b-%d8%aa%d9%84%d8%a7%d9%82%db%8c-%d8%b9%d9%84%d9%85%d8%8c-%d8%b5%d9%86%d8%b9%d8%aa-%d9%88-%d8%b3%db%8c%d8%a7%d8%b3%d8%aa%e2%80%8c%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%ad%d8%b6%d9%88%d8%b1-%d9%be%d8%b1%d8%b1%d9%86%da%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%a8%d8%a7%d8%b2%d8%a7%d8%b1-%d8%ac%d9%87%d8%a7%d9%86%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/4318/%d8%b3%d9%88%d9%85%db%8c%d9%86-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d9%84%db%8c-%c2%ab%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c%d8%8c-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%db%8c-%d9%88-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c%e2%80%8c%d8%b3%d8%a7%d8%b2%db%8c%c2%bb%d8%9b-%d8%aa%d9%84%d8%a7%d9%82%db%8c-%d8%b9%d9%84%d9%85%d8%8c-%d8%b5%d9%86%d8%b9%d8%aa-%d9%88-%d8%b3%db%8c%d8%a7%d8%b3%d8%aa%e2%80%8c%da%af%d8%b0%d8%a7%d8%b1%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%ad%d8%b6%d9%88%d8%b1-%d9%be%d8%b1%d8%b1%d9%86%da%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%a8%d8%a7%d8%b2%d8%a7%d8%b1-%d8%ac%d9%87%d8%a7%d9%86%db%8c.html"
+    },
+    {
+      "text": "دانشگاه شهید مدنی آذربایجان برگزار میکند سومین همایش ملی گیاهان دارویی، کارآفرینی و تجاری سازی به گزارش روابط عمومی دانشگاه شهید مدنی آذربایجان سومین همایش ملی گیاهان دارویی، کارآفرینی و تجاری سازی با همکاری انجمن گیاهان دارویی ایران در دانشگاه شهید مدنی آذربایجان برگزار خواهد شد. شنبه  بیست و هشتم  تير  1404",
+      "raw_href": "https://www.azaruniv.ac.ir/News/4272/%d8%b3%d9%88%d9%85%db%8c%d9%86-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d9%84%db%8c-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c%d8%8c-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%db%8c-%d9%88-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%b3%d8%a7%d8%b2%db%8c-.html",
+      "url": "https://www.azaruniv.ac.ir/News/4272/%d8%b3%d9%88%d9%85%db%8c%d9%86-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d9%84%db%8c-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c%d8%8c-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%db%8c-%d9%88-%d8%aa%d8%ac%d8%a7%d8%b1%db%8c-%d8%b3%d8%a7%d8%b2%db%8c-.html"
+    },
+    {
+      "text": "اختتامیه یازدهمین سمینار بین الملللی  شیمی و محیط زیست انجمن شیمی ایران در دانشگاه شهید مدنی آذربایجان به گزارش روابط عمومی دانشگاه شهید مدنی آذربایجان، اختتامیه یازدهمین سمینار شیمی و محیط زیست انجمن شیمی ایران به میزبانی دانشگاه شهید مدنی آذربایجان با حضور اساتید، محققان پژوهشگران، دانشجویان روز پنجشنه هشتم شهریور 1403 برگزار شد. پنجشنبه  هشتم  شهريور  1403",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3995/%d8%a7%d8%ae%d8%aa%d8%aa%d8%a7%d9%85%db%8c%d9%87-%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%d8%b3%d9%85%db%8c%d9%86%d8%a7%d8%b1-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%d9%84%db%8c--%d8%b4%db%8c%d9%85%db%8c-%d9%88-%d9%85%d8%ad%db%8c%d8%b7-%d8%b2%db%8c%d8%b3%d8%aa-%d8%a7%d9%86%d8%ac%d9%85%d9%86-%d8%b4%db%8c%d9%85%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/3995/%d8%a7%d8%ae%d8%aa%d8%aa%d8%a7%d9%85%db%8c%d9%87-%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%d8%b3%d9%85%db%8c%d9%86%d8%a7%d8%b1-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%d9%84%db%8c--%d8%b4%db%8c%d9%85%db%8c-%d9%88-%d9%85%d8%ad%db%8c%d8%b7-%d8%b2%db%8c%d8%b3%d8%aa-%d8%a7%d9%86%d8%ac%d9%85%d9%86-%d8%b4%db%8c%d9%85%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "آغاز به کار یازدهمین کنفرانس بین المللی شیمی و محیط زیست در دانشگاه شهید مدنی آذربایجان به گزارش روابط عمومی دانشگاه شهید مدنی آذربایجان، یازدهمین سمینار بین المللی شیمی و محیط زیست با همکاری انجمن شیمی ایران در دانشگاه شهید مدنی آذربایجان با حضور اساتید، محققان و دانشجویان داخلی و خارجی از کشورهای ترکیه، جمهوری آذربایجان و ایران آغاز به کار کرد و این سمینار از ششم خرداد1403 آغاز شد و  ... سه شنبه  ششم  شهريور  1403",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3991/%d8%a2%d8%ba%d8%a7%d8%b2-%d8%a8%d9%87-%da%a9%d8%a7%d8%b1-%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d8%b4%db%8c%d9%85%db%8c-%d9%88-%d9%85%d8%ad%db%8c%d8%b7-%d8%b2%db%8c%d8%b3%d8%aa-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-.html",
+      "url": "https://www.azaruniv.ac.ir/News/3991/%d8%a2%d8%ba%d8%a7%d8%b2-%d8%a8%d9%87-%da%a9%d8%a7%d8%b1-%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d8%b4%db%8c%d9%85%db%8c-%d9%88-%d9%85%d8%ad%db%8c%d8%b7-%d8%b2%db%8c%d8%b3%d8%aa-%d8%af%d8%b1-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-.html"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/38/36/کنفرانسهای-خارج-از-دانشگاه.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/38/36/کنفرانسهای-خارج-از-دانشگاه.html"
+    },
+    {
+      "text": "يکشنبه  ششم  آذر  1401 برگزاری طرح ملی حمایت از کسب و کارهای کودک ( سکو ) برگزاری طرح ملی حمایت از کسب و کارهای کودک ( سکو ) برگزاری طرح ملی حمایت از کسب و کارهای کودک ( سکو )",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3360/%d8%a8%d8%b1%da%af%d8%b2%d8%a7%d8%b1%db%8c-%d8%b7%d8%b1%d8%ad-%d9%85%d9%84%db%8c-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d8%a7%d8%b2-%da%a9%d8%b3%d8%a8-%d9%88-%da%a9%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%da%a9%d9%88%d8%af%da%a9-(-%d8%b3%da%a9%d9%88-)-.html",
+      "url": "https://www.azaruniv.ac.ir/News/3360/%d8%a8%d8%b1%da%af%d8%b2%d8%a7%d8%b1%db%8c-%d8%b7%d8%b1%d8%ad-%d9%85%d9%84%db%8c-%d8%ad%d9%85%d8%a7%db%8c%d8%aa-%d8%a7%d8%b2-%da%a9%d8%b3%d8%a8-%d9%88-%da%a9%d8%a7%d8%b1%d9%87%d8%a7%db%8c-%da%a9%d9%88%d8%af%da%a9-(-%d8%b3%da%a9%d9%88-)-.html"
+    },
+    {
+      "text": "همایش بین المللی هویت ایرانیان همایش بین المللی هویت ایرانیان همایش بین المللی هویت ایرانیان سه شنبه  یکم  آذر  1401",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3354/%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d9%87%d9%88%db%8c%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c%d8%a7%d9%86-.html",
+      "url": "https://www.azaruniv.ac.ir/News/3354/%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d9%87%d9%88%db%8c%d8%aa-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c%d8%a7%d9%86-.html"
+    },
+    {
+      "text": "بیست و نهمین کنفرانس اپتیک و فوتونیک و پانزدهمین کنفرانس مهندسی و فناوری فوتونیک ایران بیست و نهمین کنفرانس اپتیک و فوتونیک و پانزدهمین کنفرانس مهندسی و فناوری فوتونیک ایران بیست و نهمین کنفرانس اپتیک و فوتونیک و پانزدهمین کنفرانس مهندسی و فناوری فوتونیک ایران سه شنبه  یکم  آذر  1401",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3353/%d8%a8%db%8c%d8%b3%d8%aa-%d9%88-%d9%86%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d8%a7%d9%be%d8%aa%db%8c%da%a9-%d9%88-%d9%81%d9%88%d8%aa%d9%88%d9%86%db%8c%da%a9-%d9%88-%d9%be%d8%a7%d9%86%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%d9%88-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d9%81%d9%88%d8%aa%d9%88%d9%86%db%8c%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-.html",
+      "url": "https://www.azaruniv.ac.ir/News/3353/%d8%a8%db%8c%d8%b3%d8%aa-%d9%88-%d9%86%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d8%a7%d9%be%d8%aa%db%8c%da%a9-%d9%88-%d9%81%d9%88%d8%aa%d9%88%d9%86%db%8c%da%a9-%d9%88-%d9%be%d8%a7%d9%86%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%d9%88-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d9%81%d9%88%d8%aa%d9%88%d9%86%db%8c%da%a9-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-.html"
+    },
+    {
+      "text": "کنفرانس بین المللی مهندسی برق کنفرانس بین المللی مهندسی برق کنفرانس بین المللی مهندسی برق دوشنبه  سی ام  آبان  1401",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3352/%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%d8%a8%d8%b1%d9%82-.html",
+      "url": "https://www.azaruniv.ac.ir/News/3352/%da%a9%d9%86%d9%81%d8%b1%d8%a7%d9%86%d8%b3-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%d8%a8%d8%b1%d9%82-.html"
+    },
+    {
+      "text": "خدمات (ویژه دانشجویان)",
+      "raw_href": "#خدمات (ویژه دانشجویان)",
+      "url": "https://www.azaruniv.ac.ir/#خدمات (ویژه دانشجویان)"
+    },
+    {
+      "text": "صدور کارت دانشجویی",
+      "raw_href": "https://ecard.azaruniv.ac.ir",
+      "url": "https://ecard.azaruniv.ac.ir"
+    },
+    {
+      "text": "سامانه آموزش مجازی",
+      "raw_href": "#سامانه آموزش مجازی",
+      "url": "https://www.azaruniv.ac.ir/#سامانه آموزش مجازی"
+    },
+    {
+      "text": "سامانه جام",
+      "raw_href": "https://jam5.azaruniv.ac.ir/LoginPage.aspx?ReturnUrl=%2f",
+      "url": "https://jam5.azaruniv.ac.ir/LoginPage.aspx?ReturnUrl=%2f"
+    },
+    {
+      "text": "لینک کمکی سامانه جام",
+      "raw_href": "http://jam4.azaruniv.ac.ir",
+      "url": "http://jam4.azaruniv.ac.ir"
+    },
+    {
+      "text": "سامانه امور ترم تابستانی",
+      "raw_href": "http://tabestan.azaruniv.ac.ir",
+      "url": "http://tabestan.azaruniv.ac.ir"
+    },
+    {
+      "text": "سامانه مدیریت آموزشی (سما)",
+      "raw_href": "http://sama.azaruniv.ac.ir/samaweb/",
+      "url": "http://sama.azaruniv.ac.ir/samaweb/"
+    },
+    {
+      "text": "سامانه خوابگاه دانشجویی",
+      "raw_href": "https://dormitory.azaruniv.ac.ir/Login.aspx?ReturnUrl=%2f",
+      "url": "https://dormitory.azaruniv.ac.ir/Login.aspx?ReturnUrl=%2f"
+    },
+    {
+      "text": "سامانه فعالیتهای فرهنگی و فوق برنامه",
+      "raw_href": "http://fogbar.azaruniv.ac.ir",
+      "url": "http://fogbar.azaruniv.ac.ir"
+    },
+    {
+      "text": "شهریه مصوب هیأت امناء برای دانشجویان",
+      "raw_href": "#شهریه مصوب هیأت امناء برای دانشجویان",
+      "url": "https://www.azaruniv.ac.ir/#شهریه مصوب هیأت امناء برای دانشجویان"
+    },
+    {
+      "text": "میزان شهریه مقاطع کارشناسی ارشد و دکتری  پردیس تبریز خودگردان دانشگاه برای ورودی های سال تحصیلی 96-95",
+      "raw_href": "/../Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/Copy of جدول شهریه 96-95   کارشناسی ارشد  و دکتری برای شهریه رشت.pdf",
+      "url": "https://www.azaruniv.ac.ir/Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/Copy of جدول شهریه 96-95   کارشناسی ارشد  و دکتری برای شهریه رشت.pdf"
+    },
+    {
+      "text": "میزان شهریه نوبت دوّم مقطع کارشناسی ارشد برای ورودی های سال تحصیلی 96-95 (به ریال)",
+      "raw_href": "/../Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/جدول شهریه 96-95   کارشناسی ارشد   برای شهریه رشت.pdf",
+      "url": "https://www.azaruniv.ac.ir/Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/جدول شهریه 96-95   کارشناسی ارشد   برای شهریه رشت.pdf"
+    },
+    {
+      "text": "مدیریت امور فرهنگی و فوق برنامه",
+      "raw_href": "http://farhangi.azaruniv.ac.ir/?PageID=16",
+      "url": "http://farhangi.azaruniv.ac.ir/?PageID=16"
+    },
+    {
+      "text": "تسویه حساب الکترونیکی",
+      "raw_href": "/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf"
+    },
+    {
+      "text": "سامانه کتابخانه مرکزی",
+      "raw_href": "http://lib.azaruniv.ac.ir/",
+      "url": "http://lib.azaruniv.ac.ir/"
+    },
+    {
+      "text": "دانشجویان شاهد و ایثارگر",
+      "raw_href": "http://riasat.azaruniv.ac.ir/?PageID=37",
+      "url": "http://riasat.azaruniv.ac.ir/?PageID=37"
+    },
+    {
+      "text": "صندوق رفاه دانشجویان",
+      "raw_href": "https://bp.swf.ir/",
+      "url": "https://bp.swf.ir/"
+    },
+    {
+      "text": "مدیریت امور دانشجویی",
+      "raw_href": "http://daneshjoe.azaruniv.ac.ir/?PageID=95",
+      "url": "http://daneshjoe.azaruniv.ac.ir/?PageID=95"
+    },
+    {
+      "text": "خدمات  (ویژه اعضای هیات علمی )",
+      "raw_href": "#خدمات  (ویژه اعضای هیات علمی )",
+      "url": "https://www.azaruniv.ac.ir/#خدمات  (ویژه اعضای هیات علمی )"
+    },
+    {
+      "text": "لیست اعضای هیات علمی",
+      "raw_href": "http://pajouhesh.azaruniv.ac.ir/_Pages/Departments/Default.aspx",
+      "url": "http://pajouhesh.azaruniv.ac.ir/_Pages/Departments/Default.aspx"
+    },
+    {
+      "text": "اتوماسیون اداری (اینترنت)",
+      "raw_href": "http://oa.azaruniv.ac.ir/UserLogin.aspx",
+      "url": "http://oa.azaruniv.ac.ir/UserLogin.aspx"
+    },
+    {
+      "text": "اتوماسیون اداری (شبکه داخلی)",
+      "raw_href": "http://192.168.100.100",
+      "url": "http://192.168.100.100"
+    },
+    {
+      "text": "پست الکترونیکی email (شبکه داخلی)",
+      "raw_href": "https://mail.azaruniv.ac.ir",
+      "url": "https://mail.azaruniv.ac.ir"
+    },
+    {
+      "text": "استعلام پرداخت خسارت بیمه معلم",
+      "raw_href": "http://darman.mic.co.ir:8880/estelamdarman/login.php",
+      "url": "http://darman.mic.co.ir:8880/estelamdarman/login.php"
+    },
+    {
+      "text": "سامانه نظرسنجی ، پیشنهادها و انتقادها",
+      "raw_href": "/?PageID=107",
+      "url": "https://www.azaruniv.ac.ir/?PageID=107"
+    },
+    {
+      "text": "سامانه مدیریت نشریات",
+      "raw_href": "http://journal.azaruniv.ac.ir/",
+      "url": "http://journal.azaruniv.ac.ir/"
+    },
+    {
+      "text": "راهنمای تلفنهای دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=39",
+      "url": "http://www.azaruniv.ac.ir/?PageID=39"
+    },
+    {
+      "text": "کتابخانه مرکزی",
+      "raw_href": "http://lib.azaruniv.ac.ir/",
+      "url": "http://lib.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه فیش حقوقی",
+      "raw_href": "https://search.eitaa.com/?url=https://192.168.20.80/login.aspx?ReturnUrl=%2f",
+      "url": "https://search.eitaa.com/?url=https://192.168.20.80/login.aspx?ReturnUrl=%2f"
+    },
+    {
+      "text": "آموزش  های آزاد و الکترونیکی",
+      "raw_href": "https://elmazaruniv.ir/",
+      "url": "https://elmazaruniv.ir/"
+    },
+    {
+      "text": "خدمات  (ویژه کارمندان)",
+      "raw_href": "#خدمات  (ویژه کارمندان)",
+      "url": "https://www.azaruniv.ac.ir/#خدمات  (ویژه کارمندان)"
+    },
+    {
+      "text": "شورای صنفی کارکنان دانشگاه",
+      "raw_href": "http://emuniv.azaruniv.ac.ir/?PageID=57",
+      "url": "http://emuniv.azaruniv.ac.ir/?PageID=57"
+    },
+    {
+      "text": "سیستم جامع آموزش کارکنان",
+      "raw_href": "http://training.azaruniv.ac.ir",
+      "url": "http://training.azaruniv.ac.ir"
+    },
+    {
+      "text": "فرم رسیدگی به شکایات",
+      "raw_href": "/uploads//User/2/files/shekayat.doc",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/files/shekayat.doc"
+    },
+    {
+      "text": "بیمه تکمیلی ( بیمه معلم )",
+      "raw_href": "http://darman.mic.co.ir:8880/estelamdarman/login.php",
+      "url": "http://darman.mic.co.ir:8880/estelamdarman/login.php"
+    },
+    {
+      "text": "اتوماسیون اداری",
+      "raw_href": "http://192.168.100.100/UserLogin.aspx",
+      "url": "http://192.168.100.100/UserLogin.aspx"
+    },
+    {
+      "text": "سایتهای داخلی",
+      "raw_href": "#سایتهای داخلی",
+      "url": "https://www.azaruniv.ac.ir/#سایتهای داخلی"
+    },
+    {
+      "text": "بسیج کارمندی دانشگاه",
+      "raw_href": "http://basij.azaruniv.ac.ir",
+      "url": "http://basij.azaruniv.ac.ir"
+    },
+    {
+      "text": "مدیریت تربیت بدنی",
+      "raw_href": "http://daneshjoe.azaruniv.ac.ir/?PageID=36",
+      "url": "http://daneshjoe.azaruniv.ac.ir/?PageID=36"
+    },
+    {
+      "text": "گروه هدایت استعداد های درخشان",
+      "raw_href": "http://azaruniv.ac.ir/?pageid=40",
+      "url": "http://azaruniv.ac.ir/?pageid=40"
+    },
+    {
+      "text": "پیوند های مفید",
+      "raw_href": "#پیوند های مفید",
+      "url": "https://www.azaruniv.ac.ir/#پیوند های مفید"
+    },
+    {
+      "text": "وزارت علوم تحقیقات و فن آوری",
+      "raw_href": "http://www.msrt.ir",
+      "url": "http://www.msrt.ir"
+    },
+    {
+      "text": "استانداری آذربایجان شرقی",
+      "raw_href": "http://ostan-as.gov.ir/",
+      "url": "http://ostan-as.gov.ir/"
+    },
+    {
+      "text": "ارتباط مستقیم با قائم مقام وزیر",
+      "raw_href": "https://www.msrt.ir/fa/page/877/%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D9%85%D8%B3%D8%AA%D9%82%DB%8C%D9%85-%D8%A8%D8%A7-%D9%82%D8%A7%D8%A6%D9%85-%D9%85%D9%82%D8%A7%D9%85-%D9%88%D8%B2%DB%8C%D8%B1-%D9%88-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%85%D8%B1%DA%A9%D8%B2-%D9%87%DB%8C%D8%A7%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%D8%A7-%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D9%85%D9%85%DB%8C%D8%B2%D9%87-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C",
+      "url": "https://www.msrt.ir/fa/page/877/%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D9%85%D8%B3%D8%AA%D9%82%DB%8C%D9%85-%D8%A8%D8%A7-%D9%82%D8%A7%D8%A6%D9%85-%D9%85%D9%82%D8%A7%D9%85-%D9%88%D8%B2%DB%8C%D8%B1-%D9%88-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%85%D8%B1%DA%A9%D8%B2-%D9%87%DB%8C%D8%A7%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%D8%A7-%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D9%85%D9%85%DB%8C%D8%B2%D9%87-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C"
+    },
+    {
+      "text": "دبیرخانه شورای عالی علوم، تحقیقات و فناوری",
+      "raw_href": "https://www.atf.gov.ir/",
+      "url": "https://www.atf.gov.ir/"
+    },
+    {
+      "text": "مدیریت سبز",
+      "raw_href": "/?MID=27&id=141",
+      "url": "https://www.azaruniv.ac.ir/?MID=27&id=141"
+    },
+    {
+      "text": "سامانه تدارکات الکترونیکی",
+      "raw_href": "https://setadiran.ir/setad/cms",
+      "url": "https://setadiran.ir/setad/cms"
+    },
+    {
+      "text": "اتـوماسیون اداری دانشـگاه",
+      "raw_href": "http://oa.azaruniv.ac.ir/UserLogin.aspx",
+      "url": "http://oa.azaruniv.ac.ir/UserLogin.aspx"
+    },
+    {
+      "text": "انتشـارات دانشـگاه",
+      "raw_href": "https://book.azaruniv.ac.ir/",
+      "url": "https://book.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سـامانه فـیش حـقوقی",
+      "raw_href": "http://acc.azaruniv.ac.ir:8080/login.aspx?ReturnUrl=%2fDefault.aspx",
+      "url": "http://acc.azaruniv.ac.ir:8080/login.aspx?ReturnUrl=%2fDefault.aspx"
+    },
+    {
+      "text": "سـامانه مـدیریت اطـلاعات پـژوهشی",
+      "raw_href": "http://pajouhesh.azaruniv.ac.ir/_Pages/Default.aspx",
+      "url": "http://pajouhesh.azaruniv.ac.ir/_Pages/Default.aspx"
+    },
+    {
+      "text": "مرکز رشد فناوری های پیشرفته",
+      "raw_href": "http://roshd.azaruniv.ac.ir/",
+      "url": "http://roshd.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه آزمایشگاه مرکزی",
+      "raw_href": "http://clab.azaruniv.ac.ir/",
+      "url": "http://clab.azaruniv.ac.ir/"
+    },
+    {
+      "text": "پست الکترونیکی",
+      "raw_href": "http://mail.azaruniv.ac.ir/",
+      "url": "http://mail.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه کتابخانه مرکزی",
+      "raw_href": "http://plib.azaruniv.ac.ir/",
+      "url": "http://plib.azaruniv.ac.ir/"
+    },
+    {
+      "text": "سامانه مدیریت نشریات",
+      "raw_href": "http://journal.azaruniv.ac.ir",
+      "url": "http://journal.azaruniv.ac.ir"
+    },
+    {
+      "text": "سامانه تغذیه دانشجویان",
+      "raw_href": "http://dinning.azaruniv.ac.ir/",
+      "url": "http://dinning.azaruniv.ac.ir/"
+    },
+    {
+      "text": "راهنمای تلفن های دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/?PageID=39",
+      "url": "http://www.azaruniv.ac.ir/?PageID=39"
+    },
+    {
+      "text": "سامانه ارتباط با صنعت و جامعه",
+      "raw_href": "http://sajed.azaruniv.ac.ir/",
+      "url": "http://sajed.azaruniv.ac.ir/"
+    },
+    {
+      "text": "انتشارات",
+      "raw_href": "https://book.azaruniv.ac.ir/",
+      "url": "https://book.azaruniv.ac.ir/"
+    },
+    {
+      "text": "کتب دانشکده فناوری اطلاعات و مهندسی کامپیوتر دانشکده فناوری اطلاعات و مهندسی کامپیوتر",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3784/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa-%d9%88-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/3784/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa-%d9%88-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1.html"
+    },
+    {
+      "text": "تازه های نشر دانشگاه شهید مدنی آذربایجان دانشگاه شهید مدنی آذربایجان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3783/-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/3783/-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b4%d9%87%db%8c%d8%af-%d9%85%d8%af%d9%86%db%8c-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86.html"
+    },
+    {
+      "text": "کتب دانشکده کشاورزی دانشکده کشاورزی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3781/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3781/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c.html"
+    },
+    {
+      "text": "کتب دانشکده علوم پایه دانشکده علوم پایه",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3780/%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%a7%db%8c%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/3780/%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%a7%db%8c%d9%87.html"
+    },
+    {
+      "text": "کتب دانشکده علوم تربیتی و روانشناسی دانشکده علوم تربیتی و روانشناسی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3779/%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d8%aa%d8%b1%d8%a8%db%8c%d8%aa%db%8c-%d9%88-%d8%b1%d9%88%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3779/%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d8%aa%d8%b1%d8%a8%db%8c%d8%aa%db%8c-%d9%88-%d8%b1%d9%88%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c.html"
+    },
+    {
+      "text": "کتب دانشکده الهیات و معارف اسلامی دانشکده الهیات و معارف اسلامی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3778/%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%a7%d9%84%d9%87%db%8c%d8%a7%d8%aa-%d9%88-%d9%85%d8%b9%d8%a7%d8%b1%d9%81-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3778/%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%a7%d9%84%d9%87%db%8c%d8%a7%d8%aa-%d9%88-%d9%85%d8%b9%d8%a7%d8%b1%d9%81-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c.html"
+    },
+    {
+      "text": "کتب دانشکده فنی و مهندسی دانشکده فنی و مهندسی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3776/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d9%81%d9%86%db%8c-%d9%88-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3776/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d9%81%d9%86%db%8c-%d9%88-%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c.html"
+    },
+    {
+      "text": "کتب دانشکده ادبیات و علوم انسانی دانشکده ادبیات و علوم انسانی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3758/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%a7%d8%af%d8%a8%db%8c%d8%a7%d8%aa-%d9%88-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3758/-%d8%af%d8%a7%d9%86%d8%b4%da%a9%d8%af%d9%87-%d8%a7%d8%af%d8%a8%db%8c%d8%a7%d8%aa-%d9%88-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c.html"
+    },
+    {
+      "text": "معادلات دیفرانسیل با مشتقات جزئی معادلات دیفرانسیل با مشتقات جزئی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3564/%d9%85%d8%b9%d8%a7%d8%af%d9%84%d8%a7%d8%aa-%d8%af%db%8c%d9%81%d8%b1%d8%a7%d9%86%d8%b3%db%8c%d9%84-%d8%a8%d8%a7-%d9%85%d8%b4%d8%aa%d9%82%d8%a7%d8%aa-%d8%ac%d8%b2%d8%a6%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3564/%d9%85%d8%b9%d8%a7%d8%af%d9%84%d8%a7%d8%aa-%d8%af%db%8c%d9%81%d8%b1%d8%a7%d9%86%d8%b3%db%8c%d9%84-%d8%a8%d8%a7-%d9%85%d8%b4%d8%aa%d9%82%d8%a7%d8%aa-%d8%ac%d8%b2%d8%a6%db%8c.html"
+    },
+    {
+      "text": "راهنمای عملی درمان شناختی - رفتاری راهنمای عملی درمان شناختی - رفتاری",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3249/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%b9%d9%85%d9%84%db%8c-%d8%af%d8%b1%d9%85%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c---%d8%b1%d9%81%d8%aa%d8%a7%d8%b1%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3249/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%b9%d9%85%d9%84%db%8c-%d8%af%d8%b1%d9%85%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c---%d8%b1%d9%81%d8%aa%d8%a7%d8%b1%db%8c.html"
+    },
+    {
+      "text": "اختلال وسواسی - جبری اختلال وسواسی - جبری",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3248/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84-%d9%88%d8%b3%d9%88%d8%a7%d8%b3%db%8c---%d8%ac%d8%a8%d8%b1%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3248/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84-%d9%88%d8%b3%d9%88%d8%a7%d8%b3%db%8c---%d8%ac%d8%a8%d8%b1%db%8c.html"
+    },
+    {
+      "text": "مقدمه ای بر روانشناسی مثبت نگر مقدمه ای بر روانشناسی مثبت نگر",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3247/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%b1%d9%88%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%d9%85%d8%ab%d8%a8%d8%aa-%d9%86%da%af%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/3247/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%b1%d9%88%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%d9%85%d8%ab%d8%a8%d8%aa-%d9%86%da%af%d8%b1.html"
+    },
+    {
+      "text": "بودجه ریزی در ایران بودجه ریزی در ایران",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3072/%d8%a8%d9%88%d8%af%d8%ac%d9%87-%d8%b1%db%8c%d8%b2%db%8c-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/3072/%d8%a8%d9%88%d8%af%d8%ac%d9%87-%d8%b1%db%8c%d8%b2%db%8c-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86.html"
+    },
+    {
+      "text": "پوزولان ها پوزولان ها",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3051/%d9%be%d9%88%d8%b2%d9%88%d9%84%d8%a7%d9%86-%d9%87%d8%a7.html",
+      "url": "https://www.azaruniv.ac.ir/News/3051/%d9%be%d9%88%d8%b2%d9%88%d9%84%d8%a7%d9%86-%d9%87%d8%a7.html"
+    },
+    {
+      "text": "پایداری سیستم های قدرت پایداری سیستم های قدرت",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3050/%d9%be%d8%a7%db%8c%d8%af%d8%a7%d8%b1%db%8c-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d9%87%d8%a7%db%8c-%d9%82%d8%af%d8%b1%d8%aa.html",
+      "url": "https://www.azaruniv.ac.ir/News/3050/%d9%be%d8%a7%db%8c%d8%af%d8%a7%d8%b1%db%8c-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d9%87%d8%a7%db%8c-%d9%82%d8%af%d8%b1%d8%aa.html"
+    },
+    {
+      "text": "واژه نامه تخصصی آموزش و بهسازی منابع انسانی واژه نامه تخصصی آموزش و بهسازی منابع انسانی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3049/%d9%88%d8%a7%da%98%d9%87-%d9%86%d8%a7%d9%85%d9%87-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%88-%d8%a8%d9%87%d8%b3%d8%a7%d8%b2%db%8c-%d9%85%d9%86%d8%a7%d8%a8%d8%b9-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3049/%d9%88%d8%a7%da%98%d9%87-%d9%86%d8%a7%d9%85%d9%87-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d9%88-%d8%a8%d9%87%d8%b3%d8%a7%d8%b2%db%8c-%d9%85%d9%86%d8%a7%d8%a8%d8%b9-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c.html"
+    },
+    {
+      "text": "هیدروکسیدهای دوگانه لایه ای هیدروکسیدهای دوگانه لایه ای",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3048/%d9%87%db%8c%d8%af%d8%b1%d9%88%da%a9%d8%b3%db%8c%d8%af%d9%87%d8%a7%db%8c-%d8%af%d9%88%da%af%d8%a7%d9%86%d9%87-%d9%84%d8%a7%db%8c%d9%87-%d8%a7%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3048/%d9%87%db%8c%d8%af%d8%b1%d9%88%da%a9%d8%b3%db%8c%d8%af%d9%87%d8%a7%db%8c-%d8%af%d9%88%da%af%d8%a7%d9%86%d9%87-%d9%84%d8%a7%db%8c%d9%87-%d8%a7%db%8c.html"
+    },
+    {
+      "text": "مفاهیم سیستم عامل مفاهیم سیستم عامل",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3047/%d9%85%d9%81%d8%a7%d9%87%db%8c%d9%85-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84-.html",
+      "url": "https://www.azaruniv.ac.ir/News/3047/%d9%85%d9%81%d8%a7%d9%87%db%8c%d9%85-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%b9%d8%a7%d9%85%d9%84-.html"
+    },
+    {
+      "text": "فرهنگ اصطلاحات و ترکیبات حقوقی وفقهی فرهنگ اصطلاحات و ترکیبات حقوقی وفقهی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3046/%d9%81%d8%b1%d9%87%d9%86%da%af-%d8%a7%d8%b5%d8%b7%d9%84%d8%a7%d8%ad%d8%a7%d8%aa-%d9%88-%d8%aa%d8%b1%da%a9%db%8c%d8%a8%d8%a7%d8%aa-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d9%88%d9%81%d9%82%d9%87%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/3046/%d9%81%d8%b1%d9%87%d9%86%da%af-%d8%a7%d8%b5%d8%b7%d9%84%d8%a7%d8%ad%d8%a7%d8%aa-%d9%88-%d8%aa%d8%b1%da%a9%db%8c%d8%a8%d8%a7%d8%aa-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d9%88%d9%81%d9%82%d9%87%db%8c.html"
+    },
+    {
+      "text": "جایگاه مکاشفه در ادیان جهان جایگاه مکاشفه در ادیان جهان",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3045/%d8%ac%d8%a7%db%8c%da%af%d8%a7%d9%87-%d9%85%da%a9%d8%a7%d8%b4%d9%81%d9%87-%d8%af%d8%b1-%d8%a7%d8%af%db%8c%d8%a7%d9%86-%d8%ac%d9%87%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/3045/%d8%ac%d8%a7%db%8c%da%af%d8%a7%d9%87-%d9%85%da%a9%d8%a7%d8%b4%d9%81%d9%87-%d8%af%d8%b1-%d8%a7%d8%af%db%8c%d8%a7%d9%86-%d8%ac%d9%87%d8%a7%d9%86.html"
+    },
+    {
+      "text": "تاب اوری زیرساخت برق تاب اوری زیرساخت برق",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3044/%d8%aa%d8%a7%d8%a8-%d8%a7%d9%88%d8%b1%db%8c-%d8%b2%db%8c%d8%b1%d8%b3%d8%a7%d8%ae%d8%aa-%d8%a8%d8%b1%d9%82.html",
+      "url": "https://www.azaruniv.ac.ir/News/3044/%d8%aa%d8%a7%d8%a8-%d8%a7%d9%88%d8%b1%db%8c-%d8%b2%db%8c%d8%b1%d8%b3%d8%a7%d8%ae%d8%aa-%d8%a8%d8%b1%d9%82.html"
+    },
+    {
+      "text": "بیولوژی قارچ کاندیدا بیولوژی قارچ کاندیدا",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3043/-%d8%a8%db%8c%d9%88%d9%84%d9%88%da%98%db%8c-%d9%82%d8%a7%d8%b1%da%86-%da%a9%d8%a7%d9%86%d8%af%db%8c%d8%af%d8%a7.html",
+      "url": "https://www.azaruniv.ac.ir/News/3043/-%d8%a8%db%8c%d9%88%d9%84%d9%88%da%98%db%8c-%d9%82%d8%a7%d8%b1%da%86-%da%a9%d8%a7%d9%86%d8%af%db%8c%d8%af%d8%a7.html"
+    },
+    {
+      "text": "بودجه ریزی در ایران بودجه ریزی در ایران",
+      "raw_href": "https://www.azaruniv.ac.ir/News/3042/%d8%a8%d9%88%d8%af%d8%ac%d9%87-%d8%b1%db%8c%d8%b2%db%8c-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86.html",
+      "url": "https://www.azaruniv.ac.ir/News/3042/%d8%a8%d9%88%d8%af%d8%ac%d9%87-%d8%b1%db%8c%d8%b2%db%8c-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86.html"
+    },
+    {
+      "text": "تعادل انرژی در حرکت/ ترجمه دکتر کریم صالح زاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2930/%d8%aa%d8%b9%d8%a7%d8%af%d9%84-%d8%a7%d9%86%d8%b1%da%98%db%8c-%d8%af%d8%b1-%d8%ad%d8%b1%da%a9%d8%aa--%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%da%a9%d8%b1%db%8c%d9%85-%d8%b5%d8%a7%d9%84%d8%ad-%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2930/%d8%aa%d8%b9%d8%a7%d8%af%d9%84-%d8%a7%d9%86%d8%b1%da%98%db%8c-%d8%af%d8%b1-%d8%ad%d8%b1%da%a9%d8%aa--%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%da%a9%d8%b1%db%8c%d9%85-%d8%b5%d8%a7%d9%84%d8%ad-%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "تغذیه برای ورزشکاران نخبه / ترجمه دکتر کریم آزالی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2929/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d9%88%d8%b1%d8%b2%d8%b4%da%a9%d8%a7%d8%b1%d8%a7%d9%86-%d9%86%d8%ae%d8%a8%d9%87---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%da%a9%d8%b1%db%8c%d9%85-%d8%a2%d8%b2%d8%a7%d9%84%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2929/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%d8%a8%d8%b1%d8%a7%db%8c-%d9%88%d8%b1%d8%b2%d8%b4%da%a9%d8%a7%d8%b1%d8%a7%d9%86-%d9%86%d8%ae%d8%a8%d9%87---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%da%a9%d8%b1%db%8c%d9%85-%d8%a2%d8%b2%d8%a7%d9%84%db%8c.html"
+    },
+    {
+      "text": "جایگاه مکاشفه در ادیان جهان/ دکتر سجاد دهقان زاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2928/%d8%ac%d8%a7%db%8c%da%af%d8%a7%d9%87-%d9%85%da%a9%d8%a7%d8%b4%d9%81%d9%87-%d8%af%d8%b1-%d8%a7%d8%af%db%8c%d8%a7%d9%86-%d8%ac%d9%87%d8%a7%d9%86--%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%ac%d8%a7%d8%af-%d8%af%d9%87%d9%82%d8%a7%d9%86-%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2928/%d8%ac%d8%a7%db%8c%da%af%d8%a7%d9%87-%d9%85%da%a9%d8%a7%d8%b4%d9%81%d9%87-%d8%af%d8%b1-%d8%a7%d8%af%db%8c%d8%a7%d9%86-%d8%ac%d9%87%d8%a7%d9%86--%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%ac%d8%a7%d8%af-%d8%af%d9%87%d9%82%d8%a7%d9%86-%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "حقوق بین الملل نفت و گاز و امنیت ملی ایران / دکتر حجت سلیمی ترکمانی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2927/%d8%ad%d9%82%d9%88%d9%82-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84-%d9%86%d9%81%d8%aa-%d9%88-%da%af%d8%a7%d8%b2-%d9%88-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%85%d9%84%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86---%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%ac%d8%aa-%d8%b3%d9%84%db%8c%d9%85%db%8c-%d8%aa%d8%b1%da%a9%d9%85%d8%a7%d9%86%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2927/%d8%ad%d9%82%d9%88%d9%82-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d9%85%d9%84%d9%84-%d9%86%d9%81%d8%aa-%d9%88-%da%af%d8%a7%d8%b2-%d9%88-%d8%a7%d9%85%d9%86%db%8c%d8%aa-%d9%85%d9%84%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86---%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%ac%d8%aa-%d8%b3%d9%84%db%8c%d9%85%db%8c-%d8%aa%d8%b1%da%a9%d9%85%d8%a7%d9%86%db%8c.html"
+    },
+    {
+      "text": "درس گفتار هایی درباره مکتب های ادبی / دکتر ناصر علیزاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2926/%d8%af%d8%b1%d8%b3-%da%af%d9%81%d8%aa%d8%a7%d8%b1-%d9%87%d8%a7%db%8c%db%8c-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%da%a9%d8%aa%d8%a8-%d9%87%d8%a7%db%8c-%d8%a7%d8%af%d8%a8%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%86%d8%a7%d8%b5%d8%b1-%d8%b9%d9%84%db%8c%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2926/%d8%af%d8%b1%d8%b3-%da%af%d9%81%d8%aa%d8%a7%d8%b1-%d9%87%d8%a7%db%8c%db%8c-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%da%a9%d8%aa%d8%a8-%d9%87%d8%a7%db%8c-%d8%a7%d8%af%d8%a8%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%86%d8%a7%d8%b5%d8%b1-%d8%b9%d9%84%db%8c%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "طرح واره های شناختی و باورهای مرکزی در مشکلات روان شناختی/دکتر حسن یعقوبی،دکتر رحیم یوسفی،دکتر مسعود قربانعلی پور",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2925/%d8%b7%d8%b1%d8%ad-%d9%88%d8%a7%d8%b1%d9%87-%d9%87%d8%a7%db%8c-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c-%d9%88-%d8%a8%d8%a7%d9%88%d8%b1%d9%87%d8%a7%db%8c-%d9%85%d8%b1%da%a9%d8%b2%db%8c-%d8%af%d8%b1-%d9%85%d8%b4%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c-%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%b3%d9%86-%db%8c%d8%b9%d9%82%d9%88%d8%a8%db%8c%d8%8c%d8%af%da%a9%d8%aa%d8%b1-%d8%b1%d8%ad%db%8c%d9%85-%db%8c%d9%88%d8%b3%d9%81%db%8c%d8%8c%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%b3%d8%b9%d9%88%d8%af-%d9%82%d8%b1%d8%a8%d8%a7%d9%86%d8%b9%d9%84%db%8c-%d9%be%d9%88%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/2925/%d8%b7%d8%b1%d8%ad-%d9%88%d8%a7%d8%b1%d9%87-%d9%87%d8%a7%db%8c-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c-%d9%88-%d8%a8%d8%a7%d9%88%d8%b1%d9%87%d8%a7%db%8c-%d9%85%d8%b1%da%a9%d8%b2%db%8c-%d8%af%d8%b1-%d9%85%d8%b4%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c-%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%b3%d9%86-%db%8c%d8%b9%d9%82%d9%88%d8%a8%db%8c%d8%8c%d8%af%da%a9%d8%aa%d8%b1-%d8%b1%d8%ad%db%8c%d9%85-%db%8c%d9%88%d8%b3%d9%81%db%8c%d8%8c%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%b3%d8%b9%d9%88%d8%af-%d9%82%d8%b1%d8%a8%d8%a7%d9%86%d8%b9%d9%84%db%8c-%d9%be%d9%88%d8%b1.html"
+    },
+    {
+      "text": "کامپوزیت های نو الیاف برای کاربردهای زیست پزشک / ترجمه دکتر یونس بیگی خسروشاهی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2924/%da%a9%d8%a7%d9%85%d9%be%d9%88%d8%b2%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d9%86%d9%88-%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d8%b2%db%8c%d8%b3%d8%aa-%d9%be%d8%b2%d8%b4%da%a9---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%db%8c%d9%88%d9%86%d8%b3-%d8%a8%db%8c%da%af%db%8c-%d8%ae%d8%b3%d8%b1%d9%88%d8%b4%d8%a7%d9%87%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2924/%da%a9%d8%a7%d9%85%d9%be%d9%88%d8%b2%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d9%86%d9%88-%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d8%a8%d8%b1%d8%a7%db%8c-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d8%b2%db%8c%d8%b3%d8%aa-%d9%be%d8%b2%d8%b4%da%a9---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%db%8c%d9%88%d9%86%d8%b3-%d8%a8%db%8c%da%af%db%8c-%d8%ae%d8%b3%d8%b1%d9%88%d8%b4%d8%a7%d9%87%db%8c.html"
+    },
+    {
+      "text": "مبدل های سیگما- دلتای / دکتر خلیل منفردی CMOS",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2922/%d9%85%d8%a8%d8%af%d9%84-%d9%87%d8%a7%db%8c-%d8%b3%db%8c%da%af%d9%85%d8%a7--%d8%af%d9%84%d8%aa%d8%a7%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%ae%d9%84%db%8c%d9%84-%d9%85%d9%86%d9%81%d8%b1%d8%af%db%8c-CMOS.html",
+      "url": "https://www.azaruniv.ac.ir/News/2922/%d9%85%d8%a8%d8%af%d9%84-%d9%87%d8%a7%db%8c-%d8%b3%db%8c%da%af%d9%85%d8%a7--%d8%af%d9%84%d8%aa%d8%a7%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%ae%d9%84%db%8c%d9%84-%d9%85%d9%86%d9%81%d8%b1%d8%af%db%8c-CMOS.html"
+    },
+    {
+      "text": "یادگیری از روی داده ها / دکتر مهدی هاشم زاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2921/%db%8c%d8%a7%d8%af%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b2-%d8%b1%d9%88%db%8c-%d8%af%d8%a7%d8%af%d9%87-%d9%87%d8%a7---%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d9%87%d8%a7%d8%b4%d9%85-%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2921/%db%8c%d8%a7%d8%af%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b2-%d8%b1%d9%88%db%8c-%d8%af%d8%a7%d8%af%d9%87-%d9%87%d8%a7---%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d9%87%d8%a7%d8%b4%d9%85-%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "مبانی اسپکتروسکوپی NMR یک- و دو بعدی/ دکتر هادله مشتقی زنوز",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2920/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d8%a7%d8%b3%d9%be%da%a9%d8%aa%d8%b1%d9%88%d8%b3%da%a9%d9%88%d9%be%db%8c-NMR-%db%8c%da%a9--%d9%88-%d8%af%d9%88-%d8%a8%d8%b9%d8%af%db%8c--%d8%af%da%a9%d8%aa%d8%b1-%d9%87%d8%a7%d8%af%d9%84%d9%87-%d9%85%d8%b4%d8%aa%d9%82%db%8c-%d8%b2%d9%86%d9%88%d8%b2.html",
+      "url": "https://www.azaruniv.ac.ir/News/2920/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d8%a7%d8%b3%d9%be%da%a9%d8%aa%d8%b1%d9%88%d8%b3%da%a9%d9%88%d9%be%db%8c-NMR-%db%8c%da%a9--%d9%88-%d8%af%d9%88-%d8%a8%d8%b9%d8%af%db%8c--%d8%af%da%a9%d8%aa%d8%b1-%d9%87%d8%a7%d8%af%d9%84%d9%87-%d9%85%d8%b4%d8%aa%d9%82%db%8c-%d8%b2%d9%86%d9%88%d8%b2.html"
+    },
+    {
+      "text": "اعتیاد های رفتاری / ترجمه دکتر حسن یعقوبی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2918/%d8%a7%d8%b9%d8%aa%db%8c%d8%a7%d8%af-%d9%87%d8%a7%db%8c-%d8%b1%d9%81%d8%aa%d8%a7%d8%b1%db%8c---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%b3%d9%86-%db%8c%d8%b9%d9%82%d9%88%d8%a8%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2918/%d8%a7%d8%b9%d8%aa%db%8c%d8%a7%d8%af-%d9%87%d8%a7%db%8c-%d8%b1%d9%81%d8%aa%d8%a7%d8%b1%db%8c---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%b3%d9%86-%db%8c%d8%b9%d9%82%d9%88%d8%a8%db%8c.html"
+    },
+    {
+      "text": "حقوق مالی ازدواج / دکتر مرتضی حاجی پور",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2917/%d8%ad%d9%82%d9%88%d9%82-%d9%85%d8%a7%d9%84%db%8c-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac---%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%b1%d8%aa%d8%b6%db%8c-%d8%ad%d8%a7%d8%ac%db%8c-%d9%be%d9%88%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/2917/%d8%ad%d9%82%d9%88%d9%82-%d9%85%d8%a7%d9%84%db%8c-%d8%a7%d8%b2%d8%af%d9%88%d8%a7%d8%ac---%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%b1%d8%aa%d8%b6%db%8c-%d8%ad%d8%a7%d8%ac%db%8c-%d9%be%d9%88%d8%b1.html"
+    },
+    {
+      "text": "درآمدی بر کیهانشناخت کوانتومی / دکتر فرهاد دارابی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2916/%d8%af%d8%b1%d8%a2%d9%85%d8%af%db%8c-%d8%a8%d8%b1-%da%a9%db%8c%d9%87%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%ae%d8%aa-%da%a9%d9%88%d8%a7%d9%86%d8%aa%d9%88%d9%85%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%81%d8%b1%d9%87%d8%a7%d8%af-%d8%af%d8%a7%d8%b1%d8%a7%d8%a8%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2916/%d8%af%d8%b1%d8%a2%d9%85%d8%af%db%8c-%d8%a8%d8%b1-%da%a9%db%8c%d9%87%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%ae%d8%aa-%da%a9%d9%88%d8%a7%d9%86%d8%aa%d9%88%d9%85%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%81%d8%b1%d9%87%d8%a7%d8%af-%d8%af%d8%a7%d8%b1%d8%a7%d8%a8%db%8c.html"
+    },
+    {
+      "text": "ذهن و رایانه / دکتر ناصر فرج زاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2915/%d8%b0%d9%87%d9%86-%d9%88-%d8%b1%d8%a7%db%8c%d8%a7%d9%86%d9%87---%d8%af%da%a9%d8%aa%d8%b1-%d9%86%d8%a7%d8%b5%d8%b1-%d9%81%d8%b1%d8%ac-%d8%b2%d8%a7%d8%af%d9%87-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2915/%d8%b0%d9%87%d9%86-%d9%88-%d8%b1%d8%a7%db%8c%d8%a7%d9%86%d9%87---%d8%af%da%a9%d8%aa%d8%b1-%d9%86%d8%a7%d8%b5%d8%b1-%d9%81%d8%b1%d8%ac-%d8%b2%d8%a7%d8%af%d9%87-.html"
+    },
+    {
+      "text": "ریزباکتری های محرک رشدگیاهی و گیاهان دارویی/ دکتر سعید حضرتی، دکتر حمید محمدی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2914/%d8%b1%db%8c%d8%b2%d8%a8%d8%a7%da%a9%d8%aa%d8%b1%db%8c-%d9%87%d8%a7%db%8c-%d9%85%d8%ad%d8%b1%da%a9-%d8%b1%d8%b4%d8%af%da%af%db%8c%d8%a7%d9%87%db%8c-%d9%88-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c--%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%b9%db%8c%d8%af-%d8%ad%d8%b6%d8%b1%d8%aa%db%8c%d8%8c-%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d9%85%db%8c%d8%af-%d9%85%d8%ad%d9%85%d8%af%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2914/%d8%b1%db%8c%d8%b2%d8%a8%d8%a7%da%a9%d8%aa%d8%b1%db%8c-%d9%87%d8%a7%db%8c-%d9%85%d8%ad%d8%b1%da%a9-%d8%b1%d8%b4%d8%af%da%af%db%8c%d8%a7%d9%87%db%8c-%d9%88-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d8%af%d8%a7%d8%b1%d9%88%db%8c%db%8c--%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%b9%db%8c%d8%af-%d8%ad%d8%b6%d8%b1%d8%aa%db%8c%d8%8c-%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d9%85%db%8c%d8%af-%d9%85%d8%ad%d9%85%d8%af%db%8c.html"
+    },
+    {
+      "text": "رفتار سازمانی و مدیریت آموزشی / دکتر پیمان یارمحمدزاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2913/%d8%b1%d9%81%d8%aa%d8%a7%d8%b1-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86%db%8c-%d9%88-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%be%db%8c%d9%85%d8%a7%d9%86-%db%8c%d8%a7%d8%b1%d9%85%d8%ad%d9%85%d8%af%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2913/%d8%b1%d9%81%d8%aa%d8%a7%d8%b1-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86%db%8c-%d9%88-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%be%db%8c%d9%85%d8%a7%d9%86-%db%8c%d8%a7%d8%b1%d9%85%d8%ad%d9%85%d8%af%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "روش های تحقیق در علوم تطبیقی دکتر موسی پیری",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2912/%d8%b1%d9%88%d8%b4-%d9%87%d8%a7%db%8c-%d8%aa%d8%ad%d9%82%db%8c%d9%82-%d8%af%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d8%aa%d8%b7%d8%a8%db%8c%d9%82%db%8c-%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d9%88%d8%b3%db%8c-%d9%be%db%8c%d8%b1%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2912/%d8%b1%d9%88%d8%b4-%d9%87%d8%a7%db%8c-%d8%aa%d8%ad%d9%82%db%8c%d9%82-%d8%af%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d8%aa%d8%b7%d8%a8%db%8c%d9%82%db%8c-%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d9%88%d8%b3%db%8c-%d9%be%db%8c%d8%b1%db%8c.html"
+    },
+    {
+      "text": "طراحی اعضای ساختمان های فولادی / دکتر ارژنگ صادقی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2911/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d8%b3%d8%a7%d8%ae%d8%aa%d9%85%d8%a7%d9%86-%d9%87%d8%a7%db%8c-%d9%81%d9%88%d9%84%d8%a7%d8%af%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%a7%d8%b1%da%98%d9%86%da%af-%d8%b5%d8%a7%d8%af%d9%82%db%8c-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2911/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d8%b3%d8%a7%d8%ae%d8%aa%d9%85%d8%a7%d9%86-%d9%87%d8%a7%db%8c-%d9%81%d9%88%d9%84%d8%a7%d8%af%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%a7%d8%b1%da%98%d9%86%da%af-%d8%b5%d8%a7%d8%af%d9%82%db%8c-.html"
+    },
+    {
+      "text": "سیر تکامل بازیکنان فوتبال /  ترجمه دکتر مهدی بشیری",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2910/%d8%b3%db%8c%d8%b1-%d8%aa%da%a9%d8%a7%d9%85%d9%84-%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86%d8%a7%d9%86-%d9%81%d9%88%d8%aa%d8%a8%d8%a7%d9%84----%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d8%a8%d8%b4%db%8c%d8%b1%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2910/%d8%b3%db%8c%d8%b1-%d8%aa%da%a9%d8%a7%d9%85%d9%84-%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86%d8%a7%d9%86-%d9%81%d9%88%d8%aa%d8%a8%d8%a7%d9%84----%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d8%a8%d8%b4%db%8c%d8%b1%db%8c.html"
+    },
+    {
+      "text": "پسیل ها شناخت و رده بندی / دکتر علی مهرور",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2909/%d9%be%d8%b3%db%8c%d9%84-%d9%87%d8%a7-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa-%d9%88-%d8%b1%d8%af%d9%87-%d8%a8%d9%86%d8%af%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d9%85%d9%87%d8%b1%d9%88%d8%b1-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2909/%d9%be%d8%b3%db%8c%d9%84-%d9%87%d8%a7-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa-%d9%88-%d8%b1%d8%af%d9%87-%d8%a8%d9%86%d8%af%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d9%85%d9%87%d8%b1%d9%88%d8%b1-.html"
+    },
+    {
+      "text": "طراحی مبتنی بر PLD با VHD",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2908/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d9%85%d8%a8%d8%aa%d9%86%db%8c-%d8%a8%d8%b1-PLD-%d8%a8%d8%a7-VHD.html",
+      "url": "https://www.azaruniv.ac.ir/News/2908/%d8%b7%d8%b1%d8%a7%d8%ad%db%8c-%d9%85%d8%a8%d8%aa%d9%86%db%8c-%d8%a8%d8%b1-PLD-%d8%a8%d8%a7-VHD.html"
+    },
+    {
+      "text": "رفتار سازمانی و مدیریت آموزشی / دکتر پیمان یارمحمدزاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2907/%d8%b1%d9%81%d8%aa%d8%a7%d8%b1-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86%db%8c-%d9%88-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%be%db%8c%d9%85%d8%a7%d9%86-%db%8c%d8%a7%d8%b1%d9%85%d8%ad%d9%85%d8%af%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2907/%d8%b1%d9%81%d8%aa%d8%a7%d8%b1-%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86%db%8c-%d9%88-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%be%db%8c%d9%85%d8%a7%d9%86-%db%8c%d8%a7%d8%b1%d9%85%d8%ad%d9%85%d8%af%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "فرهنگ اصطلاحات و ترکیبات حقوقی و فقهی / انتشارات دانشگاه",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2906/%d9%81%d8%b1%d9%87%d9%86%da%af-%d8%a7%d8%b5%d8%b7%d9%84%d8%a7%d8%ad%d8%a7%d8%aa-%d9%88-%d8%aa%d8%b1%da%a9%db%8c%d8%a8%d8%a7%d8%aa-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d9%88-%d9%81%d9%82%d9%87%db%8c---%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2906/%d9%81%d8%b1%d9%87%d9%86%da%af-%d8%a7%d8%b5%d8%b7%d9%84%d8%a7%d8%ad%d8%a7%d8%aa-%d9%88-%d8%aa%d8%b1%da%a9%db%8c%d8%a8%d8%a7%d8%aa-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d9%88-%d9%81%d9%82%d9%87%db%8c---%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-.html"
+    },
+    {
+      "text": "فرا تحلیل مفاهیم، نرم افزار و گزارش نویسی / دکتر جواد مصرآبادی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2905/%d9%81%d8%b1%d8%a7-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%85%d9%81%d8%a7%d9%87%db%8c%d9%85%d8%8c-%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d9%88-%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d9%86%d9%88%db%8c%d8%b3%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%ac%d9%88%d8%a7%d8%af-%d9%85%d8%b5%d8%b1%d8%a2%d8%a8%d8%a7%d8%af%db%8c-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2905/%d9%81%d8%b1%d8%a7-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%85%d9%81%d8%a7%d9%87%db%8c%d9%85%d8%8c-%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d9%88-%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d9%86%d9%88%db%8c%d8%b3%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%ac%d9%88%d8%a7%d8%af-%d9%85%d8%b5%d8%b1%d8%a2%d8%a8%d8%a7%d8%af%db%8c-.html"
+    },
+    {
+      "text": "مقدمه ای بر بیماری شناسی و کنترل آفات /  دکتر علی مهرور",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2904/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%a8%db%8c%d9%85%d8%a7%d8%b1%db%8c-%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%d9%88-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%a2%d9%81%d8%a7%d8%aa----%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d9%85%d9%87%d8%b1%d9%88%d8%b1-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2904/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%a8%db%8c%d9%85%d8%a7%d8%b1%db%8c-%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%d9%88-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%a2%d9%81%d8%a7%d8%aa----%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d9%85%d9%87%d8%b1%d9%88%d8%b1-.html"
+    },
+    {
+      "text": "مبانی و کاربرد تحلیل انرژی پیشرفته در سیستم های انرژی /  دکتر امیر حسین مصفا",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2903/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d9%88-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d8%a7%d9%86%d8%b1%da%98%db%8c-%d9%be%db%8c%d8%b4%d8%b1%d9%81%d8%aa%d9%87-%d8%af%d8%b1-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d9%87%d8%a7%db%8c-%d8%a7%d9%86%d8%b1%da%98%db%8c----%d8%af%da%a9%d8%aa%d8%b1-%d8%a7%d9%85%db%8c%d8%b1-%d8%ad%d8%b3%db%8c%d9%86-%d9%85%d8%b5%d9%81%d8%a7.html",
+      "url": "https://www.azaruniv.ac.ir/News/2903/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d9%88-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d8%a7%d9%86%d8%b1%da%98%db%8c-%d9%be%db%8c%d8%b4%d8%b1%d9%81%d8%aa%d9%87-%d8%af%d8%b1-%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d9%87%d8%a7%db%8c-%d8%a7%d9%86%d8%b1%da%98%db%8c----%d8%af%da%a9%d8%aa%d8%b1-%d8%a7%d9%85%db%8c%d8%b1-%d8%ad%d8%b3%db%8c%d9%86-%d9%85%d8%b5%d9%81%d8%a7.html"
+    },
+    {
+      "text": "مبانی مدیریت در علوم ورزشی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2901/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d9%88%d8%b1%d8%b2%d8%b4%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2901/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d9%88%d8%b1%d8%b2%d8%b4%db%8c.html"
+    },
+    {
+      "text": "مبدل های سیگما- دلتای CMOS",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2900/-%d9%85%d8%a8%d8%af%d9%84-%d9%87%d8%a7%db%8c-%d8%b3%db%8c%da%af%d9%85%d8%a7--%d8%af%d9%84%d8%aa%d8%a7%db%8c-CMOS.html",
+      "url": "https://www.azaruniv.ac.ir/News/2900/-%d9%85%d8%a8%d8%af%d9%84-%d9%87%d8%a7%db%8c-%d8%b3%db%8c%da%af%d9%85%d8%a7--%d8%af%d9%84%d8%aa%d8%a7%db%8c-CMOS.html"
+    },
+    {
+      "text": "مبانی الکترومغناطیس",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2899/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d9%85%d8%ba%d9%86%d8%a7%d8%b7%db%8c%d8%b3.html",
+      "url": "https://www.azaruniv.ac.ir/News/2899/%d9%85%d8%a8%d8%a7%d9%86%db%8c-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d9%85%d8%ba%d9%86%d8%a7%d8%b7%db%8c%d8%b3.html"
+    },
+    {
+      "text": "مباحثی نو در مدیریت و نگهداری اطلاعات",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2898/%d9%85%d8%a8%d8%a7%d8%ad%d8%ab%db%8c-%d9%86%d9%88-%d8%af%d8%b1-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa.html",
+      "url": "https://www.azaruniv.ac.ir/News/2898/%d9%85%d8%a8%d8%a7%d8%ad%d8%ab%db%8c-%d9%86%d9%88-%d8%af%d8%b1-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa.html"
+    },
+    {
+      "text": "ماشین های الکتریکی 2",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2897/%d9%85%d8%a7%d8%b4%db%8c%d9%86-%d9%87%d8%a7%db%8c-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%db%8c%da%a9%db%8c-2.html",
+      "url": "https://www.azaruniv.ac.ir/News/2897/%d9%85%d8%a7%d8%b4%db%8c%d9%86-%d9%87%d8%a7%db%8c-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%db%8c%da%a9%db%8c-2.html"
+    },
+    {
+      "text": "ماشین های الکتریکی 1",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2896/%d9%85%d8%a7%d8%b4%db%8c%d9%86-%d9%87%d8%a7%db%8c-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%db%8c%da%a9%db%8c-1.html",
+      "url": "https://www.azaruniv.ac.ir/News/2896/%d9%85%d8%a7%d8%b4%db%8c%d9%86-%d9%87%d8%a7%db%8c-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%db%8c%da%a9%db%8c-1.html"
+    },
+    {
+      "text": "کشت بافت گیاهی - دکتر محمد احمد آبادی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2895/%da%a9%d8%b4%d8%aa-%d8%a8%d8%a7%d9%81%d8%aa-%da%af%db%8c%d8%a7%d9%87%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d8%ad%d9%85%d8%af-%d8%a2%d8%a8%d8%a7%d8%af%db%8c-.html",
+      "url": "https://www.azaruniv.ac.ir/News/2895/%da%a9%d8%b4%d8%aa-%d8%a8%d8%a7%d9%81%d8%aa-%da%af%db%8c%d8%a7%d9%87%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d8%ad%d9%85%d8%af-%d8%a2%d8%a8%d8%a7%d8%af%db%8c-.html"
+    },
+    {
+      "text": "مباحثی نوین درباره معادلات تفاضل متناهی مرتبه کسری-- دکتر شهرام رضاپور",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2894/%d9%85%d8%a8%d8%a7%d8%ad%d8%ab%db%8c-%d9%86%d9%88%db%8c%d9%86-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%b9%d8%a7%d8%af%d9%84%d8%a7%d8%aa-%d8%aa%d9%81%d8%a7%d8%b6%d9%84-%d9%85%d8%aa%d9%86%d8%a7%d9%87%db%8c-%d9%85%d8%b1%d8%aa%d8%a8%d9%87-%da%a9%d8%b3%d8%b1%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%b4%d9%87%d8%b1%d8%a7%d9%85-%d8%b1%d8%b6%d8%a7%d9%be%d9%88%d8%b1.html",
+      "url": "https://www.azaruniv.ac.ir/News/2894/%d9%85%d8%a8%d8%a7%d8%ad%d8%ab%db%8c-%d9%86%d9%88%db%8c%d9%86-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%b9%d8%a7%d8%af%d9%84%d8%a7%d8%aa-%d8%aa%d9%81%d8%a7%d8%b6%d9%84-%d9%85%d8%aa%d9%86%d8%a7%d9%87%db%8c-%d9%85%d8%b1%d8%aa%d8%a8%d9%87-%da%a9%d8%b3%d8%b1%db%8c---%d8%af%da%a9%d8%aa%d8%b1-%d8%b4%d9%87%d8%b1%d8%a7%d9%85-%d8%b1%d8%b6%d8%a7%d9%be%d9%88%d8%b1.html"
+    },
+    {
+      "text": "مدیریت آفات گلخانه- ترجمه دکتر سولماز عظیمی",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2893/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a2%d9%81%d8%a7%d8%aa-%da%af%d9%84%d8%ae%d8%a7%d9%86%d9%87--%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d9%88%d9%84%d9%85%d8%a7%d8%b2-%d8%b9%d8%b8%db%8c%d9%85%db%8c.html",
+      "url": "https://www.azaruniv.ac.ir/News/2893/%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%a2%d9%81%d8%a7%d8%aa-%da%af%d9%84%d8%ae%d8%a7%d9%86%d9%87--%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d9%88%d9%84%d9%85%d8%a7%d8%b2-%d8%b9%d8%b8%db%8c%d9%85%db%8c.html"
+    },
+    {
+      "text": "مقدمه ای بر روان شناسی ورزشی دکتر بهروز قربانزاده",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2892/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%b1%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%d9%88%d8%b1%d8%b2%d8%b4%db%8c-%d8%af%da%a9%d8%aa%d8%b1-%d8%a8%d9%87%d8%b1%d9%88%d8%b2-%d9%82%d8%b1%d8%a8%d8%a7%d9%86%d8%b2%d8%a7%d8%af%d9%87.html",
+      "url": "https://www.azaruniv.ac.ir/News/2892/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%b1%d9%88%d8%a7%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%db%8c-%d9%88%d8%b1%d8%b2%d8%b4%db%8c-%d8%af%da%a9%d8%aa%d8%b1-%d8%a8%d9%87%d8%b1%d9%88%d8%b2-%d9%82%d8%b1%d8%a8%d8%a7%d9%86%d8%b2%d8%a7%d8%af%d9%87.html"
+    },
+    {
+      "text": "مقدمه ای بر علوم اعصاب-- ترجمه دکتر غلامرضا چلبیانلو",
+      "raw_href": "https://www.azaruniv.ac.ir/News/2891/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d8%ba%d9%84%d8%a7%d9%85%d8%b1%d8%b6%d8%a7-%da%86%d9%84%d8%a8%db%8c%d8%a7%d9%86%d9%84%d9%88.html",
+      "url": "https://www.azaruniv.ac.ir/News/2891/%d9%85%d9%82%d8%af%d9%85%d9%87-%d8%a7%db%8c-%d8%a8%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8---%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%af%da%a9%d8%aa%d8%b1-%d8%ba%d9%84%d8%a7%d9%85%d8%b1%d8%b6%d8%a7-%da%86%d9%84%d8%a8%db%8c%d8%a7%d9%86%d9%84%d9%88.html"
+    },
+    {
+      "text": "آرشیو",
+      "raw_href": "/MPage/269/49/47/نشریات.html",
+      "url": "https://www.azaruniv.ac.ir/MPage/269/49/47/نشریات.html"
+    },
+    {
+      "text": "راهنمای تلفنهای دانشگاه",
+      "raw_href": "/?pageid=39",
+      "url": "https://www.azaruniv.ac.ir/?pageid=39"
+    },
+    {
+      "text": "نقشه سایت",
+      "raw_href": "/?pageid=15",
+      "url": "https://www.azaruniv.ac.ir/?pageid=15"
+    },
+    {
+      "text": "ITShams.ir",
+      "raw_href": "http://www.itshams.ir/",
+      "url": "http://www.itshams.ir/"
+    }
+  ],
+  "pdfs": [
+    {
+      "text": "تقویم آموزشی",
+      "raw_href": "/uploads/user/396/files/1400-1399.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/396/files/1400-1399.pdf"
+    },
+    {
+      "text": "نقشه راهنمای دانشگاه (به 3 زبان)",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/ASMU Guide Map.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/ASMU Guide Map.pdf"
+    },
+    {
+      "text": "منشور حقوق دانشجو",
+      "raw_href": "/uploads//User/2/1401/ معاونت دانشجویی/pdf/منشور حقوق دانشجو.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/ معاونت دانشجویی/pdf/منشور حقوق دانشجو.pdf"
+    },
+    {
+      "text": "معرفی مدیران",
+      "raw_href": "/uploads//User/2/1402/حوزه ریاست دانشگاه/ویرایش 14شناسه مدیران1402.12.27.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1402/حوزه ریاست دانشگاه/ویرایش 14شناسه مدیران1402.12.27.pdf"
+    },
+    {
+      "text": "نظامنامه اخلاق آموزش",
+      "raw_href": "/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/اخلاق آموزش.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/اخلاق آموزش.pdf"
+    },
+    {
+      "text": "روسای پیشین دانشگاه",
+      "raw_href": "/uploads//User/2/1405/حوزه ریاست و روابط عمومی/تاسیس.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1405/حوزه ریاست و روابط عمومی/تاسیس.pdf"
+    },
+    {
+      "text": "آیین نامه استخدامی اعضای هیات علمی",
+      "raw_href": "/uploads//User/2/1403/معاونت اداری و مالی/آئین نامه ها/هیات علمی(آیین نامه جدید).pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1403/معاونت اداری و مالی/آئین نامه ها/هیات علمی(آیین نامه جدید).pdf"
+    },
+    {
+      "text": "آیین نامه استخدامی اعضای غیر هیات علمی",
+      "raw_href": "/uploads//User/2/1405/حوزه ریاست و روابط عمومی/امور حقوقی/63e220_26آیین-نامه-استخدامی-اعضای-غیرهیات-علمی-1404-compressed.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1405/حوزه ریاست و روابط عمومی/امور حقوقی/63e220_26آیین-نامه-استخدامی-اعضای-غیرهیات-علمی-1404-compressed.pdf"
+    },
+    {
+      "text": "آیین نامه سازماندهی و تشکیلات",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه سازماندهی و تشکیلات.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه سازماندهی و تشکیلات.pdf"
+    },
+    {
+      "text": "آیین نامه مالی و معاملاتی",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه مالی و معاملاتی دانشگاه.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/آیین نامه مالی و معاملاتی دانشگاه.pdf"
+    },
+    {
+      "text": "چهارمین نشست عادی از دوره پنجم  ۲۸ -۴ -۱۴۰۱",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/هیات امنا/صورتجلسه هیات امنا مرداد سال 1401.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/هیات امنا/صورتجلسه هیات امنا مرداد سال 1401.pdf"
+    },
+    {
+      "text": "دومین نشست از دور پنجم هیات امنا - 99/05/12",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/صورتجلسه هیات امنا 99 - Copy.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/صورتجلسه هیات امنا 99 - Copy.pdf"
+    },
+    {
+      "text": "اولین نشست عادی از دور پنجم هیات امنا - 98/05/27",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/98527.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/98527.pdf"
+    },
+    {
+      "text": "هفتمین نشست عادی از دوره چهارم هیئت امنا  97/6/20",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/3/97620هفتمین نشست عادی از دوره چهارم هیئت امنا.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/3/97620هفتمین نشست عادی از دوره چهارم هیئت امنا.pdf"
+    },
+    {
+      "text": "پنجمین نشست عادی از دوره چهارم هیئت امنا96/2/2",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/4/پنجمین نشست عادی از دوره چهارم هیئت امنا960202.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/4/پنجمین نشست عادی از دوره چهارم هیئت امنا960202.pdf"
+    },
+    {
+      "text": "چهارمین نشست عادی از دوره چهارم هیات امنا 95/06/16",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/5/چهارمین نشست عادی از دوره چهارم هیات امنا950616.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/5/چهارمین نشست عادی از دوره چهارم هیات امنا950616.pdf"
+    },
+    {
+      "text": "سومین نشست عادی از دوره چهارم هیات امنا  94/11/5",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/6/سومین نشست عادی از دوره چهارم هیات امنا 5-11-94.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/6/سومین نشست عادی از دوره چهارم هیات امنا 5-11-94.pdf"
+    },
+    {
+      "text": "دومین نشست عادی از دوره چهارم هیأت امنا  94/4/21",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/7/دومین نشست عادی از دوره چهارم هیأت امنای مورخ 94 -4-21.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/7/دومین نشست عادی از دوره چهارم هیأت امنای مورخ 94 -4-21.pdf"
+    },
+    {
+      "text": "اولین نشست عادی از دوره چهارم هیات امنا  93/10/1",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/8/1-10-93اولین نشست عادی از دوره چهارم هیات امنا.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/امنا/8/1-10-93اولین نشست عادی از دوره چهارم هیات امنا.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -   96.08.23",
+      "raw_href": "/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/1/صورتجلسه کمی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/1/صورتجلسه کمی.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -  95.11.06",
+      "raw_href": "/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/2/صورتجلسه کمیسیون دائمی مورخ 95.11.06.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/2/صورتجلسه کمیسیون دائمی مورخ 95.11.06.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -  95.05.30",
+      "raw_href": "/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/3/صورتجلسه کمیسیون دائمی مورخ 30-05-95.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/3/صورتجلسه کمیسیون دائمی مورخ 30-05-95.pdf"
+    },
+    {
+      "text": "صورتجلسه کمیسیون دائمی -  94.10.17",
+      "raw_href": "/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/4/صورتجلسه کمیسیون دائمی مورخ 94-.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1400/حوزه ریاست/منوی حوزه در وبسایت/کمیسیون/4/صورتجلسه کمیسیون دائمی مورخ 94-.pdf"
+    },
+    {
+      "text": "برنامه راهبردی دانشگاه",
+      "raw_href": "/uploads//User/2//uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf"
+    },
+    {
+      "text": "برنامه راهبردی 5 ساله 1402",
+      "raw_href": "/uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/ریاست/برنامه راهبردی دانشگاه/برنامه راهبردی.pdf"
+    },
+    {
+      "text": "عملکرد 8 ساله دانشگاه ( 1399 - 1393 )",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/عملکرد 8 ساله دانشگاه/عملکرد 8 ساله.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/متفرقه/عملکرد 8 ساله دانشگاه/عملکرد 8 ساله.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 1",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 1 .pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 1 .pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 2",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 2.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 2.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 3",
+      "raw_href": "/uploads//User/2/1398/prmagazine/نشریه 3.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/نشریه 3.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 4",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 4.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 4.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 5",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 5.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 5.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 6",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 6.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 6.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 7",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 7.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 7.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 8",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 8.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 8.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 9",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrie  9.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrie  9.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 10",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 10.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 10.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 11",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 11.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 11.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 12",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 12.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 12.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 13",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 13.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 13.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 14",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 14.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 14.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 15",
+      "raw_href": "/uploads//User/2/1398/prmagazine/nashrieh 15.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1398/prmagazine/nashrieh 15.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 16",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه 16-3.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه 16-3.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 19",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه شماره 19.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/نشریه شماره 19.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 20",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/noroz99 -20.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/nashriyehha/noroz99 -20.pdf"
+    },
+    {
+      "text": "نشریه شماره 22",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه 22.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه 22.pdf"
+    },
+    {
+      "text": "نشریه شماره 23",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/بیست و سومین نشریه حبری روابط عمومی دانشگاه.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/بیست و سومین نشریه حبری روابط عمومی دانشگاه.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 24",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/24.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/24.pdf"
+    },
+    {
+      "text": "نشریه شماره 25 اسفند 99",
+      "raw_href": "/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/25.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1399/حوزه ریاست/روابط عمومی/نشریه های خبری/25.pdf"
+    },
+    {
+      "text": "نشریه شماره 26  /  خرداد  1400",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/Nashrie 26-2 (1).pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/Nashrie 26-2 (1).pdf"
+    },
+    {
+      "text": "نشریه شماره 27",
+      "raw_href": "/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه های دانشگاه پی دی اف/27/27.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/حوزه ریاست/روابط عمومی/نشریه های خبری/نشریه های دانشگاه پی دی اف/27/27.pdf"
+    },
+    {
+      "text": "نشریه شماره 30",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/nashriee 30 (1) (1).pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/nashriee 30 (1) (1).pdf"
+    },
+    {
+      "text": "نشریه 31 ویژه نامه کارمندان استخدامی جدید",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/31.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/31.pdf"
+    },
+    {
+      "text": "نشریه شماره 32",
+      "raw_href": "/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/32.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/32.pdf"
+    },
+    {
+      "text": "نشریه شماره 33 دیماه 1401",
+      "raw_href": "/uploads//User/2//uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/33 nashree.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2//uploads//User/2/1401/حوزه ریاست دانشگاه/روابط عمومی/نشریه خبری/33 nashree.pdf"
+    },
+    {
+      "text": "نشریه 34",
+      "raw_href": "/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/34/سی و چهارمین نشریه خبری دانشگاه.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/34/سی و چهارمین نشریه خبری دانشگاه.pdf"
+    },
+    {
+      "text": "نشریه شماره 35",
+      "raw_href": "/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/35/نشریه 35-1.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1402/حوزه ریاست دانشگاه/روابط  عمومی/نشریه های خبری/35/نشریه 35-1.pdf"
+    },
+    {
+      "text": "نشریه 43",
+      "raw_href": "/uploads//User/2/1404/روابط عمومی/نشریه 43/نشریه شماره 43 .pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/روابط عمومی/نشریه 43/نشریه شماره 43 .pdf"
+    },
+    {
+      "text": "نشریه 44",
+      "raw_href": "/uploads//User/2/1404/روابط عمومی/نشریه 44/44 نشریه شماره.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/روابط عمومی/نشریه 44/44 نشریه شماره.pdf"
+    },
+    {
+      "text": "نشریه 45",
+      "raw_href": "/uploads//User/2/1404/روابط عمومی/نشریه 45/NASHREYE 45.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1404/روابط عمومی/نشریه 45/NASHREYE 45.pdf"
+    },
+    {
+      "text": "نشریه خبری شماره 46",
+      "raw_href": "/uploads//User/2/1405/حوزه ریاست و روابط عمومی/نشریه/نشریه الکترونیکی شماره  46.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1405/حوزه ریاست و روابط عمومی/نشریه/نشریه الکترونیکی شماره  46.pdf"
+    },
+    {
+      "text": "راهنمای دانشگاه به سه زبان (فارسی، انگلیسی، عربی)",
+      "raw_href": "/uploads/user/396/files/map.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/396/files/map.pdf"
+    },
+    {
+      "text": "تسویه حساب الکترونیکی",
+      "raw_href": "/Uploads/User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf",
+      "url": "https://www.azaruniv.ac.ir/Uploads/User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf"
+    },
+    {
+      "text": "دانلود تقویم آموزشی",
+      "raw_href": "/uploads/user/2/1405/معاونت ها/آموزش/تقویم جدید 1406/تقویم آموزشی 1406.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/2/1405/معاونت ها/آموزش/تقویم جدید 1406/تقویم آموزشی 1406.pdf"
+    },
+    {
+      "text": "بیانیه خط مشی کیفی دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/khat.pdf",
+      "url": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/khat.pdf"
+    },
+    {
+      "text": "گواهینامه نامه ایزو 2008-9001",
+      "raw_href": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/2008-9001iso/isso.pdf",
+      "url": "http://www.azaruniv.ac.ir/Uploads/2/cms/user/File/2/1392/pdf%20files/2008-9001iso/isso.pdf"
+    },
+    {
+      "text": "سند نهادینه سازی مشارکت الکترونیکی در وزارت عتف",
+      "raw_href": "/uploads/user/2/1405/معاونت ها/اداری/مشارکت الکنترونیکی.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/2/1405/معاونت ها/اداری/مشارکت الکنترونیکی.pdf"
+    },
+    {
+      "text": "مرور دستاوردهای 40 ساله انقلاب اسلامی",
+      "raw_href": "/uploads/user/2/1400/حوزه ریاست/روابط عمومی/دستاوردهای 40 ساله  انقلاب/صعود چهل ساله.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads/user/2/1400/حوزه ریاست/روابط عمومی/دستاوردهای 40 ساله  انقلاب/صعود چهل ساله.pdf"
+    },
+    {
+      "text": "برنامه راهبردی دانشگاه",
+      "raw_href": "http://www.azaruniv.ac.ir/uploads//User/2/1396/pdf/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C%20%20%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87/strategy.pdf",
+      "url": "http://www.azaruniv.ac.ir/uploads//User/2/1396/pdf/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C%20%20%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87/strategy.pdf"
+    },
+    {
+      "text": "میزان شهریه مقاطع کارشناسی ارشد و دکتری  پردیس تبریز خودگردان دانشگاه برای ورودی های سال تحصیلی 96-95",
+      "raw_href": "/../Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/Copy of جدول شهریه 96-95   کارشناسی ارشد  و دکتری برای شهریه رشت.pdf",
+      "url": "https://www.azaruniv.ac.ir/Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/Copy of جدول شهریه 96-95   کارشناسی ارشد  و دکتری برای شهریه رشت.pdf"
+    },
+    {
+      "text": "میزان شهریه نوبت دوّم مقطع کارشناسی ارشد برای ورودی های سال تحصیلی 96-95 (به ریال)",
+      "raw_href": "/../Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/جدول شهریه 96-95   کارشناسی ارشد   برای شهریه رشت.pdf",
+      "url": "https://www.azaruniv.ac.ir/Uploads/1/cms/user/File/2/1395/ pdf  files/معاونت آموزشی/شهریه مصوب 95/جدول شهریه 96-95   کارشناسی ارشد   برای شهریه رشت.pdf"
+    },
+    {
+      "text": "تسویه حساب الکترونیکی",
+      "raw_href": "/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf",
+      "url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf"
+    }
+  ]
+}

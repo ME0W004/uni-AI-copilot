@@ -2,7 +2,7 @@
 
 from datetime import UTC, datetime
 from enum import StrEnum
-from typing import Any
+from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -137,4 +137,63 @@ class Citation(BaseModel):
         ge=0.0,
         le=1.0,
         description="Retrieval similarity or reranking relevance score",
+    )
+
+
+class PipelineStepTrace(BaseModel):
+    """Telemetry trace for a single step in the RAG execution pipeline."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    step_name: str = Field(
+        ...,
+        description=(
+            "Stage name (e.g. normalization, retrieval, rerank, generation, citation_verification)"
+        ),
+    )
+    duration_ms: float = Field(..., ge=0.0, description="Step execution latency in milliseconds")
+    details: dict[str, Any] = Field(
+        default_factory=dict, description="Diagnostic data or counts for this step"
+    )
+
+
+class QueryRequest(BaseModel):
+    """Incoming user natural-language query request."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    query: str = Field(
+        ..., min_length=2, max_length=1000, description="Persian natural language question"
+    )
+    category_filter: str | None = Field(
+        default=None, description="Optional taxonomy category constraint"
+    )
+    top_k: int = Field(
+        default=3, ge=1, le=10, description="Number of supporting passages/citations to return"
+    )
+
+
+class QueryResponse(BaseModel):
+    """Grounded RAG query response with verifiable citations and telemetry."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    query: str = Field(..., description="Original user question")
+    normalized_query: str = Field(..., description="Persian-normalized question (ZWNJ preserved)")
+    answer: str = Field(..., description="Evidence-grounded synthesized response in Persian")
+    citations: list[Citation] = Field(
+        default_factory=list, description="Traceable document citations"
+    )
+    abstention: bool = Field(
+        default=False, description="Whether the system abstained due to lack of official evidence"
+    )
+    confidence: float | None = Field(
+        default=None, ge=0.0, le=1.0, description="Calibrated confidence, unavailable in demo"
+    )
+    response_mode: Literal["prepared_demo", "metadata_search"] = "prepared_demo"
+    pipeline_trace: list[PipelineStepTrace] = Field(
+        default_factory=list, description="Execution lifecycle telemetry"
+    )
+    timestamp: datetime = Field(
+        default_factory=lambda: datetime.now(UTC), description="Response timestamp"
     )

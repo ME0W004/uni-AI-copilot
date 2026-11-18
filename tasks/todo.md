@@ -1,0 +1,23 @@
+# Product execution checklist
+- [x] Create codex/product-foundation branch preserving existing changes.
+- [x] Add regression tests exposing fake demo telemetry and metrics.
+- [x] Label prepared scenarios and metadata search; remove fabricated telemetry.
+- [x] Stop automatic offline answer fallback and surface HTTP/network errors.
+- [x] Replace misleading presentation dashboard with honest catalog/example view.
+- [x] Stage 0 build and browser checks completed; final combined quality checks recorded in handoff.
+- [x] Prepare source review and gap dispositions.
+- [x] User approved all five selected source versions.
+- [x] Resolve calendar via visually checked, source-bound full grid transcription.
+- [ ] Detailed document review deferred by user; provisional approval recorded for all five.
+- [x] Build and run a provisional 50-question benchmark (20% held out).
+- [ ] Independently review benchmark evidence and complete final quality evaluation.
+- [x] Implement local PDF/DOCX/HTML extraction, normalization and located chunks.
+- [x] Run opt-in local Persian/English OCR with pinned weights and provenance.
+- [x] Preserve original OCR alongside corrected calendar cells and physical locations.
+- [ ] Verify complete five-document extraction before indexing.
+- [x] Implement and smoke-test provisional local BM25 baseline.
+- [x] Implement local embeddings, in-memory Qdrant and RRF comparison.
+- [ ] Improve hybrid retrieval: initial Hit@5 25/30 is below 85% gate; BM25 remains default.
+- [ ] Gemini structured generation and independent citation validation.
+- [ ] Real query API, React integration and failure handling.
+- [ ] Held-out quality gates, restore verification and limited pilot.

@@ -15,8 +15,9 @@ from university_rag.main import create_application
 
 
 @pytest.fixture
-def test_settings() -> Settings:
+def test_settings(monkeypatch: pytest.MonkeyPatch) -> Settings:
     """Return test settings with safe test configuration."""
+    monkeypatch.setitem(Settings.model_config, "env_file", None)
     return Settings(
         ENVIRONMENT="testing",
         APP_NAME="University Knowledge Assistant (Test)",

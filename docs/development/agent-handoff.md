@@ -1,5 +1,400 @@
 # Agent Continuity & Session Handoff
 
+## Live free-model selection — 2026-11-18
+
+- Product Foundation, experimental four-question generation gate retained. Selected
+  `particle-ai/particle-1:free` in provider allowlist, example and local ignored .env;
+  key preserved. Requests retain zero prompt/completion/request price caps.
+- Live catalog listed model at zero prompt/completion pricing with JSON support.
+  Eight concurrent candidate calls encountered connection failures; sequential
+  retries: Gemma 26B HTTP 429, Liquid finished length, ERNIE disconnected, Particle
+  returned validated structured output. A basic ERNIE request also returned HTTP 200.
+- Particle via API with temporary runtime selection answered clearance and two
+  calendar demo questions with citations; after configuration, clearance via actual
+  unmodified API returned HTTP 200 answered with three citations. These few samples
+  do not establish semantic correctness, availability, benchmark or pilot readiness.
+  Public fixed questions and public passages were sent externally; no paid fallback.
+- Verification: `uv run pytest -q` 97 passed; `uv run ruff check .`,
+  `uv run ruff format --check .` (121 files), `uv run mypy src tests scripts`
+  (62 files), `uv run python scripts/doctor.py`, and `git diff --check` exited 0;
+  latter reported existing line-ending warnings. No commit.
+- Next: independently review cited claims and dates, assess provider privacy and
+  reliability, run independent benchmark and review provisional OCR before pilot.
+
+
+## Free-model live selection — 2026-11-16
+
+- User asked to find and test a working free model. Live OpenRouter catalog was
+  checked for zero prompt/completion price and JSON support; request max prices
+  for prompt, completion and request remained zero. `inclusionai/ling-3.2-flash:free`
+  returned HTTP 200 but finish_reason length. `baidu/ernie-5.5-flash-preview:free`
+  returned HTTP 200 and valid grounded Persian output for the public clearance
+  question. Updated FREE_MODEL, .env.example and ignored local .env (key preserved).
+- Live route `/api/v1/query`, four fixed public questions: clearance answered with
+  three claims supported by the cited excerpts; two calendar questions returned
+  `insufficient_evidence` despite retrieved relevant excerpts; fourth returned 503.
+  Diagnostic retry showed upstream HTTP 200, finish_reason length. An experiment
+  with reasoning.enabled=false returned HTTP 400 for all three calendar questions;
+  this option was not added. No overall accuracy or pilot readiness can be claimed.
+- Tests after change: `uv run ruff format --check .` 121 files, `uv run ruff check .`,
+  `uv run mypy src tests scripts` 62 files, `uv run pytest -q` 97 passed,
+  `uv run python scripts/doctor.py`, `git diff --check` all exited 0; diff check
+  showed line ending warnings. Live calls sent fixed non-personal public questions and
+  public excerpts to OpenRouter and its provider, with no paid fallback.
+- Next: investigate calendar disambiguation and output limits; evaluate a fresh,
+  independent benchmark; verify model availability and provider privacy policy.
+  Existing four-question limitation remains in effect.
+
+## Live OpenRouter check — 2026-11-16
+
+- User supplied key locally; no secret was printed or copied into source control.
+  GET OpenRouter `/api/v1/key`: HTTP 200; key recognized, free-tier true. Public
+  models listing HTTP 200: selected `google/gemma-4-31b-it:free` present with
+  zero input/output prices and JSON mode.
+- Live application path `POST /api/v1/query` using fixed public clearance question
+  and public evidence returned HTTP 503 `model_quota`; upstream OpenRouter 429.
+  A diagnostic retry of the same model confirmed `upstream_provider_shared_pool`,
+  with no Retry-After header. A separate direct diagnostic with free Gemma 26B and
+  the same zero-price cap returned the same upstream 429. A free Nemotron diagnostic
+  ended with HTTP client `ReadError`. No model produced an answer; no groundedness,
+  citation quality, or end-to-end successful generation is claimed.
+- These live requests sent only the approved fixed public question and public source
+  excerpts. No paid fallback used and zero-price provider limits applied. Selected
+  model and existing configuration unchanged. User should retry once capacity returns;
+  consider a separately evaluated free alternative if outage persists.
+
+## Free OpenRouter configuration — 2026-11-16
+
+- User chose OpenRouter and asked for an `.env` where only the API key must be
+  supplied. Local ignored `.env`: `LLM_PROVIDER=openrouter`, `LLM_ENABLED=true`,
+  `LLM_MODEL=google/gemma-4-31b-it:free`, empty `LLM_API_KEY`. The former Gemini
+  value was cleared. Do not print secrets or commit `.env`.
+- Read-only public models API returned HTTP 200, listed this model and zero prompt
+  and completion prices. It supports JSON mode but not strict schema; the app checks
+  structure and citation IDs locally. Request limits max prompt, completion and
+  request price to zero and only permits the exact approved free model. No paid or
+  alternate model fallback is configured. Provider choice/pricing may change.
+- Four fixed non-personal public questions only; retrieved public excerpts will be
+  sent to OpenRouter and its upstream provider. Collection policies may vary. Live
+  authentication, generation, output quality and provider availability not tested.
+  A blank key produces `model_config`, verified in the browser; test server stopped.
+- Tests first failed due to missing adapter. Final verification: `uv run pytest -q`
+  97 passed; `uv run mypy src tests scripts` 62 source files; `uv run ruff check .`,
+  `uv run ruff format --check .` 121 files; `uv run python scripts/doctor.py`,
+  frontend `npm run build`, `npm test` 3 passed. Simulated OpenRouter end-to-end,
+  rejection of non-free routes, quota, timeout and fabricated citations verified.
+- ADR 0005 and query contract document design and limitations. Next: user replaces
+  `LLM_API_KEY` locally, then run a live request only with the fixed public questions
+  and assess output and actual free-model availability; no personal content.
+
+## Experimental model connection — 2026-11-16
+
+- Product Foundation: configured key was tested against Gemini model listing only,
+  without document transmission or generation. Response HTTP 401 UNAUTHENTICATED,
+  reason ACCESS_TOKEN_TYPE_UNSUPPORTED. The key was previously extracted from an
+  image and may contain OCR errors; no conclusion about account tier can be drawn.
+  Key is in ignored .env; it appeared in chat and should be rotated.
+- `/api/v1/query` now supports opt-in `mode=generate` for four fixed non-personal
+  public demo questions only. Public approved corpus is integrity-checked, and
+  citations are resolved from server-owned passage identities. Statuses and provider
+  errors fail closed; frontend displays model, authentication, quota and timeout
+  failures. Free-form questions continue to use local evidence-only search.
+- `LLM_ENABLED` and `LLM_FREE_TIER_VERIFIED` default false. The second is a manual
+  operator assertion, not a spending cap or automatic verification. Never enable or
+  run paid generation unless the user's no-paid-usage constraint is demonstrably met.
+  Live generation was not attempted; model output groundedness is unmeasured.
+- Integration tests use real retrieval plus mocked Gemini HTTP transport, including
+  unknown citation and 429 paths. Verification: `uv run ruff format --check .`
+  (118 files), `uv run ruff check .`, `uv run mypy src tests scripts` (60 files),
+  `uv run pytest -q` (85 passed), `uv run python scripts/doctor.py`, `git diff --check`,
+  frontend `npm run build` and `npm test` (3 passed) exited 0. Diff check had line
+  ending warnings. Browser confirmed disabled-mode message, then test server stopped.
+- Next: obtain a valid credential via local secure replacement, establish actual
+  free-tier eligibility and usage restrictions, then run live end-to-end test on a
+  fixed public question. Evaluate claim support and citation accuracy independently;
+  the current allowlist is a demonstration constraint, not general-purpose QA.
+
+## Evidence demo stabilization — 2026-11-16
+
+- Product Foundation: `/chat` remains provisional BM25 evidence search; no answer
+  generation, live Gemini, calibrated confidence, or active hybrid search is claimed.
+- Launcher now checks built frontend and the integrity-validated nonempty corpus,
+  sets the repository working directory, and opens the browser only after its server
+  starts. Frontend labels no longer call retrieved pieces verified sources; citation
+  details display ID, page, and available version. Removed simulated typing for this
+  route and fixed active-session selection when deleting an active conversation.
+- Rewrote `docs/presentation/stakeholder-demo-guide.md` with real capabilities,
+  launch steps, evidence and no-match scenarios, and provisional-data limits.
+- Verification: `uv run ruff format --check .` (117 files), `uv run ruff check .`,
+  `uv run mypy src tests scripts` (59 files), `uv run pytest -q` (78 passed),
+  `uv run python scripts/doctor.py`, frontend `npm test` (2 passed) and
+  `npm run build` all exited 0. Focused launcher tests: 3 passed.
+- HTTP smoke with localhost uvicorn on port 18765: `/chat` 200, evidence search
+  200 with 3 citations, no-match search 200 with no citations. Browser UI confirmed
+  the search, citation drawer with page/ID, and no-match explanation. The test server
+  was stopped afterward. Browser observed `/favicon.ico` 404; no favicon is shipped.
+- Remaining: verify Gemini key and free tier before live generation, enforce privacy
+  boundaries, evaluate answer quality independently and review provisional OCR.
+
+## Grounded generation preparation — 2026-11-16
+
+- Product Foundation: BM25 evidence-only endpoint remains the operational route.
+  Hybrid development Hit@5 was 25/30 and MRR@10 .6022, below the roadmap gate;
+  user previously selected BM25 for the presentation. Source quality is provisional.
+- Added a standalone Gemini adapter, provider protocol and validation of structured
+  claims against server-supplied passage identities. Unknown IDs, missing evidence,
+  extra model-supplied fields, malformed output, incomplete generation, HTTP failures
+  and timeouts are rejected. Evidence identity is not semantic claim support and
+  prompt-injection resistance is not guaranteed. See ADR 0004.
+- Adapter is not called by the API or UI. No document/question was sent externally
+  in this work; all provider tests use HTTP mocks. Free-tier billing is unverified.
+  Last model-list test returned HTML HTTP 403, not a verified Gemini authentication
+  response. A key was transcribed from an image and may contain OCR errors; it is
+  ignored in .env and was exposed in chat. Recommend rotation, never print or commit it.
+- Tests first failed at collection for each new module before implementation.
+  Final checks: `uv run ruff format --check .` (115 files), `uv run ruff check .`,
+  `uv run mypy src tests scripts` (57 files), `uv run pytest -q` (75 passed),
+  `uv run python scripts/doctor.py`, and `git diff --check`: exit 0. Diff check
+  showed pre-existing line-ending warnings. Browser was not tested in this slice.
+- Next: enforce an effective non-personal-input boundary and public source gate,
+  verify free-tier status and actual provider access, integrate route and UI with
+  truthful errors, measure answer faithfulness/citation accuracy and abstention,
+  independently validate benchmark and provisional OCR, then backup/restore and pilot.
+  The prepared adapter alone does not satisfy stages 4 or 5 or authorize a live call.
+
+## Real evidence route — 2026-11-15
+
+- User approved BM25-first implementation and provided a Gemini credential. It was
+  saved in ignored .env as LLM_API_KEY; do not print it or commit it.
+- User identified service as Google AI Studio. Read-only Gemini model-list endpoint
+  returned HTTP 401; no generation, billing check or document transmission occurred.
+  Free-tier status remains unverified. Gemini integration is NOT implemented.
+- Added POST /api/v1/query: integrity-checked BM25 source chunks with page, source,
+  version, chunk ID and provisional status; no answer is synthesized. Insufficient
+  lexical overlap means no_evidence, not proof no document exists.
+- React now calls real query route; errors remain visible. Browser verification was
+  unavailable because local browser use is disabled in Work settings.
+- Local HTTP smoke returned 200 evidence_only for a clearance query. Frontend build
+  passed; npm test 2 passed. uv run pytest -q: 59 passed; ruff format --check, ruff
+  check, mypy (53 files), doctor and git diff --check all exited 0.
+- Next: implement and test Gemini provider with schema, source validation and privacy
+  safeguards; verify a valid free-tier credential without paid usage; browser test,
+  evaluation and presentation guide. Current route is evidence-only, not a finished RAG.
+- User shared credential in chat: recommend revoke/rotate it and place replacement
+  directly in local .env rather than repeating it in chat.
+
+## Local hybrid retrieval comparison — 2026-11-15
+
+- Implemented local FastEmbed multilingual MiniLM ONNX embeddings (384 dimensions),
+  embedded in-memory Qdrant cosine retrieval and equal-weight RRF (k=60, 20 per
+  source). Both retrieval paths filter category and version prior to ranking.
+- Provider and ranking protocols decouple model and Qdrant adapter. Index lifetime
+  is ephemeral; production persistence is not implemented. No university data or
+  questions were transmitted; only public model weights were fetched and cached.
+- scripts/search_hybrid.py smoke test returned a traceable provisional result.
+  scripts/compare_retrieval.py ran on 739 passages and all 50 benchmark questions.
+  Model snapshot, file hashes, package versions and benchmark/artifact hashes are
+  recorded in knowledge_base/manifests/hybrid_comparison_v1.json.
+- Development BM25 Hit@5 29/30, MRR@10 .7539; hybrid Hit@5 25/30, MRR@10 .6022.
+  Held-out BM25 7/7, .75; hybrid 4/7, .3452. Tiny provisional data and incomplete
+  evidence labels limit conclusions. Each method returned results for all 13 negative
+  queries; that is not an abstention evaluation.
+- BM25 remains default; current hybrid fails 85% development Hit@5 target.
+  Model truncates to 128 tokens; OCR quality, chunk sizing and ranking warrant analysis.
+  Model cache snapshot is recorded but automatic downloads are not yet version-pinned;
+  in-memory mode is not production persistence.
+- Validation: uv run ruff format --check . (106 formatted), uv run ruff check .,
+  uv run mypy src tests scripts (50 files), uv run pytest -q (57 passed), uv run
+  python scripts/doctor.py, uv run python scripts/audit_dataset.py, git diff --check:
+  exit 0. First negative tests failed before implementation; final tests passed.
+  uv run python scripts/compare_retrieval.py and search_hybrid.py: exit 0.
+- ADR: docs/architecture/adr/0003-local-hybrid-retrieval.md. Report:
+  docs/evaluation/hybrid-comparison-v1.md. Existing uncommitted work preserved.
+- Next: improve candidate retrieval and text segmentation on development split, then
+  evaluate once on a fresh independently validated holdout; implement Gemini/real API
+  only after explicitly preserving evidence and failure semantics.
+
+## Provisional retrieval evaluation — 2026-11-15
+
+- Created 50 questions: 20 factual, 17 procedural, 13 out-of-scope; split 40/10.
+  All 37 answerable questions link to existing chunk IDs, source hashes, page numbers,
+  extraction methods and exact extracted excerpts. These are provisional, not
+  independently reviewed ground truth; some source text is corrupted or unreviewed.
+- Evaluator uses the same verified corpus and BM25 code as the local search CLI,
+  verifies evidence against loaded artifact metadata and rejects drift.
+- Development, 30 answerable: Hit@3 25/30, Hit@5 29/30, Hit@10 29/30,
+  MRR@10 0.7539. Ten of ten out-of-scope questions returned search results.
+- Held-out, 7 answerable: Hit@3 6/7, Hit@5 and @10 7/7, MRR@10 0.75.
+  Three of three out-of-scope questions returned search results. Held-out set is tiny,
+  from the same authors and corpus; these results do not establish product accuracy.
+  Result presence is not abstention behavior.
+- Human-readable questions: docs/evaluation/benchmark-v1-questions.md.
+  Report: docs/evaluation/retrieval-baseline-v1.md. Full benchmark and scorecard:
+  knowledge_base/manifests/evaluation_benchmark_v1.json and retrieval_evaluation_v1.json.
+- uv run python scripts/evaluate_retrieval.py: exit 0; 739 chunks. Tests for metrics
+  first failed at collection before implementation, then passed. Full verification:
+  uv run ruff format --check . (98 formatted), uv run ruff check ., uv run mypy src
+  tests scripts (44 files), uv run pytest -q (52 passed), uv run python scripts/doctor.py,
+  uv run python scripts/audit_dataset.py (43 matching hashes), git diff --check: exit 0.
+- Next: independent evidence verification and broader benchmark; implement hybrid
+  retrieval and evaluate versus this frozen baseline; avoid treating lexical scores as
+  confidence or a relevant-looking result as evidence of answerability.
+
+## Provisional corpus and lexical baseline — 2026-11-15
+
+- User explicitly deferred document review and provisionally accepted all five educational
+  versions to proceed with engine development. This is not a content-quality certification.
+  See knowledge_base/manifests/education_provisional_acceptance.json.
+- Added a local BM25 baseline with Persian normalization and category filtering in
+  src/university_rag/retrieval/lexical.py. scripts/search_provisional.py validates source,
+  approval, artifact hashes and chunk offsets before searching; output clearly reports
+  provisional_unverified. No external calls or generated policy answers are made.
+- Fixed platform newline conversion causing artifact digests to differ from written bytes.
+  The first local search correctly rejected the inconsistent hashes. Artifacts were then
+  rebuilt using exact UTF-8 bytes, and the same search succeeded with source/page references.
+- Verification: uv run pytest -q: 51 passed; uv run ruff check . and uv run mypy
+  src tests scripts: exit 0; search_provisional.py for a local clearance query: exit 0.
+- IMPORTANT: no benchmark, hybrid retrieval, Gemini generation or real API has been
+  implemented or proven. OCR and metadata remain provisional, including quarantined
+  pages now included under explicit user instruction. Do not claim product readiness.
+- Next: finish the independent benchmark and hybrid retrieval, then secure Gemini
+  integration, real query API, UI, and pilot checks; do not require repeated document
+  approval. A free-tier account/key will eventually be required for live testing.
+
+## Continued page review — 2026-11-15
+
+- User confirmed the review and explicitly directed the agent to proceed without repeated confirmations.
+- Added source-hash/page-checked manual correction support and --reviewed-clearance.
+  Raw pages remain separately preserved; the clearance artifact remains
+  manual_correction_pending_quality_review and is not approved for retrieval.
+- Created visual transcription drafts for DOC-EDU-003 page 1 and DOC-EDU-002 page 2
+  under knowledge_base/manifests. The latter contains an explicitly labelled description
+  of an embedded figure, not a verbatim quote. Both need independent verification before use.
+- Visually inspected DOC-EDU-002 page 3 and flagged numeric/payment details for correction.
+  Most pages still need review and no full-corpus quality gate has passed.
+- uv run pytest tests/unit/test_page_correction.py -q: initially failed at collection
+  before implementation; final 4 passed. Full uv run pytest -q: 48 passed.
+- uv run ruff format --check ., uv run ruff check ., uv run mypy src tests scripts
+  (37 files), uv run python scripts/doctor.py, git diff --check and uv run python
+  scripts/prepare_education.py --ocr --reviewed-calendar --reviewed-clearance: exit 0.
+- Next: correct and verify page 3 including numbers, verify the two draft pages,
+  continue all remaining document pages, then complete benchmark and retrieval stages.
+
+## Review and correction slice — 2026-11-15
+
+- Visually transcribed DOC-EDU-004 page 1 against the local PDF render, including
+  the printed date in source order. Stored the source-bound correction separately at
+  knowledge_base/manifests/clearance_page1_transcription.json; status remains
+  transcribed_pending_independent_check and it has not been applied to the index.
+- Visually inspected DOC-EDU-002 page 2: includes registration dates and an embedded
+  menu image; flagged correction_required for precise transcription.
+- Verification: uv run ruff format --check ., uv run ruff check ., uv run mypy src tests scripts, uv run pytest -q (44 passed), uv run python scripts/doctor.py and git diff --check all exited 0.
+- DOC-EDU-003 page 1 remains correction_required. All other unreviewed pages remain
+  unreviewed. Continue page-by-page, correcting each before moving on; do not
+  represent these two observations as completion of the four-document review.
+
+## Page comparison work — 2026-11-15
+
+- Added scripts/export_page_review.py. It verifies public approval, root containment and
+  SHA-256 before rendering 80 approved-source pages alongside raw extracted text at
+  local_storage/page-review/index.html; rendering does not approve pages.
+- Visually compared DOC-EDU-003 page 1 and DOC-EDU-004 page 1. Both need correction:
+  headings/lines and characters are displaced or split, and the clearance date appears
+  in reversed component order in extraction. The original master's source mentions
+  both non-present registration and physical document submission; preserve the source
+  wording and do not resolve the apparent ambiguity by invention.
+- Updated only these two page statuses to correction_required. Remaining pages are not
+  asserted reviewed. No curated document was approved for indexing.
+- Verification: uv run ruff format --check ., uv run ruff check ., uv run mypy src tests scripts, uv run pytest -q (44 passed), uv run python scripts/doctor.py and git diff --check all exited 0; export_page_review.py completed for 80 pages.
+- Next: manually correct these pages against their images and review the other 78 pages;
+  then validate all five documents before evaluation and retrieval.
+
+## Page review inventory — 2026-11-15
+
+- Added knowledge_base/manifests/education_page_review.json for the four remaining
+  documents, binding each review to source SHA-256, origin URL and retrieval time.
+- The seven previously visually inspected DOC-EDU-005 pages are classified as
+  decorative (4, 10), section titles (23, 45), blank (54, 55), and back cover (56).
+  The titles must be preserved in corrected extraction.
+- All other pages remain explicitly unreviewed. The inventory is not an extraction
+  correction and no document has been released to retrieval.
+- Verification: uv run ruff format --check ., uv run ruff check ., uv run mypy src tests scripts, uv run pytest -q (44 passed), uv run python scripts/doctor.py and git diff --check all exited 0 in this session.
+- Next: validate remaining pages, preserve sections/tables and apply source-bound
+  page corrections with tests; only then construct the benchmark and retrieval.
+
+## Calendar transcription slice — 2026-11-15 (latest)
+
+- User confirmed only the PDF exists and requested transcription plus visual comparison.
+- Transcribed all 55 table rows (383 dated cells) and the final footnote from all three
+  pages of DOC-EDU-001. Canonical source metadata and raw SHA-256 remain bound to
+  the correction. No institutional source was downloaded or changed.
+- Date/day/event association is explicit per cell; month/week labels and inline month
+  transitions retained. Calendar anomalies are not silently repaired (page 2 contains
+  the Revolution holiday text at both 11/21 and 11/22).
+- Added strict transcription schema, geometry/weekday/grid validation, source drift
+  rejection and 384 physically located, deterministic correction chunks.
+- --reviewed-calendar applies the reviewed correction while retaining raw_pages
+  and raw_issues. Calendar artifact status is transcription_reviewed. This is NOT
+  full-corpus quality approval; other four documents remain pending/quarantined.
+- Human-readable table: docs/research/academic-calendar-transcription.md.
+  Source-bound data: knowledge_base/manifests/calendar_transcription.json.
+  Local adjacent source-row images: local_storage/calendar-review/index.html
+  (regenerate with scripts/export_calendar_review.py; artifacts are ignored by Git).
+- Verification this slice:
+  - uv run pytest tests/unit/test_calendar_transcription.py -q initially failed at
+    collection before implementation; final 7 focused tests passed.
+  - uv run ruff format --check .: exit 0, 86 files already formatted.
+  - uv run ruff check .: exit 0.
+  - uv run mypy src tests scripts: exit 0, 34 files.
+  - uv run pytest -v: exit 0, 44 passed.
+  - uv run python scripts/doctor.py: exit 0.
+  - uv run python scripts/audit_dataset.py: exit 0, 43 intact distinct raw files.
+  - uv run python scripts/export_calendar_review.py: exit 0, 55 source-row images,
+    Markdown and JSON Schema exported; source crops inspected against transcription.
+  - uv run python scripts/prepare_education.py --ocr --reviewed-calendar: exit 0;
+    calendar 384 chunks, no remaining extraction issues on corrected pages.
+  - Repeat command comparison: exit 0, report/artifact hashes unchanged;
+    original OCR retained and current transcript digest verified.
+  - git diff --check: exit 0.
+- No model API calls, paid usage, new service or frontend behavior changes in this slice.
+- Next required work: finish full extraction QA for enrollment/clearance/ethics,
+  including documented decorative/blank page dispositions; then the 50-question
+  evidence benchmark, retrieval, generation and pilot gates. Those are not complete.
+- Earlier status entries below are historical when they conflict with this section.
+
+## Current verified execution — 2026-11-15
+
+- Branch: codex/product-foundation. Pre-existing uncommitted work was preserved; no commit or push was made.
+- Phase: Product Foundation, stage 0 implemented; stage 1 content approval recorded; stage 2 extraction quality gate not passed.
+- User explicitly approved all five DOC-EDU-001..005 manifest versions and chose to retain all five while fixing OCR. This does not waive extraction quality.
+- Demo: exact prepared examples and metadata search labelled; no fabricated confidence, SHA verification, hallucination metric or pipeline steps. Catalog cards do not claim page evidence.
+- Frontend: automatic offline-answer fallback removed; HTTP/network/malformed responses become visible errors. Browser checks verified prepared scenario, catalog filter and visible React failure after stopping the local server. No claim of full accessibility or console audit.
+- Extraction: approved-hash/public-access checks, path containment, PDF/DOCX/HTML adapters, original and normalized text, located deterministic chunks, corrupt/low-text/encoding screening. Snapshot bytes are parsed after hash verification.
+- Local fas/eng OCR downloaded from pinned Tesseract revision with provenance. Calendar OCR has date/column errors; ethics decorative pages produce junk OCR. Both remain quarantined. Other three need complete extraction review.
+- Canonical current artifacts: tasks/plan.md, tasks/todo.md, education_release_review.json, education_extraction_report.json and docs/development/extraction-quality-review.md.
+- Real query endpoint, Gemini generation, hybrid retrieval, 50-question benchmark, pilot and deployment are NOT implemented or certified.
+- No live Gemini call, paid consumption, university browsing or portal login occurred. No secrets were read or printed.
+- Next: resolve calendar transcription and document page dispositions, complete extraction QA, produce DocumentRecord and benchmark, then retrieval. Do not silently mark current extraction accepted.
+
+### Commands and verified outcomes
+- uv run pytest tests/unit/test_demo_transparency.py -q: initially 4 failed, then 4 passed after the correction.
+- .venv/Scripts/python.exe -m pytest tests/unit/test_ingestion.py -q: initially missing-module failure before implementation.
+- uv run pytest tests/unit/test_ingestion.py -q: 6 passed.
+- uv run ruff format --check .: exit 0, 82 files formatted.
+- uv run ruff check .: exit 0, all checks passed.
+- uv run mypy src tests scripts: exit 0, 31 source files.
+- uv run pytest -v: exit 0, 37 passed.
+- uv run python scripts/doctor.py: exit 0.
+- uv run python scripts/audit_dataset.py: exit 0; all 43 raw files, hashes and schemas valid, zero duplicate hashes.
+- npm run build (frontend): exit 0, Vite production build succeeded.
+- npm test (frontend): exit 0, 2 tests passed for failed HTTP/network and malformed successful response.
+- uv run python scripts/download_ocr_models.py: first raw host connection failed; final pinned official GitHub API download succeeded, exit 0.
+- uv run python scripts/prepare_education.py --ocr: exit 0 for execution; output has quarantined/pending review statuses, NOT a quality pass.
+- Repeat extraction comparison: exit 0, unchanged report and artifact hashes on second execution.
+- git diff --check: exit 0. Untracked additions were inspected separately; ignored raw/model files are local prerequisites.
+
+## Historical snapshot (not current acceptance evidence)
+
 > **Living Documentation**: This document must be updated by coding agents at the conclusion of each substantive engineering task. It serves as the primary continuity state for future sessions when chat context is fresh or lost.
 
 ---
@@ -30,9 +425,10 @@
    - Structured logging in `src/university_rag/core/logging.py`.
    - FastAPI application factory in `src/university_rag/main.py`.
    - Operational `GET /health` endpoint returning `HealthResponse` without external AI credentials.
+   - Root redirect from `/` to `/demo` for immediate presentation usability.
 
 3. **Domain Contracts & Schemas**:
-   - Pydantic models in `src/university_rag/domain/schemas.py`: `HealthResponse`, `SourceRecord`, `DocumentRecord`, `Citation`, `AccessLevel`, `AcquisitionStatus`.
+   - Pydantic models in `src/university_rag/domain/schemas.py`: `HealthResponse`, `SourceRecord`, `DocumentRecord`, `Citation`, `AccessLevel`, `AcquisitionStatus`, `PipelineStepTrace`, `QueryRequest`, `QueryResponse`.
    - Machine-readable JSON Schemas:
      - `docs/contracts/source-record.schema.json`
      - `docs/contracts/document-record.schema.json`
@@ -51,7 +447,17 @@
      - `scripts/generate_reports.py`: Generator for catalogs, inventory, and gap reports.
      - `scripts/audit_dataset.py`: Cryptographic hash, physical existence, and schema validator.
 
-5. **System Architecture Specification & Proposal**:
+5. **Stakeholder Interactive Demonstration Package**:
+   - **Executive Persian Web Dashboard (`/demo`)**: Responsive RTL single-page web application featuring live query execution, expandable citation cards, visual RAG pipeline telemetry, knowledge base explorer (filtering 43 sources), and clean architecture comparison matrix.
+   - **Deterministic Demonstration Engine (`src/university_rag/demo/engine.py`)**:
+     - Persian text normalizer standardizing Arabic characters, ZWNJ (`\u200c`), and whitespace.
+     - 6 pre-verified golden scenarios covering academic calendar, disciplinary bylaws, special cases commission, graduate talent admission, PhD language exam, and strict zero-hallucination graceful abstention.
+     - Dynamic hybrid search across all 43 university documents with latency traces.
+   - **REST API Routes (`src/university_rag/api/v1/demo.py`)**: Endpoints for `/demo`, `/api/v1/demo/scenarios`, `/api/v1/demo/stats`, `/api/v1/demo/documents`, and `/api/v1/demo/query`.
+   - **Automated Launcher (`scripts/run_demo.py`)**: One-command execution verifying prerequisites, starting Uvicorn, and automatically opening the default browser.
+   - **Executive Presentation Guide**: Detailed 10-minute presentation guide, objection handling, and pre-flight checklist documented in `docs/presentation/stakeholder-demo-guide.md`.
+
+6. **System Architecture Specification & Proposal**:
    - Comprehensive technical proposal in `docs/architecture/system-architecture-proposal.md`.
    - Detailed tool selection and evaluation for Qdrant, BM25, Cross-Encoder rerankers, Gemini / local LLMs, and Persian text processors.
    - Complete 9-stage end-to-end query lifecycle with Mermaid sequence and component architecture diagrams.
@@ -66,7 +472,7 @@ The following commands have been verified and succeed with exit code 0:
 # 1. Environment diagnostic
 uv run python scripts/doctor.py
 
-# 2. Automated test suite (14 passed)
+# 2. Automated test suite (26 passed across unit & integration suites)
 uv run pytest -v
 
 # 3. Linter (Ruff)
@@ -75,11 +481,14 @@ uv run ruff check .
 # 4. Formatter check (Ruff)
 uv run ruff format --check .
 
-# 5. Static type checking (Mypy strict mode across 19 source files)
+# 5. Static type checking (Mypy strict mode across 26 source files)
 uv run mypy src tests scripts
 
 # 6. Physical dataset audit & cryptographic integrity check
 uv run python scripts/audit_dataset.py
+
+# 7. Stakeholder demonstration launcher
+uv run python scripts/run_demo.py
 ```
 
 ---
@@ -101,3 +510,8 @@ The repository is now fully prepared for Milestone C:
 3. Construct validated `DocumentRecord` instances adhering to `docs/contracts/document-record.schema.json`.
 4. Implement Persian text sanitization (ZWNJ preservation, character normalization) without altering semantic content.
 5. Populate `knowledge_base/curated/` and generate `knowledge_base/manifests/document_manifest.json`.
+## Persian technical presentation report — 2026-11-18
+
+- Product Foundation: created `docs/presentation/technical-report-fa.html`, a standalone RTL stakeholder report covering the current implementation, architecture, data and query flow, evaluation limitations, deployment, and university CMS integration options and questions. Existing changes were preserved; no university website access or deployment occurred.
+- Verification: `uv run ruff format --check .` (121 files), `uv run ruff check .`, `uv run mypy src tests scripts` (62 files), `uv run pytest -q` (97 passed), and `uv run python scripts/doctor.py` all exited 0. A BeautifulSoup check found 15 report sections and no broken local or fragment links. `git diff --check` exited 0 with existing line-ending warnings.
+- Constraints: source quality review, independent evaluation, production security, university CMS details and pilot approval remain open. Next: obtain university integration answers and continue staged development per `tasks/plan.md`.

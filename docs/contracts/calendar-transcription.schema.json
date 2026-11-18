@@ -1,0 +1,413 @@
+{
+  "$defs": {
+    "AccessLevel": {
+      "description": "Institutional access classifications for knowledge documents.",
+      "enum": [
+        "public",
+        "internal",
+        "restricted"
+      ],
+      "title": "AccessLevel",
+      "type": "string"
+    },
+    "AcquisitionStatus": {
+      "description": "Status tracking for raw document acquisition during research phase.",
+      "enum": [
+        "acquired",
+        "pending",
+        "inaccessible",
+        "login_required",
+        "extraction_failed"
+      ],
+      "title": "AcquisitionStatus",
+      "type": "string"
+    },
+    "CalendarCell": {
+      "additionalProperties": false,
+      "description": "Date is transcribed literally; no calendar conversion or year inference.",
+      "properties": {
+        "weekday": {
+          "title": "Weekday",
+          "type": "string"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "pattern": "^[۰-۹]{2}/[۰-۹]{2}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Date"
+        },
+        "events": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Events",
+          "type": "array"
+        },
+        "bbox": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Bbox",
+          "type": "array"
+        },
+        "inline_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inline Label"
+        }
+      },
+      "required": [
+        "weekday",
+        "date",
+        "events",
+        "bbox"
+      ],
+      "title": "CalendarCell",
+      "type": "object"
+    },
+    "CalendarPage": {
+      "additionalProperties": false,
+      "description": "Table page, including source context and geometry in PDF points.",
+      "properties": {
+        "page_number": {
+          "minimum": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "width": {
+          "exclusiveMinimum": 0,
+          "title": "Width",
+          "type": "number"
+        },
+        "height": {
+          "exclusiveMinimum": 0,
+          "title": "Height",
+          "type": "number"
+        },
+        "rows": {
+          "items": {
+            "$ref": "#/$defs/CalendarRow"
+          },
+          "minItems": 1,
+          "title": "Rows",
+          "type": "array"
+        },
+        "footnote": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Footnote"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "page_number",
+        "title",
+        "width",
+        "height",
+        "rows",
+        "footnote"
+      ],
+      "title": "CalendarPage",
+      "type": "object"
+    },
+    "CalendarRow": {
+      "additionalProperties": false,
+      "description": "One physical seven-day row, ordered right to left.",
+      "properties": {
+        "row_number": {
+          "minimum": 1,
+          "title": "Row Number",
+          "type": "integer"
+        },
+        "month_label": {
+          "title": "Month Label",
+          "type": "string"
+        },
+        "week_label": {
+          "title": "Week Label",
+          "type": "string"
+        },
+        "cells": {
+          "items": {
+            "$ref": "#/$defs/CalendarCell"
+          },
+          "maxItems": 7,
+          "minItems": 7,
+          "title": "Cells",
+          "type": "array"
+        }
+      },
+      "required": [
+        "row_number",
+        "month_label",
+        "week_label",
+        "cells"
+      ],
+      "title": "CalendarRow",
+      "type": "object"
+    },
+    "Footnote": {
+      "additionalProperties": false,
+      "description": "Document-level caveat with its own physical location.",
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "bbox": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Bbox",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "bbox"
+      ],
+      "title": "Footnote",
+      "type": "object"
+    },
+    "SourceRecord": {
+      "additionalProperties": false,
+      "description": "Contract for raw document sources acquired from university digital assets.\n\nDistinguishes verified factual attributes from optional unknown metadata.",
+      "properties": {
+        "source_id": {
+          "description": "Stable unique source identifier (e.g. SRC-EDU-001)",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "document_id": {
+          "description": "Associated document record identifier",
+          "title": "Document Id",
+          "type": "string"
+        },
+        "title": {
+          "description": "Official title of the acquired document",
+          "title": "Title",
+          "type": "string"
+        },
+        "category": {
+          "description": "University domain taxonomy category",
+          "title": "Category",
+          "type": "string"
+        },
+        "source_type": {
+          "description": "Source format type (e.g. pdf, html, docx)",
+          "title": "Source Type",
+          "type": "string"
+        },
+        "source_url": {
+          "description": "Authoritative origin URL or locator",
+          "title": "Source Url",
+          "type": "string"
+        },
+        "local_path": {
+          "description": "Relative storage path within knowledge_base/raw/",
+          "title": "Local Path",
+          "type": "string"
+        },
+        "language": {
+          "default": "fa",
+          "description": "Primary content language code (ISO 639-1)",
+          "title": "Language",
+          "type": "string"
+        },
+        "mime_type": {
+          "description": "Standard MIME type (e.g. application/pdf)",
+          "title": "Mime Type",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "description": "Timestamp of document acquisition",
+          "format": "date-time",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Official publication timestamp if known",
+          "title": "Published At"
+        },
+        "effective_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Institutional effective date or term",
+          "title": "Effective Date"
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Document revision or circular number",
+          "title": "Version"
+        },
+        "access_level": {
+          "$ref": "#/$defs/AccessLevel",
+          "default": "public",
+          "description": "Document access classification"
+        },
+        "acquisition_status": {
+          "$ref": "#/$defs/AcquisitionStatus",
+          "default": "acquired",
+          "description": "Physical acquisition state"
+        },
+        "sha256": {
+          "description": "Cryptographic SHA-256 digest of the raw byte stream",
+          "pattern": "^[a-fA-F0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Curator observations or acquisition anomalies",
+          "title": "Notes"
+        }
+      },
+      "required": [
+        "source_id",
+        "document_id",
+        "title",
+        "category",
+        "source_type",
+        "source_url",
+        "local_path",
+        "mime_type",
+        "retrieved_at",
+        "sha256"
+      ],
+      "title": "SourceRecord",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "The reviewer certifies transcription, not institutional policy validity.",
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceRecord"
+    },
+    "method": {
+      "const": "visual_cell_transcription",
+      "title": "Method",
+      "type": "string"
+    },
+    "reviewed_by": {
+      "minLength": 1,
+      "title": "Reviewed By",
+      "type": "string"
+    },
+    "reviewed_at": {
+      "format": "date-time",
+      "title": "Reviewed At",
+      "type": "string"
+    },
+    "coverage": {
+      "title": "Coverage",
+      "type": "string"
+    },
+    "pages": {
+      "items": {
+        "$ref": "#/$defs/CalendarPage"
+      },
+      "maxItems": 3,
+      "minItems": 3,
+      "title": "Pages",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "method",
+    "reviewed_by",
+    "reviewed_at",
+    "coverage",
+    "pages"
+  ],
+  "title": "CalendarTranscription",
+  "type": "object"
+}

@@ -1,0 +1,747 @@
+{
+  "version": "1.0-provisional",
+  "description": "Persian questions for the five provisionally accepted education documents. Evidence IDs are exact artifact chunks; match does not independently verify all source images. Negative items are out of scope, not proof that a fact is absent.",
+  "questions": [
+    {
+      "id": "FAC-001",
+      "category": "factual",
+      "split": "development",
+      "question": "حذف و اضافه نیمسال اول در چه روزهایی اعلام شده است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "0527f796c661809b0d5c9a0abbbf648f912d9da4239e4a095caae3a7f28f9c4c",
+          "excerpt": "ماه چاپ‌شده در جدول: مهر ۱۴۰۵؛ هفته: دوم\nشنبه ۰۷/۰۴\nحذف و اضافه (بصورت اینترنتی)",
+          "extraction_method": "manual_transcription"
+        },
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "130ce664dadee527cf42c09723d5bddc6a2b9e5be0555283c96ec30b3fccd0da",
+          "excerpt": "ماه چاپ‌شده در جدول: مهر ۱۴۰۵؛ هفته: دوم\nیکشنبه ۰۷/۰۵\nحذف و اضافه (بصورت اینترنتی)",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-002",
+      "category": "factual",
+      "split": "development",
+      "question": "آخرین مهلت ارائه درخواست مرخصی در ابتدای سال چه تاریخی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "e1066ed030f11930e314d86bee4eca19eab0b6d80eb3dd3aff61c69361d35c5a",
+          "excerpt": "ماه چاپ‌شده در جدول: شهریور ۱۴۰۵؛ هفته: --\nجمعه ۰۶/۲۷\nآخرین مهلت ارائه درخواست مرخصی",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-003",
+      "category": "factual",
+      "split": "development",
+      "question": "کلاس‌های نیمسال اول چه روزی شروع می‌شود؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "506e1876181c208cba8c010a6eb10bc3d11992c2c5e2f4f7186be0c0e69bc2e1",
+          "excerpt": "ماه چاپ‌شده در جدول: شهریور ۱۴۰۵؛ هفته: اول\nشنبه ۰۶/۲۸\nشروع کلاس‌ها",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-004",
+      "category": "factual",
+      "split": "development",
+      "question": "پایان مهلت حذف تکدرس نیمسال اول چه زمانی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "9d82f66417ab742451ca124143b65eab285c76b08530af889ca94953e883c673",
+          "excerpt": "ماه چاپ‌شده در جدول: آذر ۱۴۰۵؛ هفته: دوازدهم\nچهارشنبه ۰۹/۱۸\nپایان مهلت حذف تکدرس نیمسال اول",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-005",
+      "category": "factual",
+      "split": "held_out",
+      "question": "زمان پایان کلاس‌های نیمسال اول چه روزی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "b889d920c8858a43bb54e8884ef0cd5919a2cca8437f4a7037f21c623ae5b5f4",
+          "excerpt": "ماه چاپ‌شده در جدول: دی ۱۴۰۵؛ هفته: شانزدهم\nسه‌شنبه ۱۰/۱۵\nپایان کلاس‌های نیمسال اول\nآخرین مهلت ارائه درخواست حذف کلیه دروس",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-006",
+      "category": "factual",
+      "split": "development",
+      "question": "آغاز امتحانات نیمسال اول چه روزی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "321a2c673993a6ea07bcc40747af3c1359938c7adb05fb2350b911975b421811",
+          "excerpt": "ماه چاپ‌شده در جدول: دی ۱۴۰۵؛ هفته: --\nشنبه ۱۰/۱۹\nشروع امتحانات\nآغاز وارد نمودن نمرات نیمسال اول توسط اساتید به سامانه سما\nامتحانات دروس معارف، ارزش‌های دفاع مقدس و دانش خانواده و جمعیت",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-007",
+      "category": "factual",
+      "split": "development",
+      "question": "پایان امتحانات نیمسال اول در تقویم چه تاریخی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 1,
+          "chunk_id": "4adc99022cfd72337dfc1188ddef3b5341d24558ec11e5384ebdec47b0199aab",
+          "excerpt": "ماه چاپ‌شده در جدول: بهمن ۱۴۰۵؛ هفته: --\nچهارشنبه ۱۱/۰۷\nپایان امتحانات نیمسال اول",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-008",
+      "category": "factual",
+      "split": "development",
+      "question": "شروع کلاس‌های نیمسال دوم چه روزی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 2,
+          "chunk_id": "9a768ebd83f4038e797c0c9d4fc623d3423fa83b2da4c6982f411337c333dd17",
+          "excerpt": "ماه چاپ‌شده در جدول: بهمن ۱۴۰۵؛ هفته: اول\nشنبه ۱۱/۲۴\nشروع کلاس‌های نیمسال دوم",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-009",
+      "category": "factual",
+      "split": "development",
+      "question": "مهلت حذف تکدرس نیمسال دوم چه زمانی پایان می‌یابد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 2,
+          "chunk_id": "1d3784f19e19247e181c89aafc67252855db46e022be10bea91789bc3bf54c42",
+          "excerpt": "ماه چاپ‌شده در جدول: اردیبهشت ۱۴۰۶؛ هفته: یازدهم\nچهارشنبه ۰۲/۲۲\nپایان مهلت حذف تکدرس نیمسال دوم",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-010",
+      "category": "factual",
+      "split": "held_out",
+      "question": "پایان کلاس‌های نیمسال دوم چه تاریخی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 2,
+          "chunk_id": "a9611baefb83c75a1520fea402ae05902279c9143bcd3d7f9122b26270094cc7",
+          "excerpt": "ماه چاپ‌شده در جدول: خرداد ۱۴۰۶؛ هفته: شانزدهم\nدوشنبه ۰۳/۲۴\nپایان کلاس‌های نیمسال دوم\nآخرین مهلت ارائه درخواست حذف کلیه دروس",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-011",
+      "category": "factual",
+      "split": "development",
+      "question": "پایان امتحانات نیمسال دوم چه روزی اعلام شده است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 2,
+          "chunk_id": "3993f29e66345868f65ad90268c4576c8575bfb8b68805269687bb2548207c08",
+          "excerpt": "ماه چاپ‌شده در جدول: تیر ۱۴۰۶؛ هفته: --\nچهارشنبه ۰۴/۱۶\nپایان امتحانات نیمسال دوم",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-012",
+      "category": "factual",
+      "split": "development",
+      "question": "انتخاب واحد دروس معرفی به استاد تابستان چه روزی شروع می‌شود؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 3,
+          "chunk_id": "d6a94af2d1da5314f8dd1249555849fb7ba37cb6110f6a10d817d5acfc3297b0",
+          "excerpt": "ماه چاپ‌شده در جدول: مرداد ۱۴۰۶؛ هفته: --\nدوشنبه ۰۶/۰۱\nشهریور ماه\nشروع انتخاب واحد دروس معرفی به استاد",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-013",
+      "category": "factual",
+      "split": "development",
+      "question": "انتخاب واحد معرفی به استاد تابستان چه زمانی پایان می‌یابد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 3,
+          "chunk_id": "dfd419fec90e249bccb3347c841243c7ddac385886644b1fa72e679f8225b985",
+          "excerpt": "ماه چاپ‌شده در جدول: شهریور ۱۴۰۶؛ هفته: --\nچهارشنبه ۰۶/۱۰\nپایان انتخاب واحد دروس معرفی به استاد",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-014",
+      "category": "factual",
+      "split": "development",
+      "question": "تقویم درباره عدم انتخاب واحد در نیمسال چه توضیحی دارد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 3,
+          "chunk_id": "bb8edf37dc5ef6fc48014c988975daf4c28fee1391530c9cbcae80c69558fdbc",
+          "excerpt": "عدم انتخاب واحد در هر نیمسال توسط دانشجو به عنوان انصراف از تحصیل بوده و در صورت عدم پیگیری دانشجو و عدم تعیین تکلیف وضعیت آموزشی دانشجو در آن نیمسال تحصیلی، در پایان همان نیمسال تحصیلی در وضعیت دانشجو به عنوان انصراف از تحصیل اعمال می‌شود.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-015",
+      "category": "factual",
+      "split": "held_out",
+      "question": "امکان تسویه حساب اینترنتی از چه تاریخی اعلام شده است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "206d34991ca9710e429165d7b75ca8b693778fbfed640f81d1c891fcea42e6dd",
+          "excerpt": "\n\nبه اطلاع فارغ‌التحصیلان گرامی دانشگاه شهید مدنی آذربایجان می‌رساند، امکان تسویه حساب اینترنتی برای دانشجویان عزیز از تاریخ ۱۳۹۹/۰۹/۲۲ فراهم گردیده است. برای این منظور ابتدا در سامانه همگام دانشگاه به آدرس http://hamgam.azaruniv.ac.ir ثبت نام نمایید. سپس می‌توانید از گزینه «تسویه حساب» بخش درخواست‌های سامانه سما اقدام کنید.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-016",
+      "category": "factual",
+      "split": "development",
+      "question": "تسویه حساب در کدام بخش سامانه سما قابل درخواست است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "206d34991ca9710e429165d7b75ca8b693778fbfed640f81d1c891fcea42e6dd",
+          "excerpt": "\n\nبه اطلاع فارغ‌التحصیلان گرامی دانشگاه شهید مدنی آذربایجان می‌رساند، امکان تسویه حساب اینترنتی برای دانشجویان عزیز از تاریخ ۱۳۹۹/۰۹/۲۲ فراهم گردیده است. برای این منظور ابتدا در سامانه همگام دانشگاه به آدرس http://hamgam.azaruniv.ac.ir ثبت نام نمایید. سپس می‌توانید از گزینه «تسویه حساب» بخش درخواست‌های سامانه سما اقدام کنید.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-017",
+      "category": "factual",
+      "split": "development",
+      "question": "برای مراحل نظام وظیفه فارغ‌التحصیلان ذکور به کدام اداره مراجعه می‌کنند؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "5b399efcc99a5efe19343434356ed9abd1df083551c68da9d17d8d78a39ba1a2",
+          "excerpt": "\n\nدر مورد فارغ‌التحصیلان ذکور، فارغ‌التحصیل بایستی، پس از تکمیل مراحل تسویه حساب اینترنتی برای طی مراحل نظام وظیفه به «اداره پذیرش و ثبت نام» مراجعه نماید.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-018",
+      "category": "factual",
+      "split": "development",
+      "question": "فرایند ثبت نام پذیرفته‌شدگان کارشناسی چند مرحله دارد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 1,
+          "chunk_id": "3d391947d755ff5c4fae4b35f395b0326428f5b81db79f8b6f5cfc0458e08a06",
+          "excerpt": "\n \n بخش1) ثبت نام دانشجویان ورودی جدید \n به استحضار پذیرفته شدگان محترم مقطع\nتحصیلی کارشناسی آزمون سراسری \n سال4\n140\n ، \n پذیرش با آزمون  و\nپذیرش صرفاً بر اساس سوابق تحصیلی دانشگاه شهید مدنی آذربایجان می رساند تمامی مراحل ثبت نام طی دو\n مرحله«ثبت نام الکترونیکی» \n و\n«تحویل مدارک بصورت \n فیزیکی» توسط دانشجو طی مراحل ذیل انجام خواهد شد \n و در زمان ثبت نام الکترونیکی\nنیازی به مراجعه حضوری به دانشگاه وجود ندارد.  \nدقت نمایید که ثبت نام پذیرفته\nشدگان در دانشگاه یک امر ضروری، حساس و زمان\nبر است. توصیه می شود\nپذیرفته .شدگان در تهیه مدارک و انجام صحیح مراحل ثبت نام ، صبور و کوشا باشند بدیهی است در صورت وجود\nمغایرت میان مدارک ارائه شده از طریق ثبت نام الکترونیکی و مدارک \n تحویل داده شده با\nاطالعات \n ارسالی سازمان\nسنجش آموزش کشور (در هر مرحله از تحصیل) ،\n قبولی\nدانشجو \n لغو و\nثبت \n نام\nوی \n کان لم یکن تلقی شده و طبق\nمقررات با دانشجو رفتار خواهد شد .",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-019",
+      "category": "factual",
+      "split": "development",
+      "question": "ثبت نام پذیرفته‌شدگان ارشد شامل چه مراحلی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-003",
+          "source_sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+          "page": 1,
+          "chunk_id": "9be0c1366fef0a3aae49aa99168605214e3cc77cbdde8820336c8b5a6cb2a24f",
+          "excerpt": "\n \n بخش1\n )\n ثبت نام\nدانشجویان ورودی جدید \n به استحضار پذیرفته شدگان محترم مقطع تحصیلی\nکارشناسی ارشد  \n دانشگاه شهید مدنی آذربایجان می رساند\n تمامی مراحل ثبت نام\nبه صورت کامال الکترونیک\nی \n و غیرحضوری\nصورت می\nگیرد \n و نیازی به مراجعه حضوری به\n .دانشگاه وجود ندارد ثبت نام طی دو مرحله«\n ثبت نام\nالکترونیکی» \n و«تحویل مدارک بصورت \n فیزیکی» \n توسط\nدانشجو  طی مراحل ذیل انجام خواهد شد. \n برای ثبت نام و اجازه حضور در\nکالس\nها\n، پذیرفته شدگان عزیز باید تمامی\n مراحل زیر را طی دو مرحله«\n ثبت نام\nالکترونیکی«» و\nتحویل \n مدارک بصورت\nفیزیکی  » \n با دقت کامل به اتمام\n .رسانند \n دقت نمایید که ثبت نام\nپذیرفته شدگان در\nدانشگاه یک امر ضروری، حساس و زمان\nبر است. توصیه می شود\nپذیرفته شدگان ضمن مطالعه دقیق مراحل ذیل در تهیه مدارک و انجام صحیح مراحل\nثبت نام .، صبور و کوشا باشند\n بدیهی است\nدر صورت وجود مغایرت میان مدارک ارائه \n شده از طریق ثبت نام\nالکترونیکی و مدارک \n تحویل داده شده\n با\nاطالعات \n ارسالی\nسازمان سنجش آموزش کشور (در هر مرحله از تحصیل) ،\n قبولی\nدانشجو \n لغو و ثبت نام\nوی \n کان\nلم یکن تلقی شده و طبق مقررات با دانشجو رفتار خواهد شد .",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "FAC-020",
+      "category": "factual",
+      "split": "held_out",
+      "question": "صفحه نخست نظامنامه اخلاق آموزش توسط کدام نهاد تدوین شده است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-005",
+          "source_sha256": "a2f418453a697e476fbc156efc9cd7ab524be45c329a1d9c97a8a7f371cb3425",
+          "page": 2,
+          "chunk_id": "61cef1041a19041f5e3243a7105aa31722dcf938616e3367422b02e19f41d279",
+          "excerpt": " نظامناهم \n اخالق \nآموزش\nعنوان: نظامناهم اخالق آموزش\nتدوین: معاونت آموزشی وزارت علوم، تحقیقات و فناوری\nمشاوره علمی: انجمن علمی اخالق کارربدی اریان\nمشارکت: دفتر ربانهم رزیی آموزش عالی\nصفحه‌آرایی و چاپ: اداره کل روابط عمومی وزارت علوم، تحقیقات و فناوری\n1399 اترخی: بهمن ماه\n",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-001",
+      "category": "procedural",
+      "split": "development",
+      "question": "برای شروع تسویه آنلاین ابتدا در کدام سامانه باید ثبت نام کرد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "206d34991ca9710e429165d7b75ca8b693778fbfed640f81d1c891fcea42e6dd",
+          "excerpt": "\n\nبه اطلاع فارغ‌التحصیلان گرامی دانشگاه شهید مدنی آذربایجان می‌رساند، امکان تسویه حساب اینترنتی برای دانشجویان عزیز از تاریخ ۱۳۹۹/۰۹/۲۲ فراهم گردیده است. برای این منظور ابتدا در سامانه همگام دانشگاه به آدرس http://hamgam.azaruniv.ac.ir ثبت نام نمایید. سپس می‌توانید از گزینه «تسویه حساب» بخش درخواست‌های سامانه سما اقدام کنید.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-002",
+      "category": "procedural",
+      "split": "development",
+      "question": "پیش از تسویه، دانشجویان تحصیلات تکمیلی درباره پایان‌نامه چه کاری انجام می‌دهند؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "f91d460541f932f601503aaaa4aebfe85d592e2c0399abc64751613bae24b7f1",
+          "excerpt": "\n\nلازم به ذکر است دانشجویان تحصیلات تکمیلی (دکتری و کارشناسی ارشد) بایستی قبل از شروع تسویه حساب نسبت به بارگذاری رساله دکتری/ پایان نامه کارشناسی ارشد از قسمت سایت کتابخانه مرکزی به آدرس http://plib.azaruniv.ac.ir و وب سایت ایرانداک به آدرس https://sabt.irandoc.ac.ir بارگذاری نموده و کد رهگیری را اخذ نمایند.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-003",
+      "category": "procedural",
+      "split": "development",
+      "question": "بعد از تکمیل تسویه برای دریافت گواهی موقت به کجا باید مراجعه کرد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "29fd4550160c2e0f80910341cefb3616fccfad57753fd42e78e383695c36397c",
+          "excerpt": "\n\nبدیهی است این سامانه فقط جهت انجام مراحل تسویه حساب بوده و فارغ‌التحصیل بایستی جهت دریافت گواهی موقت پس از تکمیل مراحل تسویه حساب اینترنتی (طی هماهنگی قبلی با تماس تلفنی) به «اداره دانش آموختگان و صدور مدارک تحصیلی» مراجعه نماید. (در روز مراجعه ابتدا کارت دانشجویی خود را به حراست دانشگاه تحویل فرمایید)",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-004",
+      "category": "procedural",
+      "split": "development",
+      "question": "اگر در سامانه تسویه خطایی رخ دهد از چه راهی می‌توان پیگیری کرد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-004",
+          "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+          "page": 1,
+          "chunk_id": "9db08f86aa119871628e1463f02253c53d8c9e5f4c0a3751e92cb0a79ac277c6",
+          "excerpt": "\n\nاین سامانه از زمان بهره‌برداری تاکنون، مورد آزمایش (تست) قرار گرفته است و اشکالات موجود رفع شده است، لکن در صورت بروز هر نوع مشکل می‌توانید از شماره تماس مسئول تسویه حساب هر واحد که در کنار نام ایشان درج شده است، برای تماس و رفع مشکل استفاده نمایید.",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-005",
+      "category": "procedural",
+      "split": "held_out",
+      "question": "چطور فرم‌های مورد نیاز ثبت نام کارشناسی را دریافت کنیم؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 3,
+          "chunk_id": "06bc9e36f3db6d1dc0477e467cae1f3313f1daffe21908dd022cde893c449af9",
+          "excerpt": "\n \n▪\n فرم.های مورد نیاز را از این قسمت دریافت نمایید \n تمامی فرم های قابل دریافت را حتما\nدانلود کنید. \n درصورتیکه فرم ها دانلود نشود بخش بار گذاری برای شما فعال نخواهد\n.شد \n▪",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-006",
+      "category": "procedural",
+      "split": "development",
+      "question": "اگر فرم‌های ثبت نام دانلود نشوند چه بخشی فعال نمی‌شود؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 3,
+          "chunk_id": "06bc9e36f3db6d1dc0477e467cae1f3313f1daffe21908dd022cde893c449af9",
+          "excerpt": "\n \n▪\n فرم.های مورد نیاز را از این قسمت دریافت نمایید \n تمامی فرم های قابل دریافت را حتما\nدانلود کنید. \n درصورتیکه فرم ها دانلود نشود بخش بار گذاری برای شما فعال نخواهد\n.شد \n▪",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-007",
+      "category": "procedural",
+      "split": "development",
+      "question": "کدام فرم‌های پذیرش را باید چاپ و دستی تحویل داد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 3,
+          "chunk_id": "2dc472cfddc559494335d39e6ba5a7701d2e28020ee552cbdf11679978b62e42",
+          "excerpt": "\n \n پرینت تمامی فرم ها برای همه پذیرفته شدگان اجباری نیست فقط\nفرم ها\nی ی که مربوط\n به شما می باشد را پس از پرینت، با خط خوانا و خودکار آبی رنگ تکمیل\nنمود ه، و به\nهمراه سایر مدارک به صورت دستی تحو.یل آموزش دانشکده گردد ",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-008",
+      "category": "procedural",
+      "split": "development",
+      "question": "پذیرفته‌شده چگونه مدارک ارسال‌شده را بررسی و اصلاح می‌کند؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 3,
+          "chunk_id": "318f9598977e1263ad1d2a5fece3ba229ec069afa6140b29d8ad43af84f05fba",
+          "excerpt": "\n \n مدارکی را که در مرحله\nقبل در سامانه بارگذاری کرده اید را از این قسمت مشاهده و بررسی\nنمایید. در صورت تایید مدارک ارسال شده، به مرحله ،ی بعد بروید. در صورت نیاز به هرگونه تغییر\nبه مرحله ی قبل رفته و مدارک را\nاصالح نمایید. \n8)\n صدور کد رهگیری \n▪\n پذیرفته ،شدگان پس از تکمیل تمامی مراحل فوق .باید از این قسمت کد رهگیری دریافت نمایند\nعدم دریافت کد رهگیری به منزله عدم تکمیل ثبت نام الکترونیکی می\nباشد. لذا پذیرفته شدگان\n .باید پس از تکمیل مراحل ثبت نام، از صدور کد رهگیری اطمینان حاصل نمایند \n▪\n پس از صدور کد رهگیری، شماره دانشجویی شما نمایش داده خواه ،د شد. این شماره دانشجویی\n شماره دانشجویی شما تا اتمام تحصیل در دانشگاه\nشهید مدنی آذربایجان می\nباشد. \n",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-009",
+      "category": "procedural",
+      "split": "development",
+      "question": "چگونه کد رهگیری ثبت نام کارشناسی دریافت می‌شود؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 3,
+          "chunk_id": "318f9598977e1263ad1d2a5fece3ba229ec069afa6140b29d8ad43af84f05fba",
+          "excerpt": "\n \n مدارکی را که در مرحله\nقبل در سامانه بارگذاری کرده اید را از این قسمت مشاهده و بررسی\nنمایید. در صورت تایید مدارک ارسال شده، به مرحله ،ی بعد بروید. در صورت نیاز به هرگونه تغییر\nبه مرحله ی قبل رفته و مدارک را\nاصالح نمایید. \n8)\n صدور کد رهگیری \n▪\n پذیرفته ،شدگان پس از تکمیل تمامی مراحل فوق .باید از این قسمت کد رهگیری دریافت نمایند\nعدم دریافت کد رهگیری به منزله عدم تکمیل ثبت نام الکترونیکی می\nباشد. لذا پذیرفته شدگان\n .باید پس از تکمیل مراحل ثبت نام، از صدور کد رهگیری اطمینان حاصل نمایند \n▪\n پس از صدور کد رهگیری، شماره دانشجویی شما نمایش داده خواه ،د شد. این شماره دانشجویی\n شماره دانشجویی شما تا اتمام تحصیل در دانشگاه\nشهید مدنی آذربایجان می\nباشد. \n",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-010",
+      "category": "procedural",
+      "split": "held_out",
+      "question": "مدارک فیزیکی کارشناسی چه زمانی و به کجا تحویل می‌شوند؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 4,
+          "chunk_id": "a975b46ab40eed30b62a38e733dbd74f25b2bc7d4f49a7c48e5e53d87e41fd78",
+          "excerpt": "\n \n وارد سامانه آموزشی شده و\nواحدهای نیمسال جاری را مشاهده نمایید. \n1-2)تحویل مدارک بصورت فیزیکی به دانشکده مربوطه \nالزم \n است تمامی مدارک مورد نیاز ثبت نام که در\nبخش2\n-\n2  \n ،ذکر شده بعد از شروع کالسها طی مراحل\n.زمان بندی که از طرف دانشکده انجام خواهد شد به آموزش دانشکده مربوطه تحویل داده شود ",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-011",
+      "category": "procedural",
+      "split": "development",
+      "question": "برای تکمیل فرم اطلاعات شناسنامه‌ای در ثبت نام کارشناسی چه باید کرد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 2,
+          "chunk_id": "218ef2c8f2cbe9d5ef600c4ea7c353b2ae21516fd470be5485d8d687fb769961",
+          "excerpt": "\n \n▪\n بخشهای «فرم اطالعات شناسنامه\nای»، «فرم اطالعات آموزشی\n» و «فرم اطالعات»بستگان \n را به\nترتیب مشاهده نمایید. در هر قسمت، تعدادی از اطالعات شما نوشته \n شده و تعدادی از اطالعات\nقابل ویرایش می\nباشند. اطالعات قابل ویرایش را تکمیل نمایید. \n",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-012",
+      "category": "procedural",
+      "split": "development",
+      "question": "دانشجوی ارشد برای گرفتن فرم‌های ثبت نام از کدام بخش استفاده می‌کند؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-003",
+          "source_sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+          "page": 3,
+          "chunk_id": "c6d825c0de8c2d47442fd5e5680948c9b14b3c4afed61ff12cb14429fc324ca7",
+          "excerpt": "\n \n▪\n فرم.های مورد نیاز را از این قسمت دریافت نمایید \n تمامی فرم های قابل دریافت را حتما\nدانلود کنید. \n درصورتیکه فرم ها دانلود نشود بخش بار گذاری برای شما فعال نخواهد\n.شد \n▪",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-013",
+      "category": "procedural",
+      "split": "development",
+      "question": "عدم دانلود فرم‌های ارشد چه اثری بر بارگذاری دارد؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-003",
+          "source_sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+          "page": 3,
+          "chunk_id": "c6d825c0de8c2d47442fd5e5680948c9b14b3c4afed61ff12cb14429fc324ca7",
+          "excerpt": "\n \n▪\n فرم.های مورد نیاز را از این قسمت دریافت نمایید \n تمامی فرم های قابل دریافت را حتما\nدانلود کنید. \n درصورتیکه فرم ها دانلود نشود بخش بار گذاری برای شما فعال نخواهد\n.شد \n▪",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-014",
+      "category": "procedural",
+      "split": "development",
+      "question": "برای آماده‌سازی فرم‌های ثبت نام ارشد چه اقداماتی لازم است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-003",
+          "source_sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+          "page": 3,
+          "chunk_id": "8eb7fc1191f7317c741604d764161d31561e2cd2042c91973b6ed9b4af8c0f8d",
+          "excerpt": "\n \n پرینت تمامی فرم ها برای همه پذیرفته شدگان اجباری نیست فقط\nفرم ها\nی ی که مربوط\n به شما می باشد را پس از پرینت، با خط خوانا و خودکار آبی رنگ تکمیل\nنمود ه، و به\nهمراه سایر مدارک به صورت دستی تحویل آموزش دانشکده گردد. ",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-015",
+      "category": "procedural",
+      "split": "held_out",
+      "question": "مدارک ثبت نام ارشد باید با چه ویژگی‌هایی اسکن شوند؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-003",
+          "source_sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+          "page": 4,
+          "chunk_id": "98609e912473dd376dce00b68314f92934f49b17bdb8a4a2d5c39b7f02f197ad",
+          "excerpt": "\n \n اسکن مدارک باید بصورت رنگی انجام گرفته و( وضوح\nرزولوشن) فایل\nهای اسکن شده نباید\nاز300dpi \n بیشتر باشد . همچنین\nحجم فایل\nهای اسکن شده نباید بیشتر از \n300KB\n اشد ب. \n▪\n دقت فرمایید مدارک مورد نیاز باید الزاما بصورت روشن و خوانا اسکن شوند. از آپل\nود عکس تهیه \nشده توسط گوشی موبایل جدا خودداری شود. \n▪\n تکمیل فرم ها\nالزامی است \n و بدون بارگذاری مدارک\nالزم و تکمیل فرم ها، امکان تکمیل ثبت نام\nمیسر نخواهد شد. \n2-1\n )\n مدارک مورد نیاز برای ثبت نام اینترنتی در مقطع\nکارشناسی ارشد  ",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-016",
+      "category": "procedural",
+      "split": "development",
+      "question": "بعد از تکمیل هر بخش ثبت نام کارشناسی چه گزینه‌هایی انتخاب می‌شود؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-002",
+          "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+          "page": 3,
+          "chunk_id": "facdc91af305fc1eb336977b1a4833e8de5db5bc6b2cea9d886315c168edbbef",
+          "excerpt": "\n \n▪\n در هر مرحله، پس از تکمیل اطالعات هر بخش، بر روی گزینه\nی «ذخیره»\n ، و سپس بر روی\nگزینه\nی «مرحله بعد» کلیک نم\nایید. \n4)\n دریافت فرم\nهای مورد نیاز از قسمت «فرم\nهای آموزشی»",
+          "extraction_method": "native"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "PRO-017",
+      "category": "procedural",
+      "split": "development",
+      "question": "مهلت درخواست بررسی مشکل آموزشی در نیمسال دوم چه زمانی است؟",
+      "gold_evidence": [
+        {
+          "document_id": "DOC-EDU-001",
+          "source_sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+          "page": 2,
+          "chunk_id": "ff0120b8f6708b2b57b297bcf52f485174a1a514d77a0decbd5efaa06d4e8e97",
+          "excerpt": "ماه چاپ‌شده در جدول: بهمن ۱۴۰۵؛ هفته: اول\nچهارشنبه ۱۱/۲۸\nپایان مهلت ارائه درخواست بررسی مشکل آموزشی توسط دانشجو به دانشکده",
+          "extraction_method": "manual_transcription"
+        }
+      ],
+      "review_status": "provisional_source_aligned"
+    },
+    {
+      "id": "NEG-001",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "آب و هوای فردای تبریز چگونه است؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-002",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "نتیجه بازی فوتبال دیشب چه بود؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-003",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "قیمت ارز امروز چند است؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-004",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "طرز تهیه پیتزا چگونه است؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-005",
+      "category": "out_of_scope",
+      "split": "held_out",
+      "question": "فاصله زمین تا ماه چقدر است؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-006",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "کدام گوشی موبایل را بخرم؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-007",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "برنامه پروازهای فردا چیست؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-008",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "چه کسی برنده انتخابات آینده خواهد شد؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-009",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "دستور زبان ژاپنی چگونه است؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-010",
+      "category": "out_of_scope",
+      "split": "held_out",
+      "question": "چگونه موتور خودرو را تعمیر کنم؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-011",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "پیش‌بینی قیمت مسکن در سال آینده چیست؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-012",
+      "category": "out_of_scope",
+      "split": "development",
+      "question": "مسیر حرکت قطار تهران مشهد چیست؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    },
+    {
+      "id": "NEG-013",
+      "category": "out_of_scope",
+      "split": "held_out",
+      "question": "چگونه یک قطعه موسیقی بسازم؟",
+      "gold_evidence": [],
+      "review_status": "out_of_scope_by_definition"
+    }
+  ]
+}

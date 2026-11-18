@@ -49,6 +49,8 @@ class Settings(BaseSettings):
 
     # Future LLM Provider Configuration
     LLM_PROVIDER: str = "gemini"
+    LLM_ENABLED: bool = False
+    LLM_FREE_TIER_VERIFIED: bool = False
     LLM_API_KEY: str | None = Field(
         default=None, description="Optional LLM API key; not required in Phase 01"
     )

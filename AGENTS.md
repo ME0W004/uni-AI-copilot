@@ -9,11 +9,11 @@ This document is the authoritative operational manual and contract for AI coding
 - **System Name**: University Knowledge Assistant (`university-rag`).
 - **Core Purpose**: Production-grade RAG backend serving natural language queries about university regulations, curriculum procedures, and institutional documents.
 - **Primary Language**: Persian (Farsi) with support for mixed Persian/English terminology.
-- **Active Phase**: **Phase 01 — Engineering Foundation & Agent Configuration**.
+- **Active Phase**: **Product Foundation — approved staged development (2026-11-15)**.
 - **Mandatory Boundaries**:
-  - Do **NOT** scrape or browse live university websites during this phase.
+  - Do **NOT** scrape or browse live university websites during this release.
   - Do **NOT** ingest or chunk unapproved document sets.
-  - Do **NOT** build RAG engines, vector search, or chatbots during setup.
+  - The user authorized staged RAG implementation on 2026-11-15; follow tasks/plan.md and approved-source gates.
   - Do **NOT** fabricate synthetic or fictitious institutional policies.
 
 ---

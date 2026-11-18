@@ -1,0 +1,73 @@
+{
+  "release": "education-v1",
+  "reviewer": "user",
+  "status": "content_approved",
+  "policy": "Only explicitly approved source SHA-256 versions may be processed for real answers.",
+  "sources": [
+    {
+      "document_id": "DOC-EDU-001",
+      "source_id": "SRC-EDU-001",
+      "title": "تقویم آموزشی رسمی دانشگاه سال تحصیلی ۱۴۰۵-۱۴۰۶",
+      "sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+      "local_path": "education/academic_calendar_1405_1406.pdf",
+      "version": "مصوب شورای آموزشی",
+      "effective_date": "1405-1406",
+      "status": "approved",
+      "reviewed_by": "user",
+      "reviewed_at": "2026-11-15T05:45:18.647771+00:00",
+      "notes": "Approved explicitly in chat on 2026-11-15. Extraction quality still pending."
+    },
+    {
+      "document_id": "DOC-EDU-002",
+      "source_id": "SRC-EDU-002",
+      "title": "راهنمای چگونگی و مراحل ثبت‌نام نهایی دانشجویان کارشناسی",
+      "sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+      "local_path": "education/bachelor_enrollment_guide.pdf",
+      "version": "1404",
+      "effective_date": "1404-1405",
+      "status": "approved",
+      "reviewed_by": "user",
+      "reviewed_at": "2026-11-15T05:45:18.647804+00:00",
+      "notes": "Approved explicitly in chat on 2026-11-15. Extraction quality still pending."
+    },
+    {
+      "document_id": "DOC-EDU-003",
+      "source_id": "SRC-EDU-003",
+      "title": "دستورالعمل ثبت‌نام پذیرفته‌شدگان کارشناسی ارشد",
+      "sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+      "local_path": "education/masters_enrollment_guide.pdf",
+      "version": "1404",
+      "effective_date": "1404-1405",
+      "status": "approved",
+      "reviewed_by": "user",
+      "reviewed_at": "2026-11-15T05:45:18.647814+00:00",
+      "notes": "Approved explicitly in chat on 2026-11-15. Extraction quality still pending."
+    },
+    {
+      "document_id": "DOC-EDU-004",
+      "source_id": "SRC-EDU-004",
+      "title": "راهنمای تسویه حساب الکترونیکی دانشجویان",
+      "sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+      "local_path": "education/electronic_clearance_guide.pdf",
+      "version": "1.0",
+      "effective_date": "1400",
+      "status": "approved",
+      "reviewed_by": "user",
+      "reviewed_at": "2026-11-15T05:45:18.647822+00:00",
+      "notes": "Approved explicitly in chat on 2026-11-15. Extraction quality still pending."
+    },
+    {
+      "document_id": "DOC-EDU-005",
+      "source_id": "SRC-EDU-005",
+      "title": "نظامنامه اخلاق آموزش دانشگاه شهید مدنی آذربایجان",
+      "sha256": "a2f418453a697e476fbc156efc9cd7ab524be45c329a1d9c97a8a7f371cb3425",
+      "local_path": "education/educational_ethics_charter.pdf",
+      "version": "1400",
+      "effective_date": "1400",
+      "status": "approved",
+      "reviewed_by": "user",
+      "reviewed_at": "2026-11-15T05:45:18.647830+00:00",
+      "notes": "Approved explicitly in chat on 2026-11-15. Extraction quality still pending."
+    }
+  ]
+}

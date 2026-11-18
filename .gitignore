@@ -86,3 +86,7 @@ knowledge_base/manifests/*
 !knowledge_base/manifests/*.md
 !knowledge_base/manifests/catalogs/
 !knowledge_base/manifests/catalogs/*.md
+
+# Frontend dependencies
+node_modules/
+*.tsbuildinfo

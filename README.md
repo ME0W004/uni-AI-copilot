@@ -1,7 +1,7 @@
 # University Knowledge Assistant (`university-rag`)
 ### سامانه دستیار هوشمند دانش و آیین‌نامه‌های دانشگاهی
 
-> Production-grade Retrieval-Augmented Generation (RAG) backend serving Persian natural language queries about university regulations, curriculum procedures, and institutional documents with verifiable citations and strict hallucination prevention.
+> Current status (2026-11-15): backend foundation and an explicitly labelled demo are operational. Five educational source versions were approved by the user. Local extraction/OCR is under quality review; no real RAG engine, benchmark scores or pilot readiness are certified. Architecture and capability descriptions below include planned work. Follow tasks/plan.md and tasks/todo.md for execution status.
 
 ---
 

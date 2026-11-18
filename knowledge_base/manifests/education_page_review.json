@@ -1,0 +1,610 @@
+[
+  {
+    "document_id": "DOC-EDU-002",
+    "source_sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+    "source_url": "https://amozeshi.azaruniv.ac.ir/uploads/user/10/واحدی/اطلاعیه نهایی ثبت نام کارشنا.pdf",
+    "access_level": "public",
+    "retrieved_at": "2026-10-30T11:15:00Z",
+    "reviewed_at": "2026-11-15T06:32:06.247724+00:00",
+    "reviewer": "codex",
+    "status": "partial_review",
+    "pages": [
+      {
+        "page": 1,
+        "extraction_method": "native",
+        "characters": 1522,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 2,
+        "extraction_method": "native",
+        "characters": 1022,
+        "review_status": "transcribed_pending_independent_check",
+        "visual_observation": "بازنویسی دیداری انجام شد؛ تطبیق مستقل و اتصال به پردازش باقی است."
+      },
+      {
+        "page": 3,
+        "extraction_method": "native",
+        "characters": 2142,
+        "review_status": "correction_required",
+        "visual_observation": "در صفحه مبلغ، اطلاعات پرداخت، شرایط و فرم‌ها دیده می‌شود؛ ارقام و متن باید مستقیماً با PDF تطبیق شوند."
+      },
+      {
+        "page": 4,
+        "extraction_method": "native",
+        "characters": 1542,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 5,
+        "extraction_method": "native",
+        "characters": 1480,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 6,
+        "extraction_method": "native",
+        "characters": 1880,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 7,
+        "extraction_method": "native",
+        "characters": 1434,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 8,
+        "extraction_method": "native",
+        "characters": 1723,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 9,
+        "extraction_method": "native",
+        "characters": 1381,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 10,
+        "extraction_method": "native",
+        "characters": 1033,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 11,
+        "extraction_method": "native",
+        "characters": 598,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      }
+    ]
+  },
+  {
+    "document_id": "DOC-EDU-003",
+    "source_sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+    "source_url": "https://amozeshi.azaruniv.ac.ir/uploads/user/10/واحدی/اطلاعیه ثبت نام کارشناسی ارش.pdf",
+    "access_level": "public",
+    "retrieved_at": "2026-10-30T11:15:00Z",
+    "reviewed_at": "2026-11-15T06:32:06.260659+00:00",
+    "reviewer": "codex",
+    "status": "partial_review",
+    "pages": [
+      {
+        "page": 1,
+        "extraction_method": "native",
+        "characters": 1407,
+        "review_status": "transcribed_pending_independent_check",
+        "visual_observation": "بازنویسی دیداری انجام شد؛ تطبیق مستقل و اتصال به پردازش باقی است."
+      },
+      {
+        "page": 2,
+        "extraction_method": "native",
+        "characters": 1144,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 3,
+        "extraction_method": "native",
+        "characters": 2269,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 4,
+        "extraction_method": "native",
+        "characters": 1758,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 5,
+        "extraction_method": "native",
+        "characters": 2212,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 6,
+        "extraction_method": "native",
+        "characters": 1981,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 7,
+        "extraction_method": "native",
+        "characters": 1041,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 8,
+        "extraction_method": "native",
+        "characters": 872,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 9,
+        "extraction_method": "native",
+        "characters": 1176,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 10,
+        "extraction_method": "native",
+        "characters": 1236,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 11,
+        "extraction_method": "native",
+        "characters": 1210,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 12,
+        "extraction_method": "native",
+        "characters": 882,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      }
+    ]
+  },
+  {
+    "document_id": "DOC-EDU-004",
+    "source_sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+    "source_url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/tasfi-e-hesab.pdf",
+    "access_level": "public",
+    "retrieved_at": "2026-10-30T11:15:00Z",
+    "reviewed_at": "2026-11-15T06:32:06.274805+00:00",
+    "reviewer": "codex",
+    "status": "partial_review",
+    "pages": [
+      {
+        "page": 1,
+        "extraction_method": "native",
+        "characters": 1697,
+        "review_status": "user_confirmed_transcription_pending_quality",
+        "visual_observation": "متن صفحه به‌صورت دستی بازنویسی شد؛ تاریخ و ترتیب متن اصلاح شدند. بررسی مستقل قبل از پذیرش لازم است."
+      }
+    ]
+  },
+  {
+    "document_id": "DOC-EDU-005",
+    "source_sha256": "a2f418453a697e476fbc156efc9cd7ab524be45c329a1d9c97a8a7f371cb3425",
+    "source_url": "https://www.azaruniv.ac.ir/uploads//User/2/1400/معاونت آموزشی و تحصیلات تکمیلی/ PDF/اخلاق آموزش.pdf",
+    "access_level": "public",
+    "retrieved_at": "2026-10-30T11:15:00Z",
+    "reviewed_at": "2026-11-15T06:32:06.293860+00:00",
+    "reviewer": "codex",
+    "status": "partial_review",
+    "pages": [
+      {
+        "page": 1,
+        "extraction_method": "native",
+        "characters": 84,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 2,
+        "extraction_method": "native",
+        "characters": 270,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 3,
+        "extraction_method": "native",
+        "characters": 1946,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 4,
+        "extraction_method": "ocr",
+        "characters": 462,
+        "review_status": "decorative",
+        "visual_observation": "صفحهٔ تزئینی بدون متن مقرراتی"
+      },
+      {
+        "page": 5,
+        "extraction_method": "native",
+        "characters": 954,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 6,
+        "extraction_method": "native",
+        "characters": 1097,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 7,
+        "extraction_method": "native",
+        "characters": 205,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 8,
+        "extraction_method": "native",
+        "characters": 798,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 9,
+        "extraction_method": "native",
+        "characters": 457,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 10,
+        "extraction_method": "ocr",
+        "characters": 423,
+        "review_status": "decorative",
+        "visual_observation": "صفحهٔ تزئینی بدون متن مقرراتی"
+      },
+      {
+        "page": 11,
+        "extraction_method": "native",
+        "characters": 54,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 12,
+        "extraction_method": "native",
+        "characters": 970,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 13,
+        "extraction_method": "native",
+        "characters": 725,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 14,
+        "extraction_method": "native",
+        "characters": 919,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 15,
+        "extraction_method": "native",
+        "characters": 315,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 16,
+        "extraction_method": "native",
+        "characters": 1010,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 17,
+        "extraction_method": "native",
+        "characters": 589,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 18,
+        "extraction_method": "native",
+        "characters": 986,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 19,
+        "extraction_method": "native",
+        "characters": 640,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 20,
+        "extraction_method": "native",
+        "characters": 1023,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 21,
+        "extraction_method": "native",
+        "characters": 625,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 22,
+        "extraction_method": "native",
+        "characters": 840,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 23,
+        "extraction_method": "ocr",
+        "characters": 391,
+        "review_status": "section_title",
+        "visual_observation": "عهدنامه‌های اخلاقی"
+      },
+      {
+        "page": 24,
+        "extraction_method": "native",
+        "characters": 996,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 25,
+        "extraction_method": "native",
+        "characters": 705,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 26,
+        "extraction_method": "native",
+        "characters": 1048,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 27,
+        "extraction_method": "native",
+        "characters": 957,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 28,
+        "extraction_method": "native",
+        "characters": 129,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 29,
+        "extraction_method": "native",
+        "characters": 1069,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 30,
+        "extraction_method": "native",
+        "characters": 532,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 31,
+        "extraction_method": "native",
+        "characters": 1018,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 32,
+        "extraction_method": "native",
+        "characters": 778,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 33,
+        "extraction_method": "native",
+        "characters": 988,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 34,
+        "extraction_method": "native",
+        "characters": 126,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 35,
+        "extraction_method": "native",
+        "characters": 54,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 36,
+        "extraction_method": "native",
+        "characters": 1011,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 37,
+        "extraction_method": "native",
+        "characters": 821,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 38,
+        "extraction_method": "native",
+        "characters": 97,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 39,
+        "extraction_method": "native",
+        "characters": 1028,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 40,
+        "extraction_method": "native",
+        "characters": 893,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 41,
+        "extraction_method": "native",
+        "characters": 161,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 42,
+        "extraction_method": "native",
+        "characters": 969,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 43,
+        "extraction_method": "native",
+        "characters": 942,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 44,
+        "extraction_method": "native",
+        "characters": 177,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 45,
+        "extraction_method": "ocr",
+        "characters": 378,
+        "review_status": "section_title",
+        "visual_observation": "پیوست: تعریف مفاهیم"
+      },
+      {
+        "page": 46,
+        "extraction_method": "native",
+        "characters": 1203,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 47,
+        "extraction_method": "native",
+        "characters": 1106,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 48,
+        "extraction_method": "native",
+        "characters": 1108,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 49,
+        "extraction_method": "native",
+        "characters": 1128,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 50,
+        "extraction_method": "native",
+        "characters": 1099,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 51,
+        "extraction_method": "native",
+        "characters": 975,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 52,
+        "extraction_method": "native",
+        "characters": 1140,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 53,
+        "extraction_method": "native",
+        "characters": 897,
+        "review_status": "unreviewed",
+        "visual_observation": null
+      },
+      {
+        "page": 54,
+        "extraction_method": "ocr",
+        "characters": 0,
+        "review_status": "blank",
+        "visual_observation": "صفحهٔ خالی"
+      },
+      {
+        "page": 55,
+        "extraction_method": "ocr",
+        "characters": 0,
+        "review_status": "blank",
+        "visual_observation": "صفحهٔ خالی"
+      },
+      {
+        "page": 56,
+        "extraction_method": "ocr",
+        "characters": 19,
+        "review_status": "back_cover",
+        "visual_observation": "جلد پایانی وزارت علوم، تحقیقات و فناوری"
+      }
+    ]
+  }
+]

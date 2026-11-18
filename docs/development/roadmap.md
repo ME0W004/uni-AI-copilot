@@ -1,3 +1,5 @@
+> Current execution plan: tasks/plan.md. Stage 0 corrections in progress; source content approval pending. A and initial B acquisition exist; D–G acceptance gates have not passed.
+
 # University Knowledge Assistant — Development Roadmap
 
 This roadmap outlines the sequenced development milestones from initial architecture foundation to full institutional platform deployment.
@@ -36,7 +38,7 @@ flowchart LR
 ---
 
 ### Milestone B — Agent-Assisted Source Research
-- **Status**: **Pending (Next Milestone)**
+- **Status**: **Initial acquisition complete; content currency and coverage not certified**
 - **Prerequisite**: User provides authorized university target URL (e.g. `https://example.ac.ir`).
 - **Objectives**: Execute development-time research protocol using `.agents/skills/source-research/SKILL.md` inside Antigravity. Inspect public pages section-by-section, download raw documents to `knowledge_base/raw/`, compute SHA-256 hashes, generate `SourceRecord` entries in `source_manifest.json`, and track progress.
 - **Dependencies**: Milestone A complete.
@@ -49,7 +51,7 @@ flowchart LR
 ---
 
 ### Milestone C — Missing Sources & Human Completion
-- **Status**: **Planned**
+- **Status**: **Active — selected educational source review**
 - **Objectives**: Review anomalies logged in `missing_sources_report.json`. The human developer supplies missing circulars or downloads login-protected documents manually. Manifests are reconciled and audited via `dataset-audit`.
 - **Dependencies**: Milestone B complete.
 - **Acceptance Criteria**:

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سامانه دستیار هوشمند دانش دانشگاهی — دمو</title>
+<style>
+body{font-family:Tahoma,sans-serif;background:#f5f4f0;color:#17232b;max-width:960px;margin:32px auto;padding:20px;line-height:1.9}
+section{background:white;padding:24px;margin:20px 0;border:1px solid #d5dadb;border-radius:12px}
+button,input{font:inherit;padding:10px;margin:4px;border:1px solid #7b8c93;border-radius:6px}
+button{cursor:pointer;background:#ecf2f1} input{max-width:95%} pre{white-space:pre-wrap;font:inherit}
+.warning{background:#fff2cf} #error{color:#9b2525} a{color:#165560}
+</style></head>
+<body>
+<h1>سامانه دستیار هوشمند دانش دانشگاهی</h1>
+<section class="warning"><strong>نمونهٔ نمایشی؛ پاسخ مقرراتی تأییدشده نیست.</strong>
+<p>سناریوها آماده‌اند. جست‌وجوی آزاد فقط عنوان و یادداشت منابع را بررسی می‌کند.
+بازیابی متن، تولید با مدل و ارزیابی صحت در این دمو اجرا نمی‌شوند. درصد اطمینان و نرخ توهم اندازه‌گیری نشده‌اند.</p>
+<a href="/chat">رابط گفتگو</a></section>
+<section><h2>پرسش‌های نمونه</h2><div id="scenarios"></div>
+<form id="query-form"><label for="query">پرسش</label><input id="query" required minlength="2" maxlength="1000" size="60">
+<button id="send">ارسال</button></form>
+<p id="error" role="alert"></p><p id="mode" role="status"></p>
+<pre id="answer"></pre><div id="citations"></div><p id="timing"></p></section>
+<section><h2>فهرست منابع گردآوری‌شده</h2>
+<p>ثبت منبع یا تطابق هش به معنی تأیید اعتبار محتوایی نیست.</p>
+<label for="search">جست‌وجوی عنوان</label><input id="search"><button id="filter">جست‌وجو</button>
+<p id="count"></p><ul id="documents"></ul></section>
+<script>
+const el = id => document.getElementById(id);
+async function get(url, options) {
+ const response = await fetch(url, options);
+ if (!response.ok) throw new Error('دریافت اطلاعات ناموفق بود؛ دوباره تلاش کنید.');
+ return response.json();
+}
+function link(item) {
+ const a = document.createElement('a');
+ a.textContent = item.document_title || item.title;
+ try { const u = new URL(item.source_url); if (u.protocol === 'https:' || u.protocol === 'http:') {
+ a.href = u.href; a.target = '_blank'; a.rel = 'noopener noreferrer'; } } catch {}
+ return a;
+}
+el('query-form').onsubmit = async event => {
+ event.preventDefault(); el('error').textContent = ''; el('answer').textContent = '';
+ el('citations').replaceChildren(); el('timing').textContent = ''; el('mode').textContent = '';
+ el('send').disabled = true;
+ try {
+  const data = await get('/api/v1/demo/query', {method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({query:el('query').value}),signal:AbortSignal.timeout(30000)});
+  el('mode').textContent = data.response_mode === 'prepared_demo' ? 'سناریوی آمادهٔ نمایشی' : 'جست‌وجوی فراداده';
+  el('answer').textContent = data.answer;
+  for (const c of data.citations) {
+   const p = document.createElement('p'); p.append(link(c));
+   p.append(document.createTextNode(' — ' + c.relevant_excerpt)); el('citations').append(p);
+  }
+  el('timing').textContent = 'زمان اندازه‌گیری‌شدهٔ همین عملیات: ' +
+   data.pipeline_trace.reduce((n,s) => n+s.duration_ms,0).toFixed(2) + ' میلی‌ثانیه';
+ } catch { el('error').textContent = 'خطای دریافت پاسخ؛ اتصال سرور را بررسی و دوباره تلاش کنید.'; }
+ finally { el('send').disabled = false; }
+};
+async function documents() {
+ try {
+  const data = await get('/api/v1/demo/documents?search=' + encodeURIComponent(el('search').value));
+  el('documents').replaceChildren(); el('count').textContent = data.length + ' منبع';
+  for (const d of data) { const li = document.createElement('li'); li.append(link(d)); el('documents').append(li); }
+ } catch { el('error').textContent = 'فهرست منابع دریافت نشد.'; }
+}
+el('filter').onclick = documents;
+get('/api/v1/demo/scenarios').then(data => {
+ for (const s of data) { const b = document.createElement('button'); b.textContent = s.tag;
+ b.onclick = () => { el('query').value = s.query; el('query-form').requestSubmit(); };
+ el('scenarios').append(b); }
+}).catch(() => {el('error').textContent = 'سناریوها دریافت نشدند.';});
+documents();
+</script></body></html>

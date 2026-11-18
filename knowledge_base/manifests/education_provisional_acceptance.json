@@ -1,0 +1,34 @@
+{
+  "scope": "education-v1",
+  "decision": "provisional_acceptance_for_engine_development",
+  "approved_by": "user",
+  "approved_at": "2026-11-15T06:55:01.314592+00:00",
+  "notes": "User deferred detailed document review and requested proceeding with all five versions. OCR and data quality remain unverified; this is not a quality certification.",
+  "sources": [
+    {
+      "document_id": "DOC-EDU-001",
+      "sha256": "24d67f9a830ebb3ff1d624eeeef0b5a88f391188b7b29b68a508fa86cf04ba53",
+      "status": "provisional"
+    },
+    {
+      "document_id": "DOC-EDU-002",
+      "sha256": "296c13999b727736202668068eb9446e07df5b78320c209bfdfe4f03fd65f9e6",
+      "status": "provisional"
+    },
+    {
+      "document_id": "DOC-EDU-003",
+      "sha256": "69bd7beaf5659860aa05039b4d4aa33465c9d1792988f625ab2a56f49b652abf",
+      "status": "provisional"
+    },
+    {
+      "document_id": "DOC-EDU-004",
+      "sha256": "c0509b1ed1a919d6537f34a8a6448c65dddef2d673eb1f31b2781fba01a1073c",
+      "status": "provisional"
+    },
+    {
+      "document_id": "DOC-EDU-005",
+      "sha256": "a2f418453a697e476fbc156efc9cd7ab524be45c329a1d9c97a8a7f371cb3425",
+      "status": "provisional"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "document_id": "DOC-EDU-001",
+    "status": "transcription_reviewed",
+    "pages": 3,
+    "chunks": 384,
+    "issues": [],
+    "artifact_hash": "f869e2d303e82385c170351d37f1f1e5729c2c0f133c5a9a61c8025f9c5dee27"
+  },
+  {
+    "document_id": "DOC-EDU-002",
+    "status": "pending_extraction_review",
+    "pages": 11,
+    "chunks": 144,
+    "issues": [],
+    "artifact_hash": "34760900c4c1765d0aa5fc92b6c6310195f980ae65c366e65d881fa6ff1c9eb7"
+  },
+  {
+    "document_id": "DOC-EDU-003",
+    "status": "pending_extraction_review",
+    "pages": 12,
+    "chunks": 147,
+    "issues": [],
+    "artifact_hash": "9c04593ea38174b4e85d0124ee10914c7a12c820adffe2227cb80c2fbc03f9b7"
+  },
+  {
+    "document_id": "DOC-EDU-004",
+    "status": "manual_correction_pending_quality_review",
+    "pages": 1,
+    "chunks": 8,
+    "issues": [],
+    "artifact_hash": "d730f6f4c2ebc7f4dd0a0e1d784dd8d60da30517637320893dd7ab7724dd8168"
+  },
+  {
+    "document_id": "DOC-EDU-005",
+    "status": "quarantined",
+    "pages": 56,
+    "chunks": 56,
+    "issues": [
+      "page_4:ocr_verification_required",
+      "page_10:ocr_verification_required",
+      "page_23:ocr_verification_required",
+      "page_45:ocr_verification_required",
+      "page_54:ocr_verification_required",
+      "page_54:ocr_or_manual_review_required",
+      "page_55:ocr_verification_required",
+      "page_55:ocr_or_manual_review_required",
+      "page_56:ocr_verification_required",
+      "page_56:ocr_or_manual_review_required"
+    ],
+    "artifact_hash": "dc811db0f20cbdc9b0d9849a254cc7e961e769e3eeff1308f6af6b68965821a7"
+  }
+]

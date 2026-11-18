@@ -9,7 +9,8 @@ from university_rag.core.config import Settings, get_settings
 
 def test_default_settings_initialization() -> None:
     """Verify default configuration values initialize cleanly without .env."""
-    settings = Settings()
+    with patch.dict(Settings.model_config, {"env_file": None}):
+        settings = Settings()
 
     assert settings.APP_NAME == "University Knowledge Assistant"
     assert settings.APP_VERSION == "0.1.0"

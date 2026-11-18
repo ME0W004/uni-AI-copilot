@@ -1,0 +1,22 @@
+[
+  {
+    "source_id": "OCR-fas",
+    "source_url": "https://api.github.com/repos/tesseract-ocr/tessdata_fast/contents/fas.traineddata?ref=87416418657359cb625c412a48b6e1d6d41c29bd",
+    "local_path": "local_storage\\ocr\\fas.traineddata",
+    "revision": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "sha256": "db1c0a91208aff00d3cf1ed2c1d23f76419afd5f024688b4f71adc3f2ce4a505",
+    "retrieved_at": "2026-11-15T05:55:09.472988+00:00",
+    "access_level": "public",
+    "purpose": "Local OCR weights; not institutional knowledge"
+  },
+  {
+    "source_id": "OCR-eng",
+    "source_url": "https://api.github.com/repos/tesseract-ocr/tessdata_fast/contents/eng.traineddata?ref=87416418657359cb625c412a48b6e1d6d41c29bd",
+    "local_path": "local_storage\\ocr\\eng.traineddata",
+    "revision": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "retrieved_at": "2026-11-15T05:55:16.360742+00:00",
+    "access_level": "public",
+    "purpose": "Local OCR weights; not institutional knowledge"
+  }
+]

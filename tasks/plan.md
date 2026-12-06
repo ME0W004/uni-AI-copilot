@@ -25,3 +25,14 @@ minimal change, focused verification, full quality checks, diff review and hando
 Do not claim downstream gates passed without evidence.
 No real generation before source approval and verified free-only routing configuration.
 Never use prepared answers to hide API errors.
+
+## Updated local operational delivery — approved 2026-11-18
+Free-form Persian QA on approved public student documents, local execution and
+zero-price external model routing. User explicitly approved the nine versions in
+student_release_review.json; extraction approval remains separate. No live university
+browsing. Five educational documents remain provisional; nine new sources are
+review-only. Implement in order: document correction and located evidence; free-form
+consented generation and visible abstention; incremental quality-gated source admission;
+independent 50-question evaluation with groundedness >= .90 and citation precision
+>= .95 and no fabricated references; browser QA, restore and local pilot. Keep BM25
+until another retrieval method wins independently. Service failures must remain visible.

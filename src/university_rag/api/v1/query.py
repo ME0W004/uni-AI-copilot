@@ -1,6 +1,7 @@
 """Evidence-only real search endpoint with honest service status."""
 
 import logging
+import time
 from pathlib import Path
 from typing import Annotated, Any, Literal
 from uuid import uuid4
@@ -10,6 +11,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 
 from university_rag.core.config import Settings, get_settings
+from university_rag.demo.prepared import EXAMPLES, prepare_answer
 from university_rag.generation.contract import (
     AnswerProvider,
     Evidence,
@@ -24,15 +26,6 @@ from university_rag.retrieval.lexical import LexicalIndex
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
-
-PUBLIC_DEMO_QUESTIONS = frozenset(
-    {
-        "تسویه حساب اینترنتی",
-        "حذف و اضافه نیمسال اول در چه روزهایی اعلام شده است؟",
-        "آخرین مهلت ارائه درخواست مرخصی در ابتدای سال چه تاریخی است؟",
-        "کلاس‌های نیمسال اول چه روزی شروع می‌شود؟",
-    }
-)
 
 
 class ManagedGemini:
@@ -78,18 +71,27 @@ class Request(BaseModel):
     category_filter: str | None = None
     top_k: int = Field(default=3, ge=1, le=10)
     mode: Literal["evidence", "generate"] = "evidence"
+    external_processing_consent: bool = False
+    prepared_example: bool = False
 
 
 @router.post("/query", tags=["Search"])
 def query(request: Request, settings: Annotated[Settings, Depends(get_settings)]) -> dict[str, Any]:
-    """Return real excerpts or an explicitly enabled answer for fixed public questions."""
+    """Search public evidence; generate only with explicit external-processing consent."""
     if not request.query.strip():
         raise HTTPException(status_code=422, detail="Query is empty")
+    if request.prepared_example:
+        question = request.query.strip()
+        if question not in EXAMPLES:
+            raise HTTPException(status_code=422, detail="Unknown prepared example")
+        try:
+            _, metadata = load_corpus(Path(__file__).resolve().parents[4])
+            result = prepare_answer(question, metadata)
+        except (OSError, ValueError, KeyError) as exc:
+            raise HTTPException(status_code=503, detail="Prepared evidence unavailable") from exc
+        time.sleep(0.9)
+        return {"request_id": str(uuid4()), **result}
     if request.mode == "generate":
-        if request.query not in PUBLIC_DEMO_QUESTIONS:
-            raise HTTPException(
-                status_code=422, detail="Only approved public demo questions allowed"
-            )
         if not settings.LLM_ENABLED or (
             settings.LLM_PROVIDER != "openrouter" and not settings.LLM_FREE_TIER_VERIFIED
         ):
@@ -98,6 +100,8 @@ def query(request: Request, settings: Annotated[Settings, Depends(get_settings)]
             settings.LLM_PROVIDER == "openrouter" and settings.LLM_MODEL != FREE_MODEL
         ):
             raise HTTPException(status_code=503, detail="model_config")
+        if not request.external_processing_consent:
+            raise HTTPException(status_code=422, detail="external_processing_consent_required")
     try:
         corpus, metadata = load_corpus(Path(__file__).resolve().parents[4])
         matches = LexicalIndex(corpus).search(request.query, request.top_k, request.category_filter)
@@ -125,7 +129,9 @@ def query(request: Request, settings: Annotated[Settings, Depends(get_settings)]
                 id=str(citation["chunk_id"]),
                 text=str(citation["relevant_excerpt"]),
                 document_id=str(citation["document_id"]),
-                page=int(str(citation["page_number"])),
+                page=int(str(citation["page_number"]))
+                if citation["page_number"] is not None
+                else None,
             )
             for citation in citations
         ]
@@ -194,7 +200,13 @@ def query(request: Request, settings: Annotated[Settings, Depends(get_settings)]
     return {
         "request_id": str(uuid4()),
         "query": request.query,
-        "status": "evidence_only" if citations else "no_evidence",
+        "status": (
+            "insufficient_evidence"
+            if request.mode == "generate"
+            else "evidence_only"
+            if citations
+            else "no_evidence"
+        ),
         "answer": (
             "قطعه‌های زیر با واژه‌های پرسش مطابقت دارند؛ پاسخ تولید نشده است "
             "و ارتباط آنها باید بررسی شود."

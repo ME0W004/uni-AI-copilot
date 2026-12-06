@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Header } from './components/Header';
 import { Sidebar } from './components/Sidebar';
 import { ChatArea } from './components/ChatArea';
@@ -7,9 +7,11 @@ import { CitationDrawer } from './components/CitationDrawer';
 import { useChat } from './hooks/useChat';
 
 export const App: React.FC = () => {
-  const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(() => !window.matchMedia('(max-width: 767px)').matches);
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [queryMode, setQueryMode] = useState<'evidence' | 'generate'>('evidence');
+  const closeSidebar = useCallback(() => setIsSidebarOpen(false), []);
+  const closeMobileSidebar = () => { if (window.matchMedia('(max-width: 767px)').matches) closeSidebar(); };
 
   const {
     sessions,
@@ -35,19 +37,20 @@ export const App: React.FC = () => {
   }, [isDarkMode]);
 
   return (
-    <div className="flex h-screen w-screen overflow-hidden bg-paper-50 dark:bg-paper-950 font-sans text-ink-900 dark:text-ink-50">
+    <div className="app-shell">
       {/* Sidebar */}
       <Sidebar
         isOpen={isSidebarOpen}
         sessions={sessions}
         activeSessionId={activeSessionId}
-        onNewChat={createNewChat}
-        onSelectSession={switchSession}
+        onNewChat={() => { createNewChat(); closeMobileSidebar(); }}
+        onSelectSession={(id) => { switchSession(id); closeMobileSidebar(); }}
         onDeleteSession={deleteSession}
+        onClose={closeSidebar}
       />
 
       {/* Main chat column */}
-      <div className="flex-1 flex flex-col min-w-0 h-full relative">
+      <div className="app-main">
         <Header
           onToggleSidebar={() => setIsSidebarOpen((prev) => !prev)}
           isSidebarOpen={isSidebarOpen}
@@ -55,7 +58,7 @@ export const App: React.FC = () => {
           onToggleTheme={() => setIsDarkMode((prev) => !prev)}
         />
 
-        <main className="flex-1 flex flex-col min-h-0 bg-white dark:bg-paper-950">
+        <main className="app-content">
           <ChatArea
             messages={activeSession.messages}
             isLoading={isLoading}

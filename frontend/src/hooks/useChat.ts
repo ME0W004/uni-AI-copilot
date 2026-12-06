@@ -1,6 +1,7 @@
 import { useState, useCallback } from 'react';
 import { Citation, ConversationSession, Message } from '../types/chat';
 import { sendQuery } from '../services/api';
+import { PREDEFINED_SCENARIOS } from '../services/mockData';
 
 const DEFAULT_SESSION: ConversationSession = {
   id: 'session-default',
@@ -87,7 +88,10 @@ export function useChat() {
       setIsLoading(true);
 
       try {
-        const { data, isOfflineFallback } = await sendQuery({ query: queryText.trim(), mode });
+        const { data, isOfflineFallback } = await sendQuery({
+          query: queryText.trim(), mode, external_processing_consent: mode === 'generate',
+          prepared_example: PREDEFINED_SCENARIOS.slice(0, 4).some(item => item.query === queryText.trim()),
+        });
         setIsOfflineMode(isOfflineFallback);
 
         const assistantMessageId = `msg-assistant-${Date.now()}`;
@@ -95,6 +99,7 @@ export function useChat() {
           id: assistantMessageId,
           role: 'assistant',
           content: data.answer,
+          status: data.status,
           citations: data.citations,
           abstention: data.abstention,
           confidence: data.confidence,

@@ -20,6 +20,7 @@ export interface Message {
   abstention?: boolean;
   confidence?: number | null;
   isError?: boolean;
+  status?: string;
   timestamp: string;
   isStreaming?: boolean;
 }
@@ -36,9 +37,12 @@ export interface QueryRequestPayload {
   category_filter?: string | null;
   top_k?: number;
   mode?: 'evidence' | 'generate';
+  external_processing_consent?: boolean;
+  prepared_example?: boolean;
 }
 
 export interface QueryResponsePayload {
+  status?: string;
   query: string;
   normalized_query: string;
   answer: string;

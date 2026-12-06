@@ -1,0 +1,50 @@
+{
+  "scope": "student-v1",
+  "sources": [
+    {
+      "document_id": "DOC-ANN-001",
+      "sha256": "1374191c4d67f76c2202e8b0591699ae845ff2baad2c38ee8ac8709c69bdae4a",
+      "artifact_hash": "2a79e4ed95fe86315bb1947274e7452ea3c796af24886a1c087c4378aa55a93a",
+      "status": "extraction_reviewed",
+      "reviewer": "codex",
+      "reviewed_at": "2026-11-18",
+      "notes": "Full extracted short HTML notice inspected; dates, numbers and qualifications retained. Linked PDF attachments not part of this notice. Not an independent validity or currency certification."
+    },
+    {
+      "document_id": "DOC-ANN-002",
+      "sha256": "71170c09e21e83426fb83158fb92e8160802c4bc8305d15661eaa72070615c3c",
+      "artifact_hash": "af51309c037cfa44da2601427eea81556c1c79a7c77ba27cc0d89974250cf7ea",
+      "status": "extraction_reviewed",
+      "reviewer": "codex",
+      "reviewed_at": "2026-11-18",
+      "notes": "Full extracted short HTML notice inspected; dates, numbers and qualifications retained. Linked PDF attachments not part of this notice. Not an independent validity or currency certification."
+    },
+    {
+      "document_id": "DOC-ANN-003",
+      "sha256": "b8e552abe1dd697800b96d9605b21fac1a656f6332c1ebaa7c24dc4c15508cca",
+      "artifact_hash": "f2fb26b8bd00f93f515b62e1f7d8fc3942f7284b99198435329a1c1cf80fd299",
+      "status": "extraction_reviewed",
+      "reviewer": "codex",
+      "reviewed_at": "2026-11-18",
+      "notes": "Full extracted short HTML notice inspected; dates, numbers and qualifications retained. Linked PDF attachments not part of this notice. Not an independent validity or currency certification."
+    },
+    {
+      "document_id": "DOC-ANN-004",
+      "sha256": "13f536f92c3955604239fe62d268d433be9798479fa9dae6d054b8ba48168684",
+      "artifact_hash": "c3f7b8443e718aa3e5d45f98bbe180cf27adfac912564cd40cde66f3716ca7ec",
+      "status": "extraction_reviewed",
+      "reviewer": "codex",
+      "reviewed_at": "2026-11-18",
+      "notes": "Full extracted short HTML notice inspected; dates, numbers and qualifications retained. Linked PDF attachments not part of this notice. Not an independent validity or currency certification."
+    },
+    {
+      "document_id": "DOC-ANN-005",
+      "sha256": "e8c0d86b9f160d1e849ade77b3d7d433d4f3ef8612419b6828761a8eabf4cc27",
+      "artifact_hash": "faf20f1a61e65a842c3cb4ce777eff7f046e09d8c535cfc59f8aa5c1dc1fc775",
+      "status": "extraction_reviewed",
+      "reviewer": "codex",
+      "reviewed_at": "2026-11-18",
+      "notes": "Full extracted short HTML notice inspected; dates, numbers and qualifications retained. Linked PDF attachments not part of this notice. Not an independent validity or currency certification."
+    }
+  ]
+}

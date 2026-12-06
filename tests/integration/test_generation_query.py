@@ -13,21 +13,87 @@ from university_rag.generation.contract import Evidence, ValidatedAnswer, Valida
 QUESTION = "تسویه حساب اینترنتی"
 
 
+def test_prepared_example_works_without_model(client: TestClient) -> None:
+    response = client.post("/api/v1/query", json={"query": QUESTION, "prepared_example": True})
+    assert response.status_code == 200
+    assert response.json()["status"] == "prepared_example"
+    assert response.json()["citations"]
+    assert response.json()["confidence"] is None
+
+
+def test_unknown_prepared_example_is_rejected(client: TestClient) -> None:
+    response = client.post(
+        "/api/v1/query", json={"query": "پرسش ناشناخته", "prepared_example": True}
+    )
+    assert response.status_code == 422
+
+
 def test_generation_disabled_by_default(client: TestClient) -> None:
-    response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+    response = client.post(
+        "/api/v1/query",
+        json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+    )
     assert response.status_code == 503
     assert response.json()["detail"] == "model_disabled"
 
 
-def test_unapproved_question_never_reaches_provider(
+def test_missing_external_consent_never_reaches_provider(
     client: TestClient, test_settings: Settings
 ) -> None:
     test_settings.LLM_ENABLED = True
     test_settings.LLM_FREE_TIER_VERIFIED = True
+    test_settings.LLM_API_KEY = "test-key"
     response = client.post(
         "/api/v1/query", json={"query": "پرسش حاوی اطلاعات خصوصی", "mode": "generate"}
     )
     assert response.status_code == 422
+    assert response.json()["detail"] == "external_processing_consent_required"
+
+
+def test_free_question_can_generate_with_consent(
+    client: TestClient, test_settings: Settings, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from university_rag.api.v1 import query
+
+    question = "برای ثبت نام کارشناسی چه مدارکی لازم است؟"
+
+    class FakeProvider:
+        def generate(self, question: str, evidence: list[Evidence]) -> ValidatedAnswer:
+            assert evidence
+            return ValidatedAnswer("insufficient_evidence", [])
+
+    test_settings.LLM_ENABLED = True
+    test_settings.LLM_FREE_TIER_VERIFIED = True
+    test_settings.LLM_API_KEY = "test-key"
+    monkeypatch.setattr(query, "build_provider", lambda settings: FakeProvider())
+    response = client.post(
+        "/api/v1/query",
+        json={"query": question, "mode": "generate", "external_processing_consent": True},
+    )
+    assert response.status_code == 200
+    assert response.json()["status"] == "insufficient_evidence"
+    assert response.json()["abstention"] is True
+
+
+def test_no_matches_never_calls_model(
+    client: TestClient, test_settings: Settings, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from university_rag.api.v1 import query
+
+    def unexpected_provider(settings: Settings) -> None:
+        pytest.fail("No evidence must not call the model")
+
+    test_settings.LLM_ENABLED = True
+    test_settings.LLM_FREE_TIER_VERIFIED = True
+    test_settings.LLM_API_KEY = "test-key"
+    monkeypatch.setattr(query, "build_provider", unexpected_provider)
+    response = client.post(
+        "/api/v1/query",
+        json={"query": "zzzxxyyqq", "mode": "generate", "external_processing_consent": True},
+    )
+    assert response.status_code == 200
+    assert response.json()["status"] == "insufficient_evidence"
+    assert response.json()["citations"] == []
 
 
 def test_generated_answer_uses_retrieved_citation(
@@ -45,7 +111,10 @@ def test_generated_answer_uses_retrieved_citation(
     test_settings.LLM_FREE_TIER_VERIFIED = True
     test_settings.LLM_API_KEY = "test-key"
     monkeypatch.setattr(query, "build_provider", lambda settings: FakeProvider())
-    response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+    response = client.post(
+        "/api/v1/query",
+        json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+    )
     assert response.status_code == 200
     data: dict[str, Any] = response.json()
     assert data["status"] == "answered"
@@ -69,7 +138,10 @@ def test_provider_failure_is_not_reported_as_success(
     test_settings.LLM_FREE_TIER_VERIFIED = True
     test_settings.LLM_API_KEY = "test-key"
     monkeypatch.setattr(query, "build_provider", lambda settings: FailingProvider())
-    response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+    response = client.post(
+        "/api/v1/query",
+        json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+    )
     assert response.status_code == 503
     assert response.json()["detail"] == "model_quota"
 
@@ -77,7 +149,10 @@ def test_provider_failure_is_not_reported_as_success(
 def test_free_tier_gate_blocks_enabled_model(client: TestClient, test_settings: Settings) -> None:
     test_settings.LLM_ENABLED = True
     test_settings.LLM_FREE_TIER_VERIFIED = False
-    response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+    response = client.post(
+        "/api/v1/query",
+        json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+    )
     assert response.status_code == 503
 
 
@@ -87,7 +162,10 @@ def test_openrouter_missing_key_is_reported_before_generation(
     test_settings.LLM_ENABLED = True
     test_settings.LLM_PROVIDER = "openrouter"
     test_settings.LLM_API_KEY = None
-    response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+    response = client.post(
+        "/api/v1/query",
+        json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+    )
     assert response.status_code == 503
     assert response.json()["detail"] == "model_config"
 
@@ -106,7 +184,10 @@ def test_unknown_citation_is_rejected(
     test_settings.LLM_FREE_TIER_VERIFIED = True
     test_settings.LLM_API_KEY = "test-key"
     monkeypatch.setattr(query, "build_provider", lambda settings: FakeProvider())
-    response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+    response = client.post(
+        "/api/v1/query",
+        json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+    )
     assert response.status_code == 503
 
 
@@ -139,7 +220,10 @@ def test_full_route_with_simulated_gemini_response(
         monkeypatch.setattr(
             query, "build_provider", lambda settings: GeminiProvider("test", "model", model_client)
         )
-        response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+        response = client.post(
+            "/api/v1/query",
+            json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+        )
     assert response.status_code == 200
     assert response.json()["answer"] == "آزمایش [1]"
     assert response.json()["citations"][0]["chunk_id"]
@@ -176,7 +260,10 @@ def test_full_route_with_simulated_openrouter(
             "build_provider",
             lambda settings: OpenRouterProvider("test", FREE_MODEL, model_client),
         )
-        response = client.post("/api/v1/query", json={"query": QUESTION, "mode": "generate"})
+        response = client.post(
+            "/api/v1/query",
+            json={"query": QUESTION, "mode": "generate", "external_processing_consent": True},
+        )
     assert response.status_code == 200
     assert response.json()["answer"] == "آزمایش [1]"
     assert response.json()["citations"][0]["chunk_id"]

@@ -1,6 +1,7 @@
 """Local extraction with source integrity checks and lossless chunk locations."""
 
 import hashlib
+import json
 import re
 import unicodedata
 from collections.abc import Callable
@@ -45,6 +46,25 @@ def write_artifact(path: Path, serialized: str) -> str:
     payload = serialized.encode("utf-8")
     path.write_bytes(payload)
     return hashlib.sha256(payload).hexdigest()
+
+
+def verified_tessdata(root: Path) -> Path:
+    """Require both pinned OCR languages and verify every local weight before use."""
+    directory = (root / "local_storage/ocr").resolve()
+    records = json.loads(
+        (root / "knowledge_base/manifests/ocr_model_manifest.json").read_text(encoding="utf-8")
+    )
+    names = set()
+    for record in records:
+        path = (root / record["local_path"]).resolve()
+        if not path.is_relative_to(directory):
+            raise ValueError("OCR weights outside configured directory")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != record["sha256"]:
+            raise ValueError("OCR weights hash mismatch")
+        names.add(path.name)
+    if not {"fas.traineddata", "eng.traineddata"}.issubset(names):
+        raise ValueError("OCR languages missing from verified manifest")
+    return directory
 
 
 def normalize(text: str) -> str:

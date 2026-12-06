@@ -16,7 +16,7 @@ class Evidence:
     id: str
     text: str
     document_id: str
-    page: int
+    page: int | None
 
 
 class _Claim(BaseModel):

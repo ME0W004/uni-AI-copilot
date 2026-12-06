@@ -19,6 +19,11 @@ _INSTRUCTION = (
     '"insufficient_evidence", "ambiguous", "conflict". For answered, claims is '
     'a nonempty array of objects with exactly "text" and "evidence_ids"; each claim '
     "must cite one or more provided evidence IDs. Otherwise return an empty claims array."
+    " Answer the actual question, not merely a related topic. If evidence is unrelated or "
+    "does not establish the requested facts, use insufficient_evidence. If the year, term "
+    "or study level is missing and changes the answer, use ambiguous. If applicable sources "
+    "disagree, use conflict. Never invent dates, years, numbers, exceptions or conditions. "
+    "Preserve all qualifications and negations. Cite only passages that support each claim."
 )
 
 

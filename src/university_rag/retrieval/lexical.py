@@ -7,6 +7,35 @@ from dataclasses import dataclass
 
 from university_rag.ingestion.pipeline import normalize
 
+# Query-only function words; retain negations, conditions, dates and source text.
+_QUERY_STOPWORDS = frozenset(
+    {
+        "از",
+        "به",
+        "در",
+        "با",
+        "و",
+        "یا",
+        "را",
+        "برای",
+        "است",
+        "هست",
+        "چه",
+        "چگونه",
+        "چطور",
+        "آیا",
+        "که",
+        "این",
+        "آن",
+        "می",
+        "شود",
+        "کنم",
+        "باید",
+        "های",
+        "ها",
+    }
+)
+
 
 def tokenize(text: str) -> list[str]:
     """Normalize Arabic variants and treat ZWNJ as a word separator."""
@@ -49,7 +78,7 @@ class LexicalIndex:
         ]
         if not corpus or top_k < 1:
             return []
-        words = set(tokenize(query))
+        words = set(tokenize(query)) - _QUERY_STOPWORDS
         if not words:
             return []
         frequencies = [Counter(tokenize(p.text)) for p in corpus]

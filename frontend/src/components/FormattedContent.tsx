@@ -72,7 +72,7 @@ export const FormattedContent: React.FC<FormattedContentProps> = ({
   const lines = content.split('\n');
 
   return (
-    <div className="space-y-2 text-sm text-academic-800 dark:text-academic-200 leading-relaxed">
+    <div className="formatted-content">
       {lines.map((line, lineIdx) => {
         const isLastLine = lineIdx === lines.length - 1;
         const trimmed = line.trim();

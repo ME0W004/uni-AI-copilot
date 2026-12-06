@@ -1,5 +1,152 @@
 # Agent Continuity & Session Handoff
 
+## Repository and roadmap review — 2026-12-01
+
+- Product Foundation, staged local release. Reviewed the current working tree on `codex/product-foundation` at `abe8ed5`. The tree already included 27 modified tracked files and 13 untracked files. The findings describe this checkout. The reviewed raw and curated data files are excluded from Git.
+- `uv run ruff format --check .` checked 127 files, `uv run ruff check .` passed, `uv run mypy src tests scripts` checked 66 source files, `uv run pytest -q` passed all 107 tests, and `uv run python scripts/doctor.py` passed on Python 3.13.3. `uv run python scripts/audit_dataset.py` verified 43 physical files, their hashes, schema conformance and zero duplicate hashes. `git diff --check` passed with LF/CRLF warnings.
+- `npm --prefix frontend test` passed all four tests and `npm --prefix frontend run build` compiled TypeScript and built Vite assets. This review did not repeat the prior manual browser sessions.
+- Recomputed the version-one benchmark without overwriting reports via `uv run python -`, using `load_corpus`, `validate_benchmark`, `LexicalIndex` and `evaluate`. The corpus has 746 passages across five provisional educational documents and five extraction-reviewed HTML notices. Development Hit@5 is 26/30 and MRR@10 is .7734. The previously examined held-out split has Hit@5 of 7/7 and MRR@10 of .7143. Twelve of 13 out-of-scope questions returned some lexical evidence. These metrics measure retrieval only. The older in-memory hybrid comparison on 739 passages remains historical evidence.
+- Local query, citations and the opt-in OpenRouter adapter are implemented. This review made no external generation calls, browsed no university sites and ingested no documents. Historical live smoke was mixed across repeated requests. The extraction quality of four quarantined student PDFs, five provisional educational documents, source currency and five high-severity source gaps remain open. The archived knowledge-data restore was partial in scope and predates final PDF OCR preparation.
+- Next: reconcile stale roadmap/checklist entries with the implementation, complete PDF and evidence review, freeze a fresh independent 50-question set, measure answer quality and abstention against acceptance thresholds, and verify usability and reproducible local pilot delivery. Independent evaluation and pilot acceptance remain open.
+
+## Technical report refresh — 2026-11-18
+
+- Product Foundation: updated the Persian HTML stakeholder report for free-form consented generation, four prepared examples, redesigned UI, 10-document provisional/reviewed corpus, student PDF quarantine and the latest non-independent retrieval regression. Preserved university CMS integration options and questions. Embedded four Mermaid-rendered SVG diagrams and their source for offline use.
+- Verification: `uv run pytest -q` 107 passed; `uv run ruff check .`, `uv run ruff format --check .` (127 files), `uv run mypy src tests scripts` (66 files) and `uv run python scripts/doctor.py` exited 0. HTML check found 15 sections, four diagrams and no missing local links. Chromium headless screenshots of the report and a diagram were visually inspected. GPU overlay warning did not prevent screenshot rendering.
+- Constraints and next steps: independent evaluation, PDF review, production security and university integration details remain open; continue `tasks/plan.md`. No university browsing, deployment or content ingestion was performed.
+
+
+## Chat UI redesign — 2026-11-18
+
+- Phase: Product Foundation; staged local pilot and independent evaluation remain
+  pending. User requested the UI/UX plan implemented. Redesigned the Persian chat
+  landing, responsive sidebar, composer, result states and source inspection.
+  Prepared examples are labelled, source cards retain numbered citations, and
+  experimental external generation remains opt-in with explicit disclosure.
+- Browser checks against local Vite and the existing local API: desktop landing,
+  prepared clearance result and citation dialog; Escape returned focus to the
+  source card. At 375×812: landing, no-evidence search, sidebar Escape and focus
+  return, consent panel and dark mode. A clipped consent panel was fixed and
+  rechecked. These are manual checks, not a complete accessibility audit.
+- Verification: `npm test` (frontend): 4 passed; `npm run build`: passed;
+  `uv run ruff format --check .`: 126 files unchanged; `uv run ruff check .`:
+  passed; `uv run mypy src tests scripts`: 66 files passed; `uv run pytest -v`:
+  107 passed; `uv run python scripts/doctor.py`: passed; `git diff --check`:
+  passed with line-ending warnings. Existing uncommitted work was preserved.
+- Next: conduct the real-user sessions in
+  `docs/development/ui-usability-review-fa.md`, complete screen-reader and
+  broader viewport testing, and continue source review and independent RAG
+  evaluation. No university website browsing or new document ingestion was done.
+
+## Prepared suggestion answers — 2026-11-18
+
+- User explicitly requested ready-made suggestion answers with a short presentation
+  pause. Four visible exact-match suggestions now set prepared_example=true, including
+  when manually typed. Backend returns prepared_example status, corpus-owned citations,
+  no confidence, after a 0.9s pause. No LLM or fabricated pipeline telemetry is involved.
+- Prepared calendar dates and clearance procedure checked against current excerpts;
+  chunk IDs resolved against hash-verified corpus at request time. Missing evidence
+  fails closed. Other questions and provider error behavior unchanged.
+- Regression suite initially 1 failed/12 passed; full final tests 107 passed.
+  uv run ruff check . initially found long strings, fixed; final passed.
+  uv run ruff format --check .: 126 files; uv run mypy src tests scripts: 66 files passed;
+  uv run python scripts/doctor.py passed; npm test 3 passed; npm run build passed.
+- Restarted own previous uvicorn process only; current localhost:8000 PID 18944.
+  Real HTTP prepared calendar smoke: 200 prepared_example, 2 citations, 2.64s total
+  including client/setup and presentation pause. No browser interaction asserted.
+- Existing PDF QA and independent evaluation work remains outstanding.
+
+
+## Local server and live model smoke — 2026-11-18
+
+- User requested next development step and a running local app; current key now works.
+- Added query-only Persian function-word removal to reduce irrelevant matches; retained
+  negations/conditions and original source text. Regression test first failed (1 failed,
+  3 passed), then four lexical tests passed. No new source quality approval in this slice.
+- Development regression: MRR .7483 -> .7734; Hit@5 .9333 -> .8667. Both now meet
+  existing development thresholds, with an explicit recall-at-five tradeoff. Former
+  held-out set has already been observed and is not independent: MRR .7143, Hit@5 1.0.
+  Full details: retrieval_query_normalization.json. No pilot or generation quality pass.
+- uv run ruff format --check .: 125 files; uv run ruff check .: passed;
+  uv run mypy src tests scripts: 65 source files passed; uv run pytest -q: 105 passed;
+  uv run python scripts/doctor.py: passed. npm test: 3 passed; npm run build: passed.
+  git diff --check passed with line-ending warnings; scoped code/test diff reviewed.
+- Initial real TestClient free-form clearance request: HTTP 200 answered, two citations.
+  Actual running HTTP server smoke: /health and /chat HTTP 200; language-course fee
+  question HTTP 200 answered with exact notice amount and citation; unrelated bitcoin
+  question HTTP 200 insufficient_evidence with no retrieval match. Clearance repeat
+  returned insufficient_evidence despite earlier success; model behavior inconsistent.
+  Public questions and excerpts only, existing zero-price cap retained, no key printed.
+  Results stored in ignored local_storage/live-query-smoke.json.
+- Server left running at http://127.0.0.1:8000/chat, process 5932. stdout/stderr in
+  local_storage/local-server.*.log. Started hidden via .venv Python uvicorn, localhost only.
+  Codex preview opening returned queued; HTTP smoke is verified, visual browser QA is not.
+- Remaining: visual PDF QA/corrections, independent semantic answer evaluation and
+  browser verification. Source corpus remains 10 documents/746 passages; four newly
+  OCRed PDFs remain quarantined. No complete operational acceptance claimed.
+
+
+## Local data continuation; live model deferred — 2026-11-18
+
+- User requested continuing local work and handling the API key before final model tests.
+  No model request, key access or external call was made in this continuation.
+- Student preparation now supports --ocr with pinned fas/eng weights verified before
+  use; native extraction retained in native_text and chunk OCR methods preserved.
+  Four PDFs processed: REG-001 41 pages/85 chunks, REG-002 3/24, REG-003 12/26,
+  SA-001 80/455. All four remain quarantined, not semantically quality-approved.
+- Full extracted text of five short HTML notices was inspected for dates, numbers,
+  qualifications and attachment limits. student_extraction_acceptance.json admits
+  their exact source/artifact hashes; no independent currency certification. Query
+  corpus now 10 documents/746 chunks. HTML citations and generation evidence use null
+  physical page. Source content approval and extraction acceptance checked separately.
+- TDD: OCR weight tests first failed import, then 2 passed; student corpus tests first
+  2 failed, then passed. Final uv run pytest -q: 103 passed; uv run ruff check . passed;
+  uv run ruff format --check .: 125 files; uv run mypy src tests scripts: 65 source files;
+  uv run python scripts/doctor.py passed; npm test: 3 passed; npm run build passed.
+  uv run python scripts/prepare_student_sources.py --ocr completed; Tesseract emitted
+  small-image recognition warnings; output not accepted as reviewed PDF text.
+- Regression benchmark saved as retrieval_student_regression.json without overwriting
+  prior baseline: development Hit@5 .9333, MRR .7483; held-out Hit@5 .8571, MRR .7381.
+  Development MRR below .75; do not claim retrieval gate passed or independent test.
+- Knowledge snapshot: local_storage/backups/knowledge-2026-11-18.zip; restored 108
+  files into disposable local temp directory, hashes verified and 746 corpus passages
+  loaded. Snapshot overlaps preparation and precedes final OCR completion; accepted
+  query artifacts restored successfully, not a full machine/deployment restore.
+  No .env or API key included. Verification metadata in local_storage/backups.
+- git diff --check passed with existing LF/CRLF warnings. No commit or pilot claim.
+- Next: PDF visual QA and corrections, ranking regression, independent evaluation,
+  browser QA, fresh post-OCR backup and final model tests after user's key setup.
+
+
+## Free-form local release implementation — 2026-11-18
+
+- Phase: Product Foundation; local operational release is in progress, not certified.
+- Removed four-question restriction; API requires external_processing_consent=true
+  before generating. React opt-in discloses question/excerpt transfer to OpenRouter
+  and upstream provider. No-match generation abstains without a model call. Strengthened
+  model instructions on relevance, ambiguity, conflicting evidence, dates and qualifiers.
+- User explicitly approved nine versions in student_release_review.json after reviewing
+  student-source-review.md. Local prepare_student_sources.py extracted all nine into
+  separate review-only artifacts: four PDFs quarantined (41/3/12/80 pages), five HTML
+  notices pending extraction review. No new sources admitted to production query corpus.
+- Five educational sources remain provisionally accepted; no final OCR or semantic
+  quality claim. No live university browsing, new provider or paid request.
+- Tests before implementation: focused generation suite 3 failed, 8 passed. Final:
+  uv run pytest -q: 99 passed; uv run ruff check .: passed; uv run ruff format --check .:
+  123 files formatted; uv run mypy src tests scripts: 63 source files passed.
+  uv run python scripts/doctor.py: passed. npm test: 3 passed; npm run build: passed.
+  uv run python scripts/audit_dataset.py: all 43 physical files/hashes/schemas passed.
+  uv run python scripts/prepare_student_sources.py: completed nine preparation reports.
+  git diff --check: passed with LF/CRLF warnings; scoped implementation diff reviewed.
+- Live free-form smoke on public clearance and out-of-domain questions both returned
+  HTTP 503 model_auth; upstream HTTP 403. Diagnostic key and models endpoints also
+  returned HTTP 403 (JSON). Cause not established; do not assume invalid key or claim
+  live generation is working. No secrets printed. Automated provider tests use mocks.
+- Next: investigate upstream 403; finish extraction QA/corrections, review student
+  sources before admission; independent benchmark and citation semantic review;
+  browser QA and restore/pilot gates. No browser verification or pilot acceptance yet.
+
+
 ## Live free-model selection — 2026-11-18
 
 - Product Foundation, experimental four-question generation gate retained. Selected

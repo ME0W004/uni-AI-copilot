@@ -12,7 +12,7 @@ export async function sendQuery(payload: QueryRequestPayload): Promise<{
   });
   if (!res.ok) {
     if (payload.mode === 'generate' && res.status === 422) {
-      throw new Error('در حالت مدل فقط پرسش‌های عمومی پیشنهادی پشتیبانی می‌شوند.');
+      throw new Error('رضایت ارسال به سرویس خارجی و معتبر بودن متن پرسش را بررسی کنید.');
     }
     if (payload.mode === 'generate' && res.status === 503) {
       const body: { detail?: string } = await res.json().catch(() => ({}));

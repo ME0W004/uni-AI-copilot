@@ -1,56 +1,16 @@
 import React from 'react';
-import { FileText, ChevronLeft } from 'lucide-react';
+import { FileText, ArrowLeft } from 'lucide-react';
 import { Citation } from '../types/chat';
 
-interface SourcesShelfProps {
-  citations?: Citation[];
-  onSelectCitation: (citation: Citation) => void;
-}
-
-export const SourcesShelf: React.FC<SourcesShelfProps> = ({
-  citations,
-  onSelectCitation,
-}) => {
-  if (!citations || citations.length === 0) return null;
-
-  return (
-    <div className="mb-3.5 select-none">
-      <div className="flex items-center gap-1.5 text-[11px] font-semibold text-ink-500 dark:text-ink-400 mb-2">
-        <span className="w-1.5 h-1.5 rounded-full bg-accent-emerald" />
-        <span>قطعه‌های بازیابی‌شده؛ ارتباط و محتوای آن‌ها نیازمند بررسی است ({citations.length} قطعه):</span>
-      </div>
-
-      <div className="flex flex-wrap gap-1.5">
-        {citations.map((c, idx) => {
-          const displayLabel = c.section_heading || c.document_title;
-          return (
-            <button
-              key={`${c.document_id}-${idx}`}
-              onClick={() => onSelectCitation(c)}
-              className="group inline-flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-ink-200 dark:border-ink-800 bg-white dark:bg-paper-800 hover:border-ink-400 dark:hover:border-ink-600 hover:bg-paper-50 dark:hover:bg-paper-800/80 text-right text-xs transition-all cursor-pointer shadow-2xs"
-              title={`مشاهده جزئیات ${c.document_title}`}
-            >
-              <FileText className="w-3.5 h-3.5 text-ink-400 group-hover:text-ink-700 dark:group-hover:text-ink-200 transition-colors shrink-0" />
-              
-              <div className="flex items-baseline gap-1.5 max-w-[280px] truncate">
-                <span className="font-mono text-[10px] text-ink-400 dark:text-ink-500 font-semibold">
-                  [{idx + 1}]
-                </span>
-                <span className="font-medium text-ink-800 dark:text-ink-200 truncate">
-                  {displayLabel}
-                </span>
-                {c.page_number && (
-                  <span className="text-[10px] text-ink-400 dark:text-ink-500 shrink-0">
-                    (ص {c.page_number})
-                  </span>
-                )}
-              </div>
-
-              <ChevronLeft className="w-3 h-3 text-ink-300 dark:text-ink-600 group-hover:text-ink-600 dark:group-hover:text-ink-300 transition-all group-hover:-translate-x-0.5" />
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
+export const SourcesShelf: React.FC<{ citations?: Citation[]; onSelectCitation: (citation: Citation) => void }> = ({ citations, onSelectCitation }) => {
+  if (!citations?.length) return null;
+  return <section className="sources" aria-label="قطعه‌های منابع">
+    <div className="sources-heading"><h3>منابع و قطعه‌های مرتبط</h3><span>{citations.length.toLocaleString('fa-IR')} قطعه</span></div>
+    <p className="sources-description">ارتباط قطعه، تاریخ و نسخهٔ سند را بررسی کنید.</p>
+    <div className="source-list">{citations.map((citation, index) => <button key={`${citation.chunk_id ?? citation.document_id}-${index}`} className="source-card" onClick={() => onSelectCitation(citation)}>
+      <span className="source-icon"><FileText size={19} aria-hidden="true" /></span>
+      <span className="source-body"><strong><span className="source-number">[{(index + 1).toLocaleString('fa-IR')}]</span> {citation.document_title}</strong><span>{citation.page_number != null ? `صفحه ${citation.page_number.toLocaleString('fa-IR')}` : 'بدون شماره صفحه'} · {citation.document_version ? `ویرایش: ${citation.document_version}` : 'ویرایش ثبت نشده'}</span><span className="source-excerpt">{citation.relevant_excerpt}</span></span>
+      <ArrowLeft className="source-arrow" size={18} aria-hidden="true" />
+    </button>)}</div>
+  </section>;
 };

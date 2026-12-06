@@ -17,6 +17,27 @@ def load_corpus(root: Path) -> tuple[list[Passage], dict[str, dict[str, object]]
         (manifests / "education_extraction_report.json").read_text(encoding="utf-8")
     )
     reports = {r["document_id"]: r for r in report}
+    student_review_path = manifests / "student_extraction_acceptance.json"
+    student_ids = set()
+    if student_review_path.exists():
+        student_review = json.loads(student_review_path.read_text(encoding="utf-8"))
+        student_approval = json.loads(
+            (manifests / "student_release_review.json").read_text(encoding="utf-8")
+        )
+        authorized = {s["document_id"]: s for s in student_approval["sources"]}
+        for reviewed in student_review["sources"]:
+            identifier = reviewed["document_id"]
+            approved = authorized[identifier]
+            if (
+                reviewed["status"] != "extraction_reviewed"
+                or approved["status"] != "approved"
+                or reviewed["sha256"] != approved["sha256"]
+                or identifier in reports
+            ):
+                raise ValueError("student review/approval mismatch")
+            student_ids.add(identifier)
+            approval["sources"].append(reviewed)
+            reports[identifier] = reviewed
     sources = json.loads((manifests / "source_manifest.json").read_text(encoding="utf-8"))
     by_id = {s["document_id"]: s for s in sources}
     passages = []
@@ -33,9 +54,11 @@ def load_corpus(root: Path) -> tuple[list[Passage], dict[str, dict[str, object]]
             or hashlib.sha256(raw.read_bytes()).hexdigest() != source["sha256"]
         ):
             raise ValueError("source integrity mismatch")
-        if not document_id.startswith("DOC-EDU-") or not document_id[8:].isdigit():
+        prefix = "DOC-ANN-" if document_id in student_ids else "DOC-EDU-"
+        if not document_id.startswith(prefix) or not document_id[8:].isdigit():
             raise ValueError("invalid document identifier")
-        path = root / "knowledge_base/curated/education-v1" / f"{document_id}.json"
+        scope = "student-v1" if document_id in student_ids else "education-v1"
+        path = root / "knowledge_base/curated" / scope / f"{document_id}.json"
         payload = path.read_bytes()
         if hashlib.sha256(payload).hexdigest() != reports[document_id]["artifact_hash"]:
             raise ValueError("artifact integrity mismatch")

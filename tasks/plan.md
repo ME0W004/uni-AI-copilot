@@ -36,3 +36,17 @@ consented generation and visible abstention; incremental quality-gated source ad
 independent 50-question evaluation with groundedness >= .90 and citation precision
 >= .95 and no fabricated references; browser QA, restore and local pilot. Keep BM25
 until another retrieval method wins independently. Service failures must remain visible.
+
+## Production delivery & Liara deployment — approved 2026-12-06
+Transition from local demo to production-ready RAG application (ADR 0006):
+- Ingest and index all 43 already-acquired public documents in `source_manifest.json`
+  with OCR caching, per-page quality gating, structure-aware Persian chunking, and
+  transparent `quality_tier` (`verified`, `native`, `ocr_auto`). No live site scraping.
+- Startup-loaded persistent storage: Qdrant on-disk, pre-built BM25 inverted index, and
+  SQLite (WAL) for document catalog, anonymized telemetry, and user feedback.
+- `RAGOrchestrator` with multi-turn query rewriting, Hybrid Retrieval + Cross-Encoder
+  Reranker (`BAAI/bge-reranker-v2-m3-int8`) with `MIN_RELEVANCE_SCORE` abstention gate,
+  resilient OpenRouter multi-model fallback chain (`LLM_MODELS` + `LLM_MAX_PRICE`),
+  graceful evidence degradation, SSE streaming, and IP rate limiting.
+- Clean production React UI (no demo labels or `prepared_example`), plus Docker & Liara
+  packaging with persistent `/app/data` volume and end-to-end benchmark calibration.

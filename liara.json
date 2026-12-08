@@ -1,0 +1,16 @@
+{
+  "platform": "docker",
+  "port": 8000,
+  "disks": [
+    {
+      "name": "data",
+      "mountTo": "/app/data"
+    }
+  ],
+  "healthCheck": {
+    "path": "/health",
+    "interval": 30000,
+    "timeout": 5000,
+    "restartThreshold": 3
+  }
+}

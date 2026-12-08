@@ -3,10 +3,13 @@
 Identity validation establishes traceability, not whether the evidence entails a claim.
 """
 
+import re
 from dataclasses import dataclass
 from typing import Literal, Protocol
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
+
+_FENCE_RE = re.compile(r"^\s*```(?:json)?\s*\n?(.*?)\n?\s*```\s*$", re.DOTALL | re.IGNORECASE)
 
 
 @dataclass(frozen=True)
@@ -17,6 +20,15 @@ class Evidence:
     text: str
     document_id: str
     page: int | None
+
+
+class ChatTurn(BaseModel):
+    """A single prior conversation turn used only for follow-up query rewriting."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    role: Literal["user", "assistant"]
+    content: str = Field(min_length=1, max_length=2000)
 
 
 class _Claim(BaseModel):
@@ -49,6 +61,15 @@ class ValidatedAnswer:
     claims: list[ValidatedClaim]
 
 
+@dataclass(frozen=True)
+class GenerationResult:
+    """Validated answer along with routing metadata from the provider."""
+
+    answer: ValidatedAnswer
+    model_used: str
+    attempts: int
+
+
 class InvalidModelOutputError(ValueError):
     """The provider returned an invalid or untraceable answer."""
 
@@ -58,17 +79,37 @@ class ProviderError(RuntimeError):
 
 
 class AnswerProvider(Protocol):
-    """Interface for generating a response from explicitly selected evidence."""
+    """Synchronous interface for generating a response from explicitly selected evidence."""
 
     def generate(self, question: str, evidence: list[Evidence]) -> ValidatedAnswer:
         """Return a validated response or raise an error."""
         ...
 
 
+class AsyncAnswerProvider(Protocol):
+    """Asynchronous provider interface with multi-turn query rewriting support."""
+
+    async def generate(self, question: str, evidence: list[Evidence]) -> GenerationResult:
+        """Return a validated generation result or raise ProviderError/InvalidModelOutputError."""
+        ...
+
+    async def rewrite_query(self, question: str, history: list[ChatTurn]) -> str:
+        """Rewrite a follow-up question into a standalone query; fall back cleanly on failure."""
+        ...
+
+
+def _strip_json_fences(raw: str) -> str:
+    match = _FENCE_RE.match(raw)
+    if match:
+        return match.group(1).strip()
+    return raw.strip()
+
+
 def validate_answer(raw: str, evidence: list[Evidence]) -> ValidatedAnswer:
     """Reject fabricated identities, missing citations, and malformed outputs."""
+    cleaned = _strip_json_fences(raw)
     try:
-        answer = _ModelAnswer.model_validate_json(raw)
+        answer = _ModelAnswer.model_validate_json(cleaned)
     except ValidationError as exc:
         raise InvalidModelOutputError("Invalid answer structure") from exc
     index = {item.id: item for item in evidence}

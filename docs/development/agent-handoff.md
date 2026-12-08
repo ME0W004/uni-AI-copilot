@@ -1,5 +1,29 @@
 # Agent Continuity & Session Handoff
 
+## Production RAG Orchestration, Persistent Indexes & Liara Readiness — 2026-12-06
+
+- **Phase**: Production Delivery (ADR 0006, approved 2026-12-06 on `codex/product-foundation` following checkpoint commit `8fcc25c`).
+- **Architecture & Backend Implemented**:
+  - Upgraded `src/university_rag/ingestion/pipeline.py` with Persian/digit normalization (`normalize_digits_ascii`), per-page quality scoring (`page_quality_score`), SHA-256 OCR disk caching (`extract_source_cached`), and structure-aware chunking (`chunk_page_structured` tracking `section_heading`, ~800-char target / 150-char overlap, `quality_tier`).
+  - Added persistent storage layers: `src/university_rag/storage/sqlite.py` (`AppRepository` WAL mode for `documents`, anonymized `query_logs`, `feedback`), `src/university_rag/storage/qdrant.py` (`PersistentQdrantStore`), and `src/university_rag/indexing/builder.py` (`CorpusIndexer`) + CLI scripts `scripts/build_index.py` and `scripts/ingest_document.py`.
+  - Upgraded retrieval & reranking: pre-computed JSON-persisted inverted BM25 (`src/university_rag/retrieval/lexical.py`), pluggable `FastEmbedder` / `OpenAICompatibleEmbedder` (`embeddings.py`), sigmoid-calibrated `CrossEncoderReranker` (`BAAI/bge-reranker-v2-m3-int8` in `reranker.py`), and weighted `ProductionRetriever` (`hybrid.py`, `lexical_weight=1.35`, `dense_weight=0.75`, `RETRIEVAL_CANDIDATE_K=10`).
+  - Implemented `RAGOrchestrator` (`src/university_rag/orchestrator/service.py` & `factory.py`) and `ResilientOpenRouterProvider` (`src/university_rag/generation/openrouter.py`) with configurable `:free` fallback chain (`LLM_MODELS`), `LLM_MAX_PRICE=0.0` guardrail, multi-turn `rewrite_query`, pre-LLM `MIN_RELEVANCE_SCORE=0.08` abstention gate, graceful `degraded_evidence_only` fallback, SSE streaming (`/api/v1/query/stream`), IP sliding-window rate limiter (`api/middleware.py`), `GET /ready`, `GET /api/v1/documents`, and `POST /api/v1/feedback`. Legacy `/demo` routes disabled by default (`ENABLE_DEMO_ROUTES=false`).
+- **Frontend Implemented**:
+  - Redesigned React 19 UI (`frontend/src/`) exiting demo mode: default grounded generation, SSE live streaming with Abort/Stop, `localStorage` session persistence, multi-turn history, horizontal category filter strip, clickable `[1]`/`[2]` inline citations, feedback buttons, `DocumentLibraryModal`, and `quality_tier` / `section_heading` inspection in `CitationDrawer`.
+- **Corpus Indexing & Retrieval Benchmark Verified**:
+  - `uv run python scripts/audit_dataset.py`: 43/43 public raw files intact, valid SHA-256, zero duplicates, schema-valid.
+  - `uv run python scripts/build_index.py --ocr`: indexed 41/43 documents (`DOC-UNI-002` and `DOC-FORM-005` had 0 readable pages), 726 pages indexed, 31 blank/low-text pages quarantined, 2,467 structured chunks in BM25 + Qdrant (`minishlab/potion-multilingual-128M`) + SQLite.
+  - `uv run python scripts/evaluate_e2e.py --retrieval-only` (50-question v1 benchmark, `k=20`, recorded in `knowledge_base/manifests/production_eval_v2.json` & `docs/evaluation/production-eval-v2.md`):
+    - `bm25`: `MRR@10 = 0.7719`, `Hit@5 = 0.9730`
+    - `bm25_rerank`: `MRR@10 = 0.8613`, `Hit@5 = 1.0000` (`threshold=0.15`: 97.3% answerable retained, 100% 13/13 OOS rejected)
+    - `hybrid_rerank`: `MRR@10 = 0.8440`, `Hit@5 = 0.9730` (`threshold=0.15`: 97.3% answerable retained, 100% 13/13 OOS rejected)
+  - Calibrated `RETRIEVAL_CANDIDATE_K=10` and `MIN_RELEVANCE_SCORE=0.08` after CPU latency profiling and live calendar phrasing checks.
+- **Deployment Packaging Added**:
+  - `Dockerfile` (multi-stage Node 22 + Python 3.12-slim + `uv`), `.dockerignore`, `docker-compose.yml`, `liara.json` (`/app/data` persistent disk), `.env.production.example`, `scripts/start_local.py`, `.github/workflows/ci.yml` (backend + frontend jobs), and `docs/development/deployment-liara-fa.md`. Note: Docker CLI is not installed on this Windows host, so container build remains unexecuted locally.
+- **Verification**:
+  - `uv run ruff format --check .`, `uv run ruff check .`, `uv run mypy src tests scripts`, `uv run pytest -q` (115 passed), `npm --prefix frontend test` (5 passed), `npm --prefix frontend run build` (succeeded).
+  - Live local `uvicorn` smoke test on port `8012` against the full 2,467-chunk index passed: `/ready` (200), `/`, `/favicon.ico`, `/health` (200), `/demo` (404), `/api/v1/documents` (43 docs, 8 categories), `POST /api/v1/query` (`evidence_only`, `insufficient_evidence` on OOS query, and live `answered` via `particle-ai/particle-1:free` with 2 citations), `POST /api/v1/query/stream` (SSE verified), and `POST /api/v1/feedback` (201).
+
 ## Repository and roadmap review — 2026-12-01
 
 - Product Foundation, staged local release. Reviewed the current working tree on `codex/product-foundation` at `abe8ed5`. The tree already included 27 modified tracked files and 13 untracked files. The findings describe this checkout. The reviewed raw and curated data files are excluded from Git.

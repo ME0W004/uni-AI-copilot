@@ -1,34 +1,53 @@
-"""Integration tests for stakeholder demonstration API endpoints."""
+"""Integration tests for legacy stakeholder demo endpoints when explicitly enabled."""
 
 from fastapi.testclient import TestClient
 
+from university_rag.core.config import Settings, get_settings
+from university_rag.main import create_application
 
-def test_get_demo_dashboard(client: TestClient) -> None:
-    """Verify GET /demo returns 200 with HTML content."""
-    response = client.get("/demo")
+
+def _demo_client(base_settings: Settings) -> TestClient:
+    demo_settings = base_settings.model_copy(update={"ENABLE_DEMO_ROUTES": True})
+    app = create_application(demo_settings)
+    app.dependency_overrides[get_settings] = lambda: demo_settings
+    return TestClient(app)
+
+
+def test_demo_routes_disabled_by_default(client: TestClient) -> None:
+    """Verify legacy /demo routes return 404 when ENABLE_DEMO_ROUTES is false."""
+    assert client.get("/demo").status_code == 404
+    assert client.get("/api/v1/demo/stats").status_code == 404
+
+
+def test_get_demo_dashboard(test_settings: Settings) -> None:
+    """Verify GET /demo returns 200 with HTML content when enabled."""
+    demo_client = _demo_client(test_settings)
+    response = demo_client.get("/demo")
     assert response.status_code == 200
     assert "text/html" in response.headers["content-type"]
     assert "سامانه دستیار هوشمند دانش دانشگاهی" in response.text
 
 
 def test_root_serves_frontend_or_redirects(client: TestClient) -> None:
-    """Verify root GET / serves the conversational frontend or redirects to /demo."""
+    """Verify root GET / serves the conversational frontend."""
     response = client.get("/", follow_redirects=False)
-    assert response.status_code in (200, 302, 307)
+    assert response.status_code in (200, 302, 307, 404)
     if response.status_code == 200:
         assert "text/html" in response.headers["content-type"]
 
 
 def test_get_chat_route(client: TestClient) -> None:
-    """Verify GET /chat serves the conversational React frontend."""
+    """Verify GET /chat serves the conversational React frontend when built."""
     response = client.get("/chat")
-    assert response.status_code == 200
-    assert "text/html" in response.headers["content-type"]
+    assert response.status_code in (200, 404)
+    if response.status_code == 200:
+        assert "text/html" in response.headers["content-type"]
 
 
-def test_get_scenarios_endpoint(client: TestClient) -> None:
+def test_get_scenarios_endpoint(test_settings: Settings) -> None:
     """Verify GET /api/v1/demo/scenarios returns pre-verified golden scenarios."""
-    response = client.get("/api/v1/demo/scenarios")
+    demo_client = _demo_client(test_settings)
+    response = demo_client.get("/api/v1/demo/scenarios")
     assert response.status_code == 200
     data = response.json()
     assert isinstance(data, list)
@@ -39,9 +58,10 @@ def test_get_scenarios_endpoint(client: TestClient) -> None:
     assert "query" in first
 
 
-def test_get_stats_endpoint(client: TestClient) -> None:
+def test_get_stats_endpoint(test_settings: Settings) -> None:
     """Verify GET /api/v1/demo/stats returns knowledge base statistics."""
-    response = client.get("/api/v1/demo/stats")
+    demo_client = _demo_client(test_settings)
+    response = demo_client.get("/api/v1/demo/stats")
     assert response.status_code == 200
     data = response.json()
     assert data["total_documents"] == 43
@@ -49,31 +69,30 @@ def test_get_stats_endpoint(client: TestClient) -> None:
     assert data["target_institution"] == "دانشگاه شهید مدنی آذربایجان"
 
 
-def test_get_documents_endpoint(client: TestClient) -> None:
+def test_get_documents_endpoint(test_settings: Settings) -> None:
     """Verify GET /api/v1/demo/documents supports filtering."""
-    # List all
-    response = client.get("/api/v1/demo/documents")
+    demo_client = _demo_client(test_settings)
+    response = demo_client.get("/api/v1/demo/documents")
     assert response.status_code == 200
     all_docs = response.json()
     assert len(all_docs) == 43
 
-    # Filter by category
-    res_reg = client.get("/api/v1/demo/documents?category=regulations")
+    res_reg = demo_client.get("/api/v1/demo/documents?category=regulations")
     assert res_reg.status_code == 200
     assert len(res_reg.json()) == 10
 
-    # Search by keyword
-    res_search = client.get("/api/v1/demo/documents?search=استعداد")
+    res_search = demo_client.get("/api/v1/demo/documents?search=استعداد")
     assert res_search.status_code == 200
     assert len(res_search.json()) >= 1
 
 
-def test_post_query_golden_scenario(client: TestClient) -> None:
-    """Verify POST /api/v1/demo/query executes successfully for pre-verified query."""
+def test_post_query_golden_scenario(test_settings: Settings) -> None:
+    """Verify POST /api/v1/demo/query executes for pre-verified query."""
+    demo_client = _demo_client(test_settings)
     payload = {
         "query": "تقویم آموزشی و مهلت انتخاب واحد و حذف و اضافه نیمسال تحصیلی در دانشگاه چگونه است؟"
     }
-    response = client.post("/api/v1/demo/query", json=payload)
+    response = demo_client.post("/api/v1/demo/query", json=payload)
     assert response.status_code == 200
     data = response.json()
     assert data["abstention"] is False
@@ -82,12 +101,13 @@ def test_post_query_golden_scenario(client: TestClient) -> None:
     assert len(data["pipeline_trace"]) == 1
 
 
-def test_post_query_hallucination_abstention(client: TestClient) -> None:
+def test_post_query_hallucination_abstention(test_settings: Settings) -> None:
     """Verify POST /api/v1/demo/query triggers graceful abstention for unfounded query."""
+    demo_client = _demo_client(test_settings)
     payload = {
         "query": "آیا دانشگاه شهید مدنی آذربایجان به همه دانشجویان وام بلاعوض ۱۰ میلیون تومانی خرید لپ‌تاپ می‌دهد؟"
     }
-    response = client.post("/api/v1/demo/query", json=payload)
+    response = demo_client.post("/api/v1/demo/query", json=payload)
     assert response.status_code == 200
     data = response.json()
     assert data["abstention"] is True

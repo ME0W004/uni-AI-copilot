@@ -1,70 +1,72 @@
 import React from 'react';
+import { Citation } from '../types/chat';
 
 interface FormattedContentProps {
   content: string;
+  citations?: Citation[];
+  onSelectCitation?: (citation: Citation) => void;
   isTyping?: boolean;
 }
 
-/**
- * Parses markdown inline text (bold **text**, italic *text*, code `code`) safely into React elements.
- */
-function renderInlineFormatted(text: string, keyPrefix: string): React.ReactNode[] {
-  // Regex splitting by bold (**...**), code (`...`), or italic (*...*)
-  const parts = text.split(/(\*\*.*?\*\*|`.*?`|\*.*?\*)/g);
+function renderInlineFormatted(
+  text: string,
+  keyPrefix: string,
+  citations?: Citation[],
+  onSelectCitation?: (citation: Citation) => void
+): React.ReactNode[] {
+  const parts = text.split(/(\*\*.*?\*\*|`.*?`|\*.*?\*|\[\d+\])/g);
 
   return parts.map((part, index) => {
     const key = `${keyPrefix}-${index}`;
 
-    // Handle **bold**
+    const citeMatch = part.match(/^\[(\d+)\]$/);
+    if (citeMatch && citations?.length) {
+      const idx = Number(citeMatch[1]) - 1;
+      const citation = citations[idx];
+      if (citation && onSelectCitation) {
+        return (
+          <button
+            key={key}
+            type="button"
+            className="inline-cite-btn"
+            onClick={() => onSelectCitation(citation)}
+            title={citation.document_title}
+            aria-label={`مشاهده منبع شماره ${citeMatch[1]}: ${citation.document_title}`}
+          >
+            [{Number(citeMatch[1]).toLocaleString('fa-IR')}]
+          </button>
+        );
+      }
+    }
+
     if (part.startsWith('**') && part.endsWith('**') && part.length >= 4) {
-      const inner = part.slice(2, -2);
       return (
-        <strong key={key} className="font-bold text-academic-950 dark:text-academic-50">
-          {inner}
+        <strong key={key} className="font-bold">
+          {part.slice(2, -2)}
         </strong>
       );
     }
 
-    // Handle incomplete trailing ** during typewriter streaming
-    if (part.startsWith('**') && !part.endsWith('**')) {
-      const inner = part.slice(2);
-      return (
-        <strong key={key} className="font-bold text-academic-950 dark:text-academic-50">
-          {inner}
-        </strong>
-      );
-    }
-
-    // Handle `code`
     if (part.startsWith('`') && part.endsWith('`') && part.length >= 2) {
-      const inner = part.slice(1, -1);
       return (
-        <code
-          key={key}
-          className="px-1.5 py-0.5 rounded bg-academic-100 dark:bg-academic-800 text-navy-700 dark:text-navy-300 font-mono text-xs"
-        >
-          {inner}
+        <code key={key} className="inline-code">
+          {part.slice(1, -1)}
         </code>
       );
     }
 
-    // Handle *italic*
     if (part.startsWith('*') && part.endsWith('*') && part.length >= 2) {
-      const inner = part.slice(1, -1);
-      return (
-        <em key={key} className="italic text-academic-800 dark:text-academic-200">
-          {inner}
-        </em>
-      );
+      return <em key={key}>{part.slice(1, -1)}</em>;
     }
 
-    // Regular plain text
     return <React.Fragment key={key}>{part}</React.Fragment>;
   });
 }
 
 export const FormattedContent: React.FC<FormattedContentProps> = ({
   content,
+  citations,
+  onSelectCitation,
   isTyping = false,
 }) => {
   if (!content) return null;
@@ -76,55 +78,39 @@ export const FormattedContent: React.FC<FormattedContentProps> = ({
       {lines.map((line, lineIdx) => {
         const isLastLine = lineIdx === lines.length - 1;
         const trimmed = line.trim();
-
-        // Empty line spacer
         if (!trimmed) {
-          return <div key={`empty-${lineIdx}`} className="h-1.5" />;
+          return <div key={`empty-${lineIdx}`} className="line-spacer" />;
         }
 
-        // Blockquote (lines starting with >)
         if (trimmed.startsWith('>')) {
           const quoteContent = trimmed.replace(/^>\s*/, '');
           return (
-            <div
-              key={`quote-${lineIdx}`}
-              className="my-2 p-3 rounded-lg bg-academic-100/70 dark:bg-academic-800/50 border-r-3 border-navy-600 dark:border-navy-400 text-xs text-academic-700 dark:text-academic-300 italic"
-            >
-              {renderInlineFormatted(quoteContent, `q-${lineIdx}`)}
-              {isLastLine && isTyping && (
-                <span className="inline-block w-1.5 h-3.5 bg-navy-600 ml-1 animate-pulse align-middle" />
-              )}
+            <div key={`quote-${lineIdx}`} className="content-quote">
+              {renderInlineFormatted(quoteContent, `q-${lineIdx}`, citations, onSelectCitation)}
+              {isLastLine && isTyping && <span className="typing-cursor" />}
             </div>
           );
         }
 
-        // List items starting with numbers (1. or ۱.) or bullet (- or *)
         const listMatch = trimmed.match(/^([۰-۹\d]+[\.\)-]|\*|-)\s+(.*)$/);
         if (listMatch) {
           const bullet = listMatch[1];
           const rest = listMatch[2];
           return (
-            <div key={`list-${lineIdx}`} className="flex items-start gap-2 pr-1 my-1">
-              <span className="font-semibold text-navy-600 dark:text-navy-400 shrink-0 select-none">
-                {bullet}
-              </span>
-              <div className="flex-1">
-                {renderInlineFormatted(rest, `li-${lineIdx}`)}
-                {isLastLine && isTyping && (
-                  <span className="inline-block w-1.5 h-3.5 bg-navy-600 ml-1 animate-pulse align-middle" />
-                )}
+            <div key={`list-${lineIdx}`} className="content-list-item">
+              <span className="content-bullet">{bullet}</span>
+              <div className="content-list-body">
+                {renderInlineFormatted(rest, `li-${lineIdx}`, citations, onSelectCitation)}
+                {isLastLine && isTyping && <span className="typing-cursor" />}
               </div>
             </div>
           );
         }
 
-        // Regular paragraph line
         return (
-          <p key={`p-${lineIdx}`} className="leading-relaxed">
-            {renderInlineFormatted(line, `p-${lineIdx}`)}
-            {isLastLine && isTyping && (
-              <span className="inline-block w-1.5 h-3.5 bg-navy-600 ml-1 animate-pulse align-middle" />
-            )}
+          <p key={`p-${lineIdx}`}>
+            {renderInlineFormatted(line, `p-${lineIdx}`, citations, onSelectCitation)}
+            {isLastLine && isTyping && <span className="typing-cursor" />}
           </p>
         );
       })}

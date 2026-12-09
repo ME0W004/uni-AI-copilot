@@ -18,6 +18,59 @@ Rather than relying on unverified LLM memory or fragile demo stubs, every respon
 
 ---
 
+## Application & End-to-End Test Showcase
+
+All screenshots below were captured from a live local deployment (`uvicorn` + React 19 UI + `2,467`-chunk BM25/Qdrant index) and verified against real runtime test scenarios:
+
+<p align="center">
+  <img src="docs/assets/screenshots/02-grounded-answer.png" alt="Live grounded Persian RAG answer with clickable inline citations" width="840" />
+  <br />
+  <sub><strong>Live Grounded RAG Answer (Desktop · Light Mode)</strong> — End-to-end hybrid retrieval, cross-encoder reranking, and OpenRouter generation producing a <code>پاسخ مستند</code> response with clickable inline <code>[۱]</code>/<code>[۲]</code> citation chips, user feedback controls, and collapsible source cards.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>1. Welcome & Prompt Discovery (Light Mode)</strong></p>
+      <img src="docs/assets/screenshots/01-landing-light.png" alt="RTL landing screen in Light Mode" width="100%" />
+      <p>Clean Persian RTL landing view (<code>1440×900</code>) with conversation sidebar, curated institutional prompt cards, category filter pills, and PII/policy privacy notice.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>2. Verbatim Source Inspection Drawer</strong></p>
+      <img src="docs/assets/screenshots/03-citation-drawer.png" alt="Citation drawer with verbatim university excerpt" width="100%" />
+      <p>Clicking any inline chip or source card opens <code>جزئیات منبع</code> with page metadata, trust badge (<code>متن بازبینی‌شده</code>), exact quoted excerpt, and original university URL.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>3. Searchable University Sources Catalog</strong></p>
+      <img src="docs/assets/screenshots/04-document-library.png" alt="43-document searchable university library modal" width="100%" />
+      <p>Interactive <code>فهرست منابع دانشگاه (۴۳ سند)</code> modal supporting live Persian keyword/ID search, category filtering across all 8 domains, format/chunk badges, and source links.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>4. Dark Mode & Pre-LLM Abstention Test</strong></p>
+      <img src="docs/assets/screenshots/05-dark-mode-abstention.png" alt="Dark mode out-of-scope abstention test" width="100%" />
+      <p>Dark theme demonstrating real out-of-scope rejection: querying an unindexed policy (auto-purchase loans) triggers immediate pre-LLM abstention (<code>شواهد کافی یافت نشد</code>) with zero hallucinations.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>5. Graceful LLM Fallback Test</strong></p>
+      <img src="docs/assets/screenshots/06-degraded-fallback.png" alt="Degraded evidence-only fallback when upstream LLM is rate-limited" width="100%" />
+      <p>When upstream free-tier LLMs return 429/timeout after exhausting the fallback chain, the orchestrator degrades cleanly to <code>شواهد بازیابی‌شده</code> with the top 5 ranked institutional passages.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>6. Responsive Mobile RTL Layout (390×844)</strong></p>
+      <p align="center">
+        <img src="docs/assets/screenshots/07-mobile-view.png" alt="Responsive 390x844 mobile RTL interface" width="210" />
+      </p>
+      <p>Mobile-first RTL layout with collapsible navigation drawer, horizontally scrollable category chips, stacked prompt cards, and non-clipping touch composer controls.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Key Engineering Features
 
 - **5-Stage Async RAG Orchestrator** (`src/university_rag/orchestrator/`):
@@ -213,7 +266,7 @@ For the full Persian deployment runbook (including uploading pre-built indexes t
 All code changes are validated against strict formatting, linting, static typing, unit/integration suites, and frontend checks:
 
 ```powershell
-# Backend quality & test suite (115 tests)
+# Backend quality & test suite (116 tests)
 uv run ruff format --check .
 uv run ruff check .
 uv run mypy src tests scripts
@@ -239,6 +292,7 @@ uni-AI-copilot/
 ├── .github/workflows/ci.yml        # Backend (Python 3.12/3.13) & Frontend CI gates
 ├── docs/
 │   ├── architecture/               # System architecture, ADRs (0001–0006), security model
+│   ├── assets/screenshots/         # Application UI & behavioral test screenshots
 │   ├── contracts/                  # JSON Schemas, citation & query API contracts
 │   ├── development/                # Roadmap, Liara deployment guide, session handoffs
 │   └── evaluation/                 # Evaluation plans & benchmark reports (v1, v2)

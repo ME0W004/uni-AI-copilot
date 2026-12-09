@@ -1,5 +1,24 @@
 # Agent Continuity & Session Handoff
 
+## OpenRouter Fallback Hardening, Mobile UI Fix & README Showcase — 2026-12-09
+
+- **Phase**: Production Delivery (`main` branch, continuing after `c762dbf` / ADR 0006).
+- **Completed Tasks**:
+  - **OpenRouter Free Fallback Hardening**: Updated `DEFAULT_OPENROUTER_FREE_MODELS` in `src/university_rag/core/config.py` (replaced retired `baidu/ernie-5.5-flash-preview:free` with `openrouter/free`), updated `Settings.llm_model_list` to preserve `:free` fallback models even when `.env` defines only `LLM_MODEL` with an empty `LLM_MODELS`, updated `.env.example`, `.env.production.example`, and `docs/development/deployment-liara-fa.md` to match, enabled immediate fallback advancement on `"Provider connection failure"` in `src/university_rag/generation/openrouter.py`, and added regression coverage in `tests/unit/test_config.py` (`test_openrouter_fallback_chain_preserved_when_only_llm_model_set`).
+  - **Mobile RTL Composer Fix**: Shortened the textarea placeholder in `frontend/src/components/InputBar.tsx` and added `@media (max-width: 767px)` `.composer textarea` sizing in `frontend/src/index.css` so placeholder text renders cleanly on one line at `390x844` without overlapping `.composer-bottom`.
+  - **README Visual Showcase**: Added 7 live browser-verified screenshots under `docs/assets/screenshots/` (`01-landing-light.png`, `02-grounded-answer.png`, `03-citation-drawer.png`, `04-document-library.png`, `05-dark-mode-abstention.png`, `06-degraded-fallback.png`, `07-mobile-view.png`) and embedded the `Application & End-to-End Test Showcase` section into `README.md`.
+- **Verification**:
+  - `uv run ruff format --check .` → `149 files already formatted`
+  - `uv run ruff check .` → `All checks passed!`
+  - `uv run mypy src tests scripts` → `Success: no issues found in 85 source files`
+  - `uv run pytest -q` → `116 passed in 12.41s`
+  - `npm --prefix frontend test` → `5 passed, 0 failed`
+  - `npm --prefix frontend run build` → `tsc -b && vite build` succeeded (`dist/index.html`, `dist/assets/index-W6PD4Bvd.css`, `dist/assets/index-DGiPcKQ8.js`)
+  - `README.md` local image/link check → `Verified README refs: 24 Missing: []`
+  - Live browser visual verification across `1440x900` (Light/Dark, live grounded query + citations + citation drawer + 43-doc modal + out-of-scope abstention + upstream degraded fallback) and `390x844` mobile RTL view passed.
+- **Active Constraints & Next Steps**:
+  - Live `uvicorn` + Liara cloud deployment (`liara deploy`) remains a human operational step requiring target OpenRouter/Liara account credentials. `.env` remains git-ignored.
+
 ## Production RAG Orchestration, Persistent Indexes & Liara Readiness — 2026-12-06
 
 - **Phase**: Production Delivery (ADR 0006, approved 2026-12-06 on `codex/product-foundation` following checkpoint commit `8fcc25c`).

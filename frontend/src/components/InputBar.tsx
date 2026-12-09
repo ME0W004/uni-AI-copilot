@@ -69,7 +69,7 @@ export const InputBar: React.FC<InputBarProps> = ({
                 submit();
               }
             }}
-            placeholder="پرسش خود را درباره آیین‌نامه‌ها، تقویم آموزشی یا امور دانشجویی بنویسید..."
+            placeholder="پرسش خود را درباره امور و قوانین دانشگاه بنویسید..."
             rows={1}
             maxLength={1000}
             disabled={isLoading}

@@ -233,8 +233,17 @@ class ResilientOpenRouterProvider:
                     )
                     if msg in {"Provider HTTP 401", "Provider HTTP 403"}:
                         raise
-                    # Do not waste retries on 429 quota/rate-limit; move straight to fallback model.
-                    if msg in {"Provider HTTP 429", "Provider HTTP 400", "Provider HTTP 404"}:
+                    # Move straight to the next fallback model on rate limits or dead upstreams.
+                    if (
+                        msg
+                        in {
+                            "Provider HTTP 429",
+                            "Provider HTTP 400",
+                            "Provider HTTP 404",
+                            "Provider connection failure",
+                        }
+                        and len(self._models) > 1
+                    ):
                         break
                 except InvalidModelOutputError as exc:
                     last_error = exc

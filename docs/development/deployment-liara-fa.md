@@ -98,7 +98,7 @@ liara disk:upload --app <app-name> --disk data --path local_storage/app.db /app.
 - `LLM_PROVIDER=openrouter`
 - `LLM_ENABLED=true`
 - `LLM_API_KEY=<کلید OpenRouter شما>`
-- `LLM_MODELS=particle-ai/particle-1:free,google/gemma-4-31b-it:free,google/gemma-4-26b-a4b-it:free,baidu/ernie-5.5-flash-preview:free`
+- `LLM_MODELS=particle-ai/particle-1:free,google/gemma-4-31b-it:free,google/gemma-4-26b-a4b-it:free,openrouter/free`
 - `LLM_MAX_PRICE=0.0`
 - `RETRIEVAL_MODE=hybrid` (اگر پلن رم ۱ گیگ انتخاب کردید، `RETRIEVAL_MODE=bm25` بگذارید تا مصرف رم در حداقل بماند)
 - `RERANKING_ENABLED=true`

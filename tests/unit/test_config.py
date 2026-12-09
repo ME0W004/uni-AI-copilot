@@ -45,3 +45,17 @@ def test_get_settings_caching() -> None:
     s1 = get_settings()
     s2 = get_settings()
     assert s1 is s2
+
+
+def test_openrouter_fallback_chain_preserved_when_only_llm_model_set() -> None:
+    """Ensure free-tier fallback models stay active even if LLM_MODELS is empty."""
+    with patch.dict(Settings.model_config, {"env_file": None}):
+        s = Settings(
+            LLM_PROVIDER="openrouter",
+            LLM_MODEL="particle-ai/particle-1:free",
+            LLM_MODELS="",
+            LLM_MAX_PRICE=0.0,
+        )
+    assert s.llm_model_list[0] == "particle-ai/particle-1:free"
+    assert len(s.llm_model_list) >= 4
+    assert "google/gemma-4-31b-it:free" in s.llm_model_list

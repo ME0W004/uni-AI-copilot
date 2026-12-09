@@ -224,6 +224,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
   .suggestion-grid { grid-template-columns: 1fr; gap: 8px; }
   .suggestion { min-height: 76px; padding: 12px 14px 12px 40px; gap: 4px; }
   .composer-wrap { padding: 8px 12px max(10px, env(safe-area-inset-bottom)); }
+  .composer textarea { min-height: 68px; font-size: 14px; }
   .composer-hint { display: none; }
   .composer-bottom { justify-content: flex-end; }
   .privacy-note { font-size: 11px; }

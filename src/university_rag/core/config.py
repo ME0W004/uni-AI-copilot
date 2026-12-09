@@ -11,7 +11,7 @@ DEFAULT_OPENROUTER_FREE_MODELS = (
     "particle-ai/particle-1:free,"
     "google/gemma-4-31b-it:free,"
     "google/gemma-4-26b-a4b-it:free,"
-    "baidu/ernie-5.5-flash-preview:free"
+    "openrouter/free"
 )
 
 
@@ -126,14 +126,24 @@ class Settings(BaseSettings):
 
     @property
     def llm_model_list(self) -> list[str]:
-        """Ordered model fallback chain parsed from LLM_MODELS or falling back to LLM_MODEL."""
+        """Ordered model fallback chain parsed from LLM_MODELS or openrouter defaults."""
         if self.LLM_MODELS.strip():
             models = [m.strip() for m in self.LLM_MODELS.split(",") if m.strip()]
             if models:
                 return models
+        defaults = [m.strip() for m in DEFAULT_OPENROUTER_FREE_MODELS.split(",") if m.strip()]
+        if self.LLM_PROVIDER == "openrouter" and self.LLM_MAX_PRICE == 0.0:
+            merged: list[str] = []
+            primary = self.LLM_MODEL.strip()
+            if primary.endswith(":free"):
+                merged.append(primary)
+            for item in defaults:
+                if item not in merged:
+                    merged.append(item)
+            return merged
         if self.LLM_MODEL.strip():
             return [self.LLM_MODEL.strip()]
-        return [m.strip() for m in DEFAULT_OPENROUTER_FREE_MODELS.split(",") if m.strip()]
+        return defaults
 
     @property
     def allowed_origin_list(self) -> list[str]:
